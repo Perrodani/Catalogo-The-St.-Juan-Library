@@ -198,6 +198,7 @@
         <option value="duration_desc">Duración: Mayor a Menor</option>
         <option value="duration_asc">Duración: Menor a Mayor</option>
         <option value="award">Obras premiadas primero</option>
+        <option value="rating_desc">Valoración: Mayor a Menor (⭐)</option>
       </select>
       <button id="filterAwardBtn" type="button">🏆 Premiados</button>
     </div>
@@ -297,6 +298,11 @@
         if(ord==='author') return (la.author||'').localeCompare(lb.author||'');
         if(ord==='duration_desc') return (parseFloat(lb.duration)||0) - (parseFloat(la.duration)||0);
         if(ord==='duration_asc') return (parseFloat(la.duration)||0) - (parseFloat(lb.duration)||0);
+        if(ord==='rating_desc'){
+          var ra = parseFloat(la.rating || la.rating || la.stars || 0) || 0;
+          var rb = parseFloat(lb.rating || lb.rating || lb.stars || 0) || 0;
+          if(rb !== ra) return rb - ra;
+        }
         if(ord==='award'){
           var pa = (la.award||la.awards||'').trim()?1:0, pb = (lb.award||lb.awards||'').trim()?1:0;
           if(pa!==pb) return pb-pa;
@@ -331,6 +337,10 @@
           out += '    <div class="series" style="opacity: 0.7; font-style: italic;">Novela autoconclusiva</div>';
         } else {
           out += '    <div class="series">'+s+'</div>';
+        }
+        var valStar = parseFloat(l.rating || l.rating || l.stars || 0);
+        if(valStar > 0){
+          out += '    <div class="badge-duracion" style="margin-top: 6px; background: rgba(245, 158, 11, 0.15); color: #fbbf24; border-color: rgba(245, 158, 11, 0.3);">⭐ ' + valStar.toFixed(1) + '</div>';
         }
         if(d){
           out += '    <div class="badge-duracion">⏱ '+d+'</div>';
