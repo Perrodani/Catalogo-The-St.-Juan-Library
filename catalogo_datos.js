@@ -1944,7 +1944,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "The Sandman #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Fantasía",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/el_sue_o_de_los_justos_neil_gaiman.jpg",
@@ -1961,7 +1963,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "The Sandman #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Fantasía",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/segundo_acto_neil_gaiman.jpg",
@@ -1978,7 +1982,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "The Sandman #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Fantasía",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/tercer_acto_neil_gaiman.jpg",
@@ -3515,7 +3521,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/desde_donde_se_domine_la_llanura_megan_maxwell.jpg",
@@ -3532,7 +3539,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/siempre_te_encontrar__megan_maxwell.jpg",
@@ -3549,7 +3557,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/deseo_concedido_megan_maxwell.jpg",
@@ -3566,7 +3575,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #4",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/una_flor_para_otra_flor_megan_maxwell.jpg",
@@ -3583,7 +3593,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #6",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/un_coraz_n_entre_t__y_yo_megan_maxwell.jpg",
@@ -3600,7 +3611,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #5",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/una_prueba_de_amor_megan_maxwell.jpg",
@@ -3617,7 +3629,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #7",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/atr_vete_a_retarme_megan_maxwell.jpg",
@@ -3634,7 +3647,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #8",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/miram__y_besam__megan_maxwell.jpg",
@@ -3651,7 +3665,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #9",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/libre_como_el_viento_megan_maxwell.jpg",
@@ -3668,7 +3683,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Las guerreras Maxwell #10",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/una_herencia_salvaje_megan_maxwell.jpg",
@@ -7010,8 +7026,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Marcos Vázquez",
     "series": "Independiente",
     "genres": [
-      "Desarrollo personal y psicología",
-      "crianza y desarrollo personal"
+      "Desarrollo personal y psicología"
     ],
     "award": "",
     "cover": "covers/sabia_mente_marcos_v_zquez.jpg",
@@ -7489,8 +7504,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Salud y bienestar",
-      "Desarrollo personal y psicología",
-      "crianza y desarrollo personal"
+      "Desarrollo personal y psicología"
     ],
     "award": "",
     "cover": "covers/ikigai__los_secretos_de_jap_n_para_una_vida_larga_.jpg",
@@ -10902,7 +10916,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "Independiente",
     "genres": [
-      "Mitología"
+      "Mitología",
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/mitologia_n_rdica_neil_gaiman.jpg",
@@ -10919,7 +10934,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Fantasía",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/the__american_gods_neil_gaiman.jpg",
@@ -10936,7 +10953,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "Independiente",
     "genres": [
-      "Fantasía"
+      "Fantasía",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/neverwhere_neil_gaiman.jpg",
@@ -12200,7 +12218,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "E. L. James",
     "series": "Cincuenta Sombras de Grey #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/cincuenta_sombras_de_grey_e__l__james.jpg",
@@ -12234,7 +12253,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "E. L. James",
     "series": "Cincuenta Sombras de Grey #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/cincuenta_sombras_mas_e__l__james.jpg",
@@ -12302,7 +12322,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "E. L. James",
     "series": "Cincuenta Sombras de Grey #3",
     "genres": [
-      "Romántica"
+      "Romántica",
+      "Literatura de los sentidos"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/cincuenta_sombras_liberadas_e__l__james.jpg",
@@ -13563,7 +13584,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Historia de Judith y Eric #3",
     "genres": [
-      "Romántica"
+      "Romántica",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/p_deme_lo_que_quieras_o_d_jame_megan_maxwell.jpg",
@@ -13597,7 +13619,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Historia de Judith y Eric #1",
     "genres": [
-      "Romántica"
+      "Romántica",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/p_deme_lo_que_quieras_megan_maxwell.jpg",
@@ -13631,7 +13654,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Historia de Judith y Eric #2",
     "genres": [
-      "Romántica"
+      "Romántica",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/p_deme_lo_que_quieras__ahora_y_siempre_megan_maxwe.jpg",
@@ -13648,7 +13672,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Historia de Judith y Eric #4",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/p_deme_lo_que_quieras_y_yo_te_lo_dar__megan_maxwel.jpg",
@@ -19423,7 +19448,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/compl_ceme_sara_cate.jpg",
@@ -19614,7 +19640,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/cont_mplame_sara_cate.jpg",
@@ -19648,7 +19675,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/comp_rteme_sara_cate.jpg",
@@ -19734,7 +19762,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #4",
     "genres": [
-      "Romántica"
+      "Romántica",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/consi_nteme_sara_cate.jpg",
@@ -19943,7 +19972,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Romántica",
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/el_d_a_que_el_cielo_se_caiga_megan_maxwell.jpg",
