@@ -3320,8 +3320,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/roma_traicionada_javier_negrete.jpg",
@@ -3341,8 +3340,7 @@ const DATOS_AUDIOLIBROS = [
       "Historia",
       "Novela histórica",
       "Roma Clásica",
-      "Mitología",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/roma_invicta_javier_negrete.jpg",
@@ -5569,8 +5567,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Antiguo Egipto"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/imperios_y_espadazos_andoni_garrido_fern_ndez.jpg",
@@ -5624,8 +5621,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Ángeles #1",
     "genres": [
       "Novela negra y suspense",
-      "Novela histórica",
-      "Antiguo Egipto"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_misterio_de_nadie_vicente_raga.jpg",
@@ -5662,8 +5658,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Ángeles #3",
     "genres": [
       "Novela negra y suspense",
-      "Novela histórica",
-      "Antiguo Egipto"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/las_puertas_del_cielo_vicente_raga.jpg",
@@ -8895,8 +8890,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Elena Favilli, Francesca Cavallo",
     "series": "Independiente",
     "genres": [
-      "Infantil",
-      "Antiguo Egipto"
+      "Infantil"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/cuentos_de_buenas_noches_para_ni_as_rebeldes_2_ele.jpg",
@@ -8914,8 +8908,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Infantil",
-      "Novela histórica",
-      "Antiguo Egipto"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/audiocuentos_actuales_pepa_mayo__mariano_vega__joa.jpg",
@@ -13439,8 +13432,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/la_conquista_romana_de_hispania_javier_negrete.jpg",
@@ -13857,8 +13849,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paulo Coelho",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Antiguo Egipto"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_alquimista_paulo_coelho.jpg",
@@ -13893,8 +13884,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Saga de los Graco y Escipión #1",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/el_primer_senador_de_roma_juan_torres_zalba.jpg",
@@ -14245,8 +14235,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Ciencia ficción",
       "Fantasía",
-      "Novela histórica",
-      "Antiguo Egipto"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/la_pir_mide_inmortal_javier_sierra.jpg",
@@ -14299,8 +14288,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Antiguo Egipto"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_pene_perdido_de_napole_n_ad_absurdum.jpg",
