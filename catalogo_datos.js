@@ -22,7 +22,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Almudena Grandes",
     "series": "Independiente",
     "genres": [
-      "Literatura de los sentidos",
       "Novela histórica"
     ],
     "award": "",
@@ -58,7 +57,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/jerusal_n_j__j__ben_tez.jpg",
@@ -75,9 +75,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #3",
     "genres": [
-      "Ciencia ficción",
       "Fantasía",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/saidan_j__j__ben_tez.jpg",
@@ -95,7 +94,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Caballo de Troya #5",
     "genres": [
       "Novela contemporánea",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/cesarea_j__j__ben_tez.jpg",
@@ -113,7 +112,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Caballo de Troya #10",
     "genres": [
       "Novela negra y suspense",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/el_d_a_del_rel_mpago_j__j__ben_tez.jpg",
@@ -269,8 +268,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #1",
     "genres": [
-      "Novela negra y suspense",
-      "Mitología"
+      "Novela negra y suspense"
     ],
     "award": "",
     "cover": "covers/el_silencio_de_la_ciudad_blanca_eva_garc_a_s_enz_d.jpg",
@@ -339,8 +337,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Japón Feudal",
-      "Mitología"
+      "Japón Feudal"
     ],
     "award": "",
     "cover": "covers/shogun_james_clavell.jpg",
@@ -1177,8 +1174,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Benito Pérez Galdós",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "🏆 Premio Nobel",
     "cover": "covers/fortunata_y_jacinta_benito_p_rez_gald_s.jpg",
@@ -1195,8 +1191,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dante Alighieri",
     "series": "La Divina Comedia #1",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/infierno_dante_alighieri.jpg",
@@ -1298,8 +1293,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jesús Maeso de la Torre",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_caja_china_jes_s_maeso_de_la_torre.jpg",
@@ -1401,8 +1395,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gabriel Rolon",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_felicidad_gabriel_rolon.jpg",
@@ -1454,8 +1447,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alfonso Goizueta",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "🏆 Premio Planeta",
     "cover": "covers/la_sangre_del_padre_alfonso_goizueta.jpg",
@@ -1813,8 +1805,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dante Alighieri",
     "series": "La Divina Comedia #2",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/purgatorio_dante_alighieri.jpg",
@@ -1849,8 +1840,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Mitología"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/rebeldes_pedro_santamar_a.jpg",
@@ -1867,8 +1857,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "William Shakespeare",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/romeo_y_julieta_william_shakespeare.jpg",
@@ -1920,9 +1909,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Roma #1",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Grecia Clásica",
-      "Roma Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/roma_victoriosa_javier_negrete.jpg",
@@ -1957,7 +1944,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "The Sandman #1",
     "genres": [
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_sue_o_de_los_justos_neil_gaiman.jpg",
@@ -1974,8 +1961,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "The Sandman #2",
     "genres": [
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/segundo_acto_neil_gaiman.jpg",
@@ -1992,7 +1978,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "The Sandman #3",
     "genres": [
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/tercer_acto_neil_gaiman.jpg",
@@ -2217,6 +2203,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
+      "Grecia Clásica",
       "Mitología"
     ],
     "award": "",
@@ -2442,9 +2429,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #2",
     "genres": [
-      "Ciencia ficción",
       "Fantasía",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/masada_j__j__ben_tez.jpg",
@@ -2461,7 +2447,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #4",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/nazaret_j__j__ben_tez.jpg",
@@ -2478,7 +2465,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #6",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/herm_n_j__j__ben_tez.jpg",
@@ -2497,7 +2485,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela negra y suspense",
       "Novela histórica",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/nahum_j__j__ben_tez.jpg",
@@ -2515,7 +2503,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Caballo de Troya #8",
     "genres": [
       "Novela contemporánea",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/jord_n_j__j__ben_tez.jpg",
@@ -2533,7 +2521,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Caballo de Troya #9",
     "genres": [
       "Novela contemporánea",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/can__j__j__ben_tez.jpg",
@@ -2551,7 +2539,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Caballo de Troya #11",
     "genres": [
       "Novela contemporánea",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/el_diario_de_eliseo_j__j__ben_tez.jpg",
@@ -3045,8 +3033,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. R. R. Tolkien",
     "series": "El Señor de los Anillos #1",
     "genres": [
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_se_or_de_los_anillos_1__la_comunidad_del_anillo.jpg",
@@ -3339,8 +3326,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Roma Clásica",
-      "Mitología"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/roma_invicta_javier_negrete.jpg",
@@ -3358,8 +3344,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Grecia Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/la_gran_aventura_de_los_griegos_javier_negrete.jpg",
@@ -4410,8 +4395,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela negra y suspense",
       "Ciencia ficción",
       "Fantasía",
-      "Novela histórica",
-      "Antiguo Egipto"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_legado_de_ashira_gemma_herrero_virto.jpg",
@@ -4995,7 +4979,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Caballo de Troya #12",
     "genres": [
       "Novela contemporánea",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/bel_n_j__j__ben_tez.jpg",
@@ -5047,8 +5031,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Cercas",
     "series": "Terra Alta #1",
     "genres": [
-      "Novela negra y suspense",
-      "Grecia Clásica"
+      "Novela negra y suspense"
     ],
     "award": "",
     "cover": "covers/terra_alta_javier_cercas.jpg",
@@ -5422,8 +5405,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Kristi Ann Hunter",
     "series": "Haven Manor #4",
     "genres": [
-      "Romántica",
-      "Mitología"
+      "Romántica"
     ],
     "award": "",
     "cover": "covers/de_vuelta_al_hogar_kristi_ann_hunter.jpg",
@@ -5440,8 +5422,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Santamaría",
     "series": "Independiente",
     "genres": [
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/el__guila_y_la_lambda_pedro_santamar_a.jpg",
@@ -5530,8 +5511,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Santamaría",
     "series": "Independiente",
     "genres": [
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/okela_pedro_santamar_a.jpg",
@@ -5602,8 +5582,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Santamaría",
     "series": "Independiente",
     "genres": [
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/el_ateniense_pedro_santamar_a.jpg",
@@ -6144,8 +6123,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/las_l_grimas_de_julio_c_sar_jes_s_maeso_de_la_torr.jpg",
@@ -6316,8 +6294,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dante Alighieri",
     "series": "La Divina Comedia #3",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/para_so_dante_alighieri.jpg",
@@ -7618,8 +7595,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Piratas #2",
     "genres": [
-      "Novela negra y suspense",
-      "Mitología"
+      "Novela negra y suspense"
     ],
     "award": "",
     "cover": "covers/negreros_alberto_v_zquez_figueroa.jpg",
@@ -7671,8 +7647,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Piratas #3",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/le_n_bocanegra_alberto_v_zquez_figueroa.jpg",
@@ -7876,8 +7851,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Patricia Bonet",
     "series": "Chicago #2",
     "genres": [
-      "Romántica",
-      "Grecia Clásica"
+      "Romántica"
     ],
     "award": "",
     "cover": "covers/ginevra_patricia_bonet.jpg",
@@ -8406,9 +8380,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Julio César #2",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
-      "Antiguo Egipto"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/maldita_roma_santiago_posteguillo.jpg",
@@ -8426,8 +8398,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Julio César #3",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Antiguo Egipto"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/los_tres_mundos_santiago_posteguillo.jpg",
@@ -8444,8 +8415,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jesús Maeso de la Torre",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Grecia Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/comanche_jes_s_maeso_de_la_torre.jpg",
@@ -8668,8 +8638,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela negra y suspense",
-      "Novela histórica",
-      "Grecia Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_auriga_de_hispania_jes_s_maeso_de_la_torre.jpg",
@@ -9011,8 +8980,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pol Gise",
     "series": "Independiente",
     "genres": [
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/pandora__el_destino_de_la_humanidad_pol_gise.jpg",
@@ -9182,8 +9150,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pol Gise",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/h_rcules__el_h_roe_que_no_quiso_serlo_pol_gise.jpg",
@@ -9456,8 +9423,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Honore de Balzac",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/las_ilusiones_perdidas_honore_de_balzac.jpg",
@@ -9509,8 +9475,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pere Cervantes",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Mitología"
+      "Novela negra y suspense"
     ],
     "award": "",
     "cover": "covers/la_esp_a_de_cristal_pere_cervantes.jpg",
@@ -9751,8 +9716,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Mitología",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/las_locas_aventuras_de_la_mitolog_a_griega_andoni_.jpg",
@@ -10119,8 +10083,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Bram Stoker",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/dr_cula_bram_stoker.jpg",
@@ -10349,9 +10312,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ursula K. Le Guin",
     "series": "Independiente",
     "genres": [
-      "Fantasía",
-      "Mitología",
-      "Grecia Clásica"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/lavinia_ursula_k__le_guin.jpg",
@@ -10543,8 +10504,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Política y ciencias sociales",
-      "Mitología",
-      "Grecia Clásica"
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/breve_historia_de_la_mitolog_a_griega_fernando_l_p.jpg",
@@ -10959,7 +10919,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "Independiente",
     "genres": [
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/the__american_gods_neil_gaiman.jpg",
@@ -10976,8 +10936,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "Independiente",
     "genres": [
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/neverwhere_neil_gaiman.jpg",
@@ -11232,8 +11191,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip Pullman",
     "series": "La Materia Oscura #2",
     "genres": [
-      "Juvenil",
-      "Mitología"
+      "Juvenil"
     ],
     "award": "",
     "cover": "covers/la_daga_philip_pullman.jpg",
@@ -11302,8 +11260,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Africanus #1",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/africanus__el_hijo_del_c_nsul_santiago_posteguillo.jpg",
@@ -11354,8 +11311,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip Pullman",
     "series": "La Materia Oscura #1",
     "genres": [
-      "Juvenil",
-      "Mitología"
+      "Juvenil"
     ],
     "award": "",
     "cover": "covers/la_brujula_dorada_philip_pullman.jpg",
@@ -11389,8 +11345,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Elena Ferrante",
     "series": "Dos amigas #3",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_deudas_del_cuerpo_elena_ferrante.jpg",
@@ -11789,7 +11744,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Biografías y memorias",
-      "Historia"
+      "Historia",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/h_roes_jorge_marcos_baradit_morales.jpg",
@@ -11928,7 +11884,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Posteguillo",
     "series": "Africanus #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/la_traicion_de_roma_santiago_posteguillo.jpg",
@@ -12243,7 +12200,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "E. L. James",
     "series": "Cincuenta Sombras de Grey #1",
     "genres": [
-      "Literatura de los sentidos"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/cincuenta_sombras_de_grey_e__l__james.jpg",
@@ -13327,8 +13284,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Villalón",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_cielo_sobre_alejandro_luis_villal_n.jpg",
@@ -13692,7 +13648,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Historia de Judith y Eric #4",
     "genres": [
-      "Literatura de los sentidos"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/p_deme_lo_que_quieras_y_yo_te_lo_dar__megan_maxwel.jpg",
@@ -13709,8 +13665,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Mitología"
+      "Novela negra y suspense"
     ],
     "award": "",
     "cover": "covers/el_misterio_de_la_gu_a_de_ferrocarriles_agatha_chr.jpg",
@@ -13761,8 +13716,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Homero",
     "series": "Independiente",
     "genres": [
-      "Mitología",
-      "Grecia Clásica"
+      "Grecia Clásica",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/la_iliada_homero.jpg",
@@ -13797,8 +13752,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Mitología",
-      "Grecia Clásica"
+      "Grecia Clásica",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/la_odisea_homero.jpg",
@@ -13901,9 +13856,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Marcos Chicot",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_asesinato_de_arist_oacute_teles_marcos_chicot.jpg",
@@ -13973,8 +13926,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Madeline Miller",
     "series": "Independiente",
     "genres": [
-      "Grecia Clásica",
-      "Mitología"
+      "Grecia Clásica"
     ],
     "award": "",
     "cover": "covers/circe_madeline_miller.jpg",
@@ -14680,7 +14632,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alfonso Goizueta",
     "series": "Independiente",
     "genres": [
-      "Grecia Clásica",
       "Mitología"
     ],
     "award": "",
@@ -14904,8 +14855,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Grecia Clásica"
+      "Novela negra y suspense"
     ],
     "award": "",
     "cover": "covers/vivos_y_muertos_alberto_v_zquez_figueroa.jpg",
@@ -15127,8 +15077,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Romántica",
-      "Juvenil",
-      "Mitología"
+      "Juvenil"
     ],
     "award": "",
     "cover": "covers/la_noche_m_s_brillante_jennifer_l__armentrout.jpg",
@@ -15512,7 +15461,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #6",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Aventuras",
+      "Batallas Navales"
     ],
     "award": "",
     "cover": "covers/corsarios_de_levante_arturo_p_rez-reverte.jpg",
@@ -15725,8 +15675,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Romper el Círculo #2",
     "genres": [
-      "Romántica",
-      "Mitología"
+      "Romántica"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/volver_a_empezar_colleen_hoover.jpg",
@@ -15832,7 +15781,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Aventuras",
-      "Novela histórica"
+      "Novela histórica",
+      "Batallas Navales"
     ],
     "award": "",
     "cover": "covers/el_corsario_negro_emilio_salgari.jpg",
@@ -16089,8 +16039,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_tablero_de_la_reina_luis_zueco.jpg",
@@ -16602,7 +16551,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Chufo Lloréns",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/el_destino_de_los_h_roes_chufo_llor_ns.jpg",
@@ -16757,6 +16707,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aléxandros #1",
     "genres": [
       "Novela histórica",
+      "Roma Clásica",
       "Grecia Clásica"
     ],
     "award": "",
@@ -16775,6 +16726,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aléxandros #2",
     "genres": [
       "Novela histórica",
+      "Roma Clásica",
       "Grecia Clásica"
     ],
     "award": "",
@@ -16793,6 +16745,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aléxandros #3",
     "genres": [
       "Novela histórica",
+      "Roma Clásica",
       "Grecia Clásica"
     ],
     "award": "",
@@ -17453,8 +17406,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/un_lugar_llamado_libertad_ken_follett.jpg",
@@ -17576,8 +17528,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Novela negra y suspense",
-      "Romántica",
-      "Mitología"
+      "Romántica"
     ],
     "award": "",
     "cover": "covers/la_memoria_del_tiempo_lorena_franco.jpg",
@@ -17963,8 +17914,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las Siete Hermanas #2",
     "genres": [
       "Romántica",
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/la_hermana_tormenta_lucinda_riley.jpg",
@@ -17981,8 +17931,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #4",
     "genres": [
-      "Romántica",
-      "Mitología"
+      "Romántica"
     ],
     "award": "",
     "cover": "covers/la_hermana_perla_lucinda_riley.jpg",
@@ -17999,8 +17948,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #3",
     "genres": [
-      "Romántica",
-      "Mitología"
+      "Romántica"
     ],
     "award": "",
     "cover": "covers/la_hermana_sombra__la_historia_de_star_lucinda_ril.jpg",
@@ -18068,8 +18016,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #1",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_siete_hermanas_lucinda_riley.jpg",
@@ -18104,8 +18051,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las Siete Hermanas #5",
     "genres": [
       "Romántica",
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/la_hermana_luna_lucinda_riley.jpg",
@@ -18363,8 +18309,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colson Whitehead",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/los_chicos_de_la_nickel_colson_whitehead.jpg",
@@ -19290,8 +19235,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Noelia Medina",
     "series": "Dark Romance #2",
     "genres": [
-      "Romántica",
-      "Literatura de los sentidos"
+      "Romántica"
     ],
     "award": "",
     "cover": "covers/____porque_he_pecado_noelia_medina.jpg",
@@ -19479,7 +19423,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #1",
     "genres": [
-      "Literatura de los sentidos"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/compl_ceme_sara_cate.jpg",
@@ -19670,7 +19614,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #2",
     "genres": [
-      "Literatura de los sentidos"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/cont_mplame_sara_cate.jpg",
@@ -19704,7 +19648,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #3",
     "genres": [
-      "Literatura de los sentidos"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/comp_rteme_sara_cate.jpg",
@@ -19790,8 +19734,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #4",
     "genres": [
-      "Romántica",
-      "Literatura de los sentidos"
+      "Romántica"
     ],
     "award": "",
     "cover": "covers/consi_nteme_sara_cate.jpg",
@@ -20471,8 +20414,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Mitología"
+      "Novela negra y suspense"
     ],
     "award": "",
     "cover": "covers/el_misterioso_caso_de_styles_agatha_christie.jpg",
@@ -21126,9 +21068,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Ilion #3",
     "genres": [
       "Fantasía",
-      "Novela histórica",
-      "Mitología",
-      "Grecia Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/olympo_i_-_ii_dan_simmons.jpg",
@@ -21162,9 +21102,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dan Simmons",
     "series": "Ilion #2",
     "genres": [
-      "Fantasía",
-      "Mitología",
-      "Grecia Clásica"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/la_rebeli_n_dan_simmons.jpg",
@@ -21181,9 +21119,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dan Simmons",
     "series": "Ilion #1",
     "genres": [
-      "Fantasía",
-      "Mitología",
-      "Grecia Clásica"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/el_asedio_dan_simmons.jpg",
@@ -21269,6 +21205,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Odisea espacial #2",
     "genres": [
       "Fantasía",
+      "Grecia Clásica",
       "Mitología"
     ],
     "award": "",
@@ -21286,8 +21223,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arantza Portabales",
     "series": "Inspectores Abad y Barroso #2",
     "genres": [
-      "Novela negra y suspense",
-      "Mitología"
+      "Novela negra y suspense"
     ],
     "award": "",
     "cover": "covers/la_vida_secreta_de__rsula_bas_arantza_portabales.jpg",
@@ -21356,6 +21292,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Odisea espacial #1",
     "genres": [
       "Fantasía",
+      "Grecia Clásica",
       "Mitología"
     ],
     "award": "",
