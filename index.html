@@ -225,6 +225,7 @@
       <select id="sagaSel"><option value="">Todas las sagas</option></select>
       <select id="genreSelect"><option value="">Todos los géneros</option></select>
       <select id="sortSelect">
+        <option value="saga_asc">Ordenar: Saga (1 → 9)</option>
         <option value="added_desc" selected>Ordenar: Añadidos recientemente</option>
         <option value="title">Ordenar: Título (A-Z)</option>
         <option value="author">Ordenar: Autor (A-Z)</option>
@@ -327,6 +328,14 @@
       }
 
       res.sort(function(a, b){
+        if (ord === 'saga_asc') {
+          var ma = (a.series || '').match(/#(\d+(?:\.\d+)?)/);
+          var mb = (b.series || '').match(/#(\d+(?:\.\d+)?)/);
+          var na = ma ? parseFloat(ma[1]) : 999999;
+          var nb = mb ? parseFloat(mb[1]) : 999999;
+          if (na !== nb) return na - nb;
+          return (a.title || '').localeCompare(b.title || '');
+        }
         var la = a.libro, lb = b.libro;
         if(ord==='added_desc'){
           var aa = parseFloat(la.addedAt) || 0;
@@ -484,9 +493,9 @@
       document.getElementById('authorSelect').value = '';
       document.getElementById('genreSelect').value = '';
       document.getElementById('sagaSel').value = '';
-      // Quitar el numero "#1", "#5", etc. para buscar la saga completa en el buscador
       var sagaLimpia = rawSeries.replace(/\s*#\d+.*$/, '').trim();
       document.getElementById('searchInput').value = sagaLimpia;
+      document.getElementById('sortSelect').value = 'saga_asc';
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -509,7 +518,7 @@
       render();
       document.getElementById('searchInput').oninput = render;
       document.getElementById('authorSelect').onchange = render;
-      document.getElementById('sagaSel').onchange = render;
+      document.getElementById('sagaSel').onchange = function(){ if (this.value) { document.getElementById('sortSelect').value = 'saga_asc'; } render(); };
       document.getElementById('genreSelect').onchange = render;
       document.getElementById('sortSelect').onchange = render;
       document.getElementById('modalClose').onclick = cerrar;
