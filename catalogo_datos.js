@@ -61,8 +61,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #1",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/jerusal_n_j__j__ben_tez.jpg",
@@ -79,8 +78,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #3",
     "genres": [
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/saidan_j__j__ben_tez.jpg",
@@ -97,8 +95,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #5",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/cesarea_j__j__ben_tez.jpg",
@@ -115,7 +112,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #10",
     "genres": [
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_d_a_del_rel_mpago_j__j__ben_tez.jpg",
@@ -205,6 +202,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Juvenil",
+      "Thriller de Espionaje",
       "Thriller Romántico",
       "Romance"
     ],
@@ -658,8 +656,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Realismo mágico",
-      "Clásicos imprescindibles",
-      "Thriller de Espionaje"
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/cr_nica_de_una_muerte_anunciada_gabriel_garcia_mar.jpg",
@@ -928,8 +925,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_diamante_de_moonfleet_arturo_p_rez-reverte.jpg",
@@ -1264,7 +1260,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Cercas",
     "series": "Terra Alta #2",
     "genres": [
-      "Thriller de Espionaje",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -2030,8 +2025,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "The Sandman #1",
     "genres": [
       "Novela contemporánea",
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/el_sue_o_de_los_justos_neil_gaiman.jpg",
@@ -2049,8 +2043,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "The Sandman #2",
     "genres": [
       "Novela histórica",
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/segundo_acto_neil_gaiman.jpg",
@@ -2068,8 +2061,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "The Sandman #3",
     "genres": [
       "Novela contemporánea",
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/tercer_acto_neil_gaiman.jpg",
@@ -2541,8 +2533,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #2",
     "genres": [
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/masada_j__j__ben_tez.jpg",
@@ -2559,8 +2550,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #4",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/nazaret_j__j__ben_tez.jpg",
@@ -2577,8 +2567,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #6",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/herm_n_j__j__ben_tez.jpg",
@@ -2595,8 +2584,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #7",
     "genres": [
-      "Novela histórica",
-      "Mitología"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/nahum_j__j__ben_tez.jpg",
@@ -2613,8 +2601,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #8",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/jord_n_j__j__ben_tez.jpg",
@@ -2631,8 +2618,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #9",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/can__j__j__ben_tez.jpg",
@@ -2649,8 +2635,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #11",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_diario_de_eliseo_j__j__ben_tez.jpg",
@@ -3282,8 +3267,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela histórica",
       "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/los_pacientes_del_doctor_garc_a_almudena_grandes.jpg",
@@ -3878,7 +3862,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #10",
     "genres": [
       "Novela contemporánea",
-      "Thriller de Espionaje",
       "Romance",
       "Literatura de los sentidos"
     ],
@@ -5193,8 +5176,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #12",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/bel_n_j__j__ben_tez.jpg",
@@ -6050,7 +6032,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Matt Killeen",
     "series": "Independiente",
     "genres": [
-      "Thriller de Espionaje"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_esp_a_de_hitler_matt_killeen.jpg",
@@ -6102,8 +6084,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Realismo mágico",
-      "Thriller de Espionaje"
+      "Realismo mágico"
     ],
     "award": "",
     "cover": "covers/la_pen_nsula_de_las_casas_vac_as_david_ucl_s.jpg",
@@ -6544,8 +6525,7 @@ const DATOS_AUDIOLIBROS = [
       "Historia",
       "Novela histórica",
       "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller de Espionaje"
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/retaguardia_roja__violencia_y_revolucion_en_la_gue.jpg",
@@ -6768,6 +6748,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #3",
     "genres": [
+      "Thriller de Espionaje",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -6959,7 +6940,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Novela histórica contemporánea",
       "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7015,7 +6995,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Novela histórica contemporánea",
       "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7089,7 +7068,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Novela histórica contemporánea",
       "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7110,7 +7088,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Novela histórica contemporánea",
       "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7148,7 +7125,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Novela histórica contemporánea",
       "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7610,7 +7586,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Infantil",
-      "Thriller de Espionaje",
       "Chile"
     ],
     "award": "",
@@ -9803,7 +9778,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pere Cervantes",
     "series": "Independiente",
     "genres": [
-      "Thriller de Espionaje"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_esp_a_de_cristal_pere_cervantes.jpg",
@@ -10322,7 +10297,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Thriller de Espionaje",
       "Ciencia Ficción"
     ],
     "award": "",
@@ -10992,8 +10966,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_piel_del_tambor_arturo_p_rez-reverte.jpg",
@@ -11047,7 +11020,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Novela histórica contemporánea",
       "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -11068,7 +11040,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Novela histórica contemporánea",
       "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -11157,8 +11128,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_italiano_arturo_p_rez-reverte.jpg",
@@ -11178,8 +11148,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_problema_final_arturo_p_rez-reverte.jpg",
@@ -11199,8 +11168,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/revoluci_n_arturo_p_rez-reverte.jpg",
@@ -11324,8 +11292,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "Independiente",
     "genres": [
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/neverwhere_neil_gaiman.jpg",
@@ -13088,7 +13055,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sonsoles Ónega",
     "series": "Independiente",
     "genres": [
-      "Thriller de Espionaje"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/llevar__tu_nombre_sonsoles__nega.jpg",
@@ -13794,8 +13761,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Francisco Cruz",
     "series": "Independiente",
     "genres": [
-      "Política y ciencias sociales",
-      "Thriller de Espionaje"
+      "Política y ciencias sociales"
     ],
     "award": "",
     "cover": "covers/garc_a_luna__el_se_or_de_la_muerte_francisco_cruz.jpg",
@@ -15458,7 +15424,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Linwood Barclay",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/nunca_apartes_la_mirada_linwood_barclay.jpg",
@@ -15543,7 +15510,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Don Winslow",
     "series": "Independiente",
     "genres": [
-      "Thriller de Espionaje",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -15651,7 +15617,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Novela histórica contemporánea",
       "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -15907,7 +15872,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -15956,7 +15920,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -15980,7 +15943,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16004,7 +15966,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16028,7 +15989,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16052,7 +16012,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16094,7 +16053,6 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16597,8 +16555,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Medieval #2",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_ciudad_luis_zueco.jpg",
@@ -16616,8 +16573,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Medieval #1",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_castillo_luis_zueco.jpg",
@@ -16635,8 +16591,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Medieval #3",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_monasterio_luis_zueco.jpg",
@@ -16675,8 +16630,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_club_dumas_arturo_p_rez-reverte.jpg",
@@ -16837,8 +16791,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_tabla_de_flandes_arturo_p_rez-reverte.jpg",
@@ -16858,8 +16811,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/sidi__spanish_edition__arturo_p_rez-reverte.jpg",
@@ -16879,8 +16831,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/l_nea_de_fuego_arturo_p_rez-reverte.jpg",
@@ -16921,8 +16872,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_carta_esf_rica_arturo_p_rez-reverte.jpg",
@@ -16978,7 +16928,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Thriller de Espionaje",
       "Aventuras Espaciales",
       "Los favoritos de Juan"
     ],
@@ -17988,8 +17937,7 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela histórica",
       "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
-      "Thriller de Espionaje"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/un_lugar_llamado_libertad_ken_follett.jpg",
@@ -18184,7 +18132,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Henrik Fexeus",
     "series": "saga de Mina y Vincent #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_mentalista_henrik_fexeus.jpg",
@@ -19109,7 +19057,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Thriller de Espionaje",
       "Novela Negra / Policial",
       "Ciencia Ficción"
     ],
@@ -19163,8 +19110,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los Reyes Malditos #7",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Thriller de Espionaje"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/de_c_mo_un_rey_perdi__francia_maurice_druon.jpg",
@@ -19198,8 +19144,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Boyne",
     "series": "Independiente",
     "genres": [
-      "Novela histórica contemporánea",
-      "Thriller de Espionaje"
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_casa_del_prop_sito_especial_john_boyne.jpg",
@@ -19251,8 +19196,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Druon",
     "series": "Los Reyes Malditos #5",
     "genres": [
-      "Novela contemporánea",
-      "Thriller de Espionaje"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_loba_de_francia_maurice_druon.jpg",
@@ -19586,7 +19530,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Arsene Lupin #7",
     "genres": [
       "Novela contemporánea",
-      "Thriller de Espionaje",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -19811,7 +19754,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "S.T. Abby",
     "series": "Mindf*ck Series #1",
     "genres": [
-      "Novela contemporánea"
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/peligro__the_risk__s_t__abby.jpg",
@@ -19828,7 +19771,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Noelia Medina",
     "series": "Dark Romance #1",
     "genres": [
-      "Novela contemporánea"
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/perd_neme__padre____noelia_medina.jpg",
@@ -19845,7 +19788,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Noelia Medina",
     "series": "Dark Romance #2",
     "genres": [
-      "Novela contemporánea"
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/____porque_he_pecado_noelia_medina.jpg",
@@ -19880,7 +19823,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "S.T. Abby",
     "series": "Mindf*ck Series #2",
     "genres": [
-      "Novela contemporánea"
+      "Literatura de los sentidos"
     ],
     "award": "",
     "cover": "covers/sidetracked_s_t__abby.jpg",
@@ -20305,8 +20248,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "José Saramago",
     "series": "Independiente",
     "genres": [
-      "Fantasía",
-      "Thriller de Espionaje"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/las_intermitencias_de_la_muerte_jos__saramago.jpg",
@@ -21337,8 +21279,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_isla_de_la_mujer_dormida_arturo_p_rez-reverte.jpg",
@@ -21425,7 +21366,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Martha Wells",
     "series": "Los diarios de Matabot #3",
     "genres": [
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/protocolo_rebelde_martha_wells.jpg",
@@ -21460,7 +21403,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Martha Wells",
     "series": "Los diarios de Matabot #1",
     "genres": [
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/sistemas_cr_ticos_martha_wells.jpg",
@@ -21478,7 +21423,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los diarios de Matabot #2",
     "genres": [
       "Fantasía",
-      "Thriller de Espionaje"
+      "Aventuras Espaciales",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/condici_n_artificial_martha_wells.jpg",
@@ -21530,8 +21476,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ann Leckie",
     "series": "Imperial Radch #1",
     "genres": [
-      "Fantasía",
-      "Thriller de Espionaje"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/justicia_auxiliar_ann_leckie.jpg",
@@ -21833,7 +21778,6 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Clásicos imprescindibles",
-      "Thriller de Espionaje",
       "Aventuras Espaciales"
     ],
     "award": "",
@@ -21922,7 +21866,6 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Clásicos imprescindibles",
-      "Thriller de Espionaje",
       "Aventuras Espaciales"
     ],
     "award": "",
@@ -21957,7 +21900,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristian Perfumo",
     "series": "Laura Badía, criminalista #4",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_coleccionista_de_flechas_cristian_perfumo.jpg",
@@ -21974,7 +21918,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristian Perfumo",
     "series": "Laura Badía, criminalista #1",
     "genres": [
-      "Thriller de Espionaje",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -22079,7 +22022,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristian Perfumo",
     "series": "Trilogía de la Patagonia #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_secreto_sumergido_cristian_perfumo.jpg",
@@ -22148,7 +22092,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristian Perfumo",
     "series": "Laura Badía, criminalista #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_ladrones_de_entrevientos_cristian_perfumo.jpg",
@@ -22165,7 +22110,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristian Perfumo",
     "series": "Trilogía de la Patagonia #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/d_nde_enterr__a_fabiana_orquera_cristian_perfumo.jpg",
@@ -22502,8 +22448,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_h_sar_arturo_p_rez-reverte.jpg",
@@ -22520,7 +22465,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pol Gise",
     "series": "Independiente",
     "genres": [
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/hades__el_dios_menos_malo_pol_gise.jpg",
@@ -22682,8 +22627,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #2",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "Thriller de Espionaje"
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/conciencia_de_contrabandista_j_s__morin.jpg",
@@ -22950,7 +22894,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #10",
     "genres": [
-      "Thriller de Espionaje",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -23562,7 +23505,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paul Pen",
     "series": "Independiente",
     "genres": [
-      "Thriller de Espionaje"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/fuegos_artificiales_paul_pen.jpg",
@@ -23616,8 +23559,7 @@ const DATOS_AUDIOLIBROS = [
       "Novela histórica",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller de Espionaje"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_hip_tesis_m_s_peligrosa_arturo_p_rez-reverte.jpg",
@@ -23739,8 +23681,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Miguel Zunzunegui",
     "series": "Trilogía de la Independencia #1",
     "genres": [
-      "Novela histórica",
-      "Thriller de Espionaje"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_misterio_del__guila_juan_miguel_zunzunegui.jpg",
