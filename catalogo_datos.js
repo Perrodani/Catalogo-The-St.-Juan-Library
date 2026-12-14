@@ -5,7 +5,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada"
     ],
     "award": "",
     "cover": "covers/el_hombre_de_la_mascara_de_hierro_alejandro_dumas.jpg",
@@ -39,8 +39,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Almudena Grandes",
     "series": "Episodios de una Guerra Interminable #5",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Ciencia Ficción Militar",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_madre_de_frankenstein_-_agon_a_y_muerte_de_auro.jpg",
@@ -111,7 +112,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #10",
     "genres": [
-      "Novela negra y suspense",
       "Mitología"
     ],
     "award": "",
@@ -129,7 +129,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Inspectora Elena Blanco #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_red_p_rpura_carmen_mola.jpg",
@@ -180,7 +181,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Thriller Romántico",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/9_de_noviembre_colleen_hoover.jpg",
@@ -197,8 +199,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Romántica",
-      "Juvenil"
+      "Juvenil",
+      "Thriller Romántico",
+      "Romance"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/nunca_nunca_colleen_hoover.jpg",
@@ -215,9 +218,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga] #6",
     "genres": [
-      "Romántica",
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/viento_y_ceniza__diana_gabaldon.jpg",
@@ -268,7 +270,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #1",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_silencio_de_la_ciudad_blanca_eva_garc_a_s_enz_d.jpg",
@@ -302,7 +305,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Chufo Lloréns",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/te_dar__la_tierra__chufo_llor_ns.jpg",
@@ -337,7 +340,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Japón Feudal"
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/shogun_james_clavell.jpg",
@@ -354,7 +357,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/sherlock_holmes__la_colecci_n_completa_arthur_cona.jpg",
@@ -371,7 +376,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dolores Redondo",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/todo_esto_te_dar__dolores_redondo.jpg",
@@ -405,7 +410,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paloma Sánchez-Garnica",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/_ltimos_d_as_en_berl_n_paloma_s_nchez-garnica.jpg",
@@ -440,7 +445,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/la_primera_guerra_mundial_contada_para_esc_pticos_.jpg",
@@ -457,7 +463,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Chloe Bennett #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/al_l_mite_de_la_cordura_lorena_franco.jpg",
@@ -474,7 +480,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Rebecca Yarros",
     "series": "Empíreo #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "🏆 Bestseller",
@@ -594,7 +599,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/cinco_cerditos_agatha_christie.jpg",
@@ -628,7 +634,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gabriel Garcia Marquez",
     "series": "Independiente",
     "genres": [
-      "Realismo mágico"
+      "Realismo mágico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/cr_nica_de_una_muerte_anunciada_gabriel_garcia_mar.jpg",
@@ -645,7 +652,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ray Bradbury",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/cuentos_ray_bradbury.jpg",
@@ -662,7 +670,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fiodor Dostoiewski",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/crimen_y_castigo_fiodor_dostoiewski.jpg",
@@ -696,7 +705,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip K. Dick",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/cuentos_completos_i_philip_k__dick.jpg",
@@ -832,7 +842,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Cercas",
     "series": "Terra Alta #3",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_castillo_de_barbazul_javier_cercas.jpg",
@@ -884,7 +894,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_diamante_de_moonfleet_arturo_p_rez-reverte.jpg",
@@ -935,7 +947,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #1",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_paciente_juan_g_mez-jurado.jpg",
@@ -952,7 +965,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Gwynne",
     "series": "Hermanos de Sangre #2",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -970,7 +982,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ager Aguirre",
     "series": "Thrillers en la península ibérica #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_monasterio_de_piedra_ager_aguirre.jpg",
@@ -1055,7 +1068,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Chloe Bennett #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_secreto_de_la_se_ora_byrne_lorena_franco.jpg",
@@ -1208,7 +1221,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Cercas",
     "series": "Terra Alta #2",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/independencia_javier_cercas.jpg",
@@ -1225,7 +1238,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Basil Liddell Hart",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/historia_de_la_segunda_guerra_mundial_basil_liddel.jpg",
@@ -1259,7 +1273,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Trilogía Involuntaria #3, Saga del Valle #4",
     "genres": [
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/la_casa_de_los_esp_ritus_isabel_allende.jpg",
@@ -1310,7 +1325,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stieg Larsson",
     "series": "Millenium #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_chica_que_so_aba_con_una_cerilla_y_un_bid_n_de_.jpg",
@@ -1327,7 +1343,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "José Javier Esparza",
     "series": "Independiente",
     "genres": [
-      "Historia"
+      "Historia",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_cruzada_del_oc_ano_jos__javier_esparza.jpg",
@@ -1344,7 +1361,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ager Aguirre",
     "series": "Thrillers en la península ibérica #4",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_cueva_de_la_doncella_ager_aguirre.jpg",
@@ -1412,7 +1430,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Robert Louis Stevenson",
     "series": "Independiente",
     "genres": [
-      "Aventuras"
+      "Ficción de Piratas y Corsarios",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_isla_del_tesoro_robert_louis_stevenson.jpg",
@@ -1429,7 +1448,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Gwynne",
     "series": "Hermanos de Sangre #3",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -1498,7 +1516,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paloma Sánchez-Garnica",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_sonata_del_silencio_paloma_s_nchez-garnica.jpg",
@@ -1515,7 +1533,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mark Twain",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_aventuras_de_huckleberry_finn_mark_twain.jpg",
@@ -1532,7 +1551,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mark Twain",
     "series": "Independiente",
     "genres": [
-      "Infantil"
+      "Infantil",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_aventuras_de_tom_sawyer_mark_twain.jpg",
@@ -1549,7 +1569,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Rafael Tarradas Bultó",
     "series": "Segunda Guerra Mundial #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/la_voz_de_los_valientes_rafael_tarradas_bult_.jpg",
@@ -1635,7 +1656,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/mediohombre__lber_v_zquez.jpg",
@@ -1686,7 +1707,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Herman Melville",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/moby_dick_herman_melville.jpg",
@@ -1927,7 +1949,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/tercios_jos__javier_esparza.jpg",
@@ -2070,7 +2093,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/la_segunda_guerra_mundial_contada_para_esc_pticos_.jpg",
@@ -2104,7 +2128,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Rebecca Yarros",
     "series": "Empíreo #3",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/alas_de__nix_rebecca_yarros.jpg",
@@ -2174,7 +2198,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ager Aguirre",
     "series": "Killer Cards #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/escalera_de_cr_menes_ager_aguirre.jpg",
@@ -2227,7 +2252,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dolores Redondo",
     "series": "Trilogía del Baztán #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_cara_norte_del_coraz_n_dolores_redondo.jpg",
@@ -2244,7 +2269,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stieg Larsson",
     "series": "Millenium #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_reina_en_el_palacio_de_las_corrientes_de_aire__.jpg",
@@ -2329,7 +2354,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/marina_carlos_ruiz_zaf_n.jpg",
@@ -2347,7 +2373,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada"
     ],
     "award": "",
     "cover": "covers/los_3_mosqueteros_alejandro_dumas.jpg",
@@ -2365,7 +2391,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada"
     ],
     "award": "",
     "cover": "covers/veinte_a_os_desp_es_alejandro_dumas.jpg",
@@ -2383,7 +2409,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada"
     ],
     "award": "",
     "cover": "covers/los_tres_mosqueteros_alejandro_dumas.jpg",
@@ -2401,7 +2427,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada"
     ],
     "award": "",
     "cover": "covers/el_conde_de_montecristo_alejandro_dumas.jpg",
@@ -2489,7 +2515,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #7",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
       "Mitología"
     ],
@@ -2562,7 +2587,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_novia_gitana_carmen_mola.jpg",
@@ -2579,7 +2604,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Inspectora Elena Blanco #5",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_clan_carmen_mola.jpg",
@@ -2596,7 +2622,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_infierno_carmen_mola.jpg",
@@ -2613,7 +2640,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_bestia_carmen_mola.jpg",
@@ -2664,7 +2692,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Thriller Romántico",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/coraz_n_roto_colleen_hoover.jpg",
@@ -2681,7 +2710,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Romántico",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/a_pesar_de_ti__colleen_hoover.jpg",
@@ -2698,7 +2729,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Romántico",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/ugly_love__p_deme_cualquier_cosa_menos_amor_collee.jpg",
@@ -2715,7 +2748,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Romper el Círculo #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Romántico",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/romper_el_c_rculo_colleen_hoover.jpg",
@@ -2732,7 +2767,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Romántico",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/verity__la_sombra_de_un_enga_o_colleen_hoover.jpg",
@@ -2749,8 +2786,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga] #1",
     "genres": [
-      "Romántica",
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/forastera_diana_gabaldon.jpg",
@@ -2767,7 +2804,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga] #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/viajera_diana_gabaldon.jpg",
@@ -2784,7 +2822,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga] #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/atrapada_en_el_tiempo_diana_gabaldon.jpg",
@@ -2801,7 +2840,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga] #4",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/tambores_de_oto_o_diana_gabaldon.jpg",
@@ -2818,7 +2858,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga] #5",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/la_cruz_ardiente_diana_gabaldon.jpg",
@@ -2835,7 +2876,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga] #7",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/ecos_del_pasado_diana_gabaldon.jpg",
@@ -2852,7 +2894,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga]",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/siete_piedras_para_resistir_o_caer_diana_gabaldon.jpg",
@@ -2869,7 +2912,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Saga Forastera [Outlander Saga] #8",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/escrito_con_la_sangre_de_mi_coraz_n_diana_gabaldon.jpg",
@@ -2886,7 +2930,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Lord John #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/lord_john_y_un_asunto_privado_diana_gabaldon.jpg",
@@ -2903,7 +2948,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Lord John #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/lord_john_y_la_mano_del_diablo_diana_gabaldon.jpg",
@@ -2920,7 +2966,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Lord John #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/lord_john_y_la_hermandad_de_la_espada_diana_gabald.jpg",
@@ -2937,7 +2984,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Diana Gabaldon",
     "series": "Lord John #5",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/lord_john_y_el_prisionero_escoc_ces_diana_gabaldon.jpg",
@@ -2954,7 +3002,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "Cementerio de los libros olvidados #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_prisionero_del_cielo_carlos_ruiz_zaf_n.jpg",
@@ -2971,7 +3020,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "Cementerio de los libros olvidados #4",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_laberinto_de_los_esp_ritus_carlos_ruiz_zaf_n.jpg",
@@ -2988,7 +3038,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "Cementerio de los libros olvidados #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_juego_del_angel_carlos_ruiz_zaf_n.jpg",
@@ -3005,7 +3056,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "Cementerio de los libros olvidados #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_sombra_del_viento_carlos_ruiz_zaf_n.jpg",
@@ -3073,7 +3125,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Almudena Grandes",
     "series": "Episodios de una Guerra Interminable #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ciencia Ficción Militar"
     ],
     "award": "",
     "cover": "covers/in_s_y_la_alegr_a_almudena_grandes.jpg",
@@ -3090,7 +3143,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Almudena Grandes",
     "series": "Episodios de una Guerra Interminable #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ciencia Ficción Militar"
     ],
     "award": "",
     "cover": "covers/el_lector_de_julio_verne_almudena_grandes.jpg",
@@ -3107,7 +3161,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Almudena Grandes",
     "series": "Episodios de una Guerra Interminable #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ciencia Ficción Militar"
     ],
     "award": "",
     "cover": "covers/las_tres_bodas_de_manolita_almudena_grandes.jpg",
@@ -3124,7 +3179,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Almudena Grandes",
     "series": "Episodios de una Guerra Interminable #4",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje",
+      "Ciencia Ficción Militar"
     ],
     "award": "",
     "cover": "covers/los_pacientes_del_doctor_garc_a_almudena_grandes.jpg",
@@ -3294,7 +3352,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/emma_jane_austen.jpg",
@@ -3350,7 +3409,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_gran_aventura_de_los_griegos_javier_negrete.jpg",
@@ -3367,7 +3427,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Aventuras"
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/de_la_tierra_a_la_luna_julio_verne.jpg",
@@ -3384,7 +3445,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Aventuras"
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/dos_a_os_de_vacaciones_julio_verne.jpg",
@@ -3402,7 +3464,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Infantil",
-      "Aventuras"
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_vuelta_al_mundo_en_80_d_as_julio_verne.jpg",
@@ -3419,7 +3482,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Aventuras"
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/viaje_al_centro_de_la_tierra_julio_verne.jpg",
@@ -3436,7 +3500,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Aventuras"
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/miguel_strogoff_julio_verne.jpg",
@@ -3453,7 +3518,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Aventuras"
+      "Ficción Naval",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/veinte_mil_leguas_de_viaje_submarino_julio_verne.jpg",
@@ -3470,7 +3537,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "La trilogía de la niebla #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_pr_ncipe_de_la_niebla_carlos_ruiz_zaf_n.jpg",
@@ -3487,7 +3555,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "La trilogía de la niebla #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/las_luces_de_septiembre_carlos_ruiz_zaf_n.jpg",
@@ -3504,7 +3573,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "La trilogía de la niebla #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_palacio_de_la_medianoche_carlos_ruiz_zaf_n.jpg",
@@ -3522,6 +3592,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #2",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3540,6 +3611,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #3",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3558,6 +3630,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #1",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3576,6 +3649,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #4",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3594,6 +3668,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #6",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3612,6 +3687,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #5",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3630,6 +3706,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #7",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3648,6 +3725,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #8",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3666,6 +3744,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #9",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3684,6 +3763,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las guerreras Maxwell #10",
     "genres": [
       "Novela contemporánea",
+      "Thriller de Espionaje",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -3701,7 +3782,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Noah Evans",
     "series": "Océanos del tiempo #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/buscando_al_lobo_de_las_highlands_noah_evans.jpg",
@@ -3718,7 +3800,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Noah Evans",
     "series": "Océanos del tiempo #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/oc_anos_del_tiempo_noah_evans.jpg",
@@ -3735,7 +3818,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Noah Evans",
     "series": "Océanos del tiempo #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_canto_del_cuerno_noah_evans.jpg",
@@ -3753,8 +3837,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #4",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/operaci_n_mauricio_patrick_o_brian.jpg",
@@ -3772,8 +3855,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #3",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/la_fragata_surprise_patrick_o_brian.jpg",
@@ -3791,8 +3873,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #2",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/capit_n_de_nav_o_patrick_o_brian.jpg",
@@ -3810,8 +3891,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #5",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/isla_desolaci_n_patrick_o_brian.jpg",
@@ -3829,8 +3909,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #6",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/episodios_de_una_guerra_patrick_o_brian.jpg",
@@ -3848,8 +3927,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #8",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/misi_n_en_jonia_patrick_o_brian.jpg",
@@ -3867,8 +3945,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #7",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/el_ayudante_del_cirujano_patrick_o_brian.jpg",
@@ -3886,8 +3963,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #9",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/el_puerto_de_la_traici_n_patrick_o_brian.jpg",
@@ -3905,8 +3981,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #11",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/el_reverso_de_la_medalla_patrick_o_brian.jpg",
@@ -3924,8 +3999,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #10",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/la_costa_m_s_lejana_del_mundo_patrick_o_brian.jpg",
@@ -3943,8 +4017,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #13",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/trece_salvas_de_honor_patrick_o_brian.jpg",
@@ -3962,8 +4035,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #14",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/la_goleta_nutmeg_patrick_o_brian.jpg",
@@ -3981,8 +4053,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #15",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/clarissa_oakes__poliz_n_a_bordo_patrick_o_brian.jpg",
@@ -4000,8 +4071,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #16",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/un_mar_oscuro_como_el_oporto_patrick_o_brian.jpg",
@@ -4019,8 +4089,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #17",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/el_comodoro_patrick_o_brian.jpg",
@@ -4038,8 +4107,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #18",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/almirante_en_tierra_patrick_o_brian.jpg",
@@ -4057,8 +4125,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #19",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/los_cien_d_as_patrick_o_brian.jpg",
@@ -4076,8 +4143,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #20",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/azul_en_la_mesana_patrick_o_brian.jpg",
@@ -4095,8 +4161,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #1",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/capit_n_mar_y_guerra_patrick_o_brian.jpg",
@@ -4147,7 +4212,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sarah J. Maas",
     "series": "Una Corte de Rosas y Espinas #1",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/una_corte_de_rosas_y_espinas_1_sarah_j__maas.jpg",
@@ -4250,8 +4315,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #12",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción Naval",
+      "Ficción de Piratas y Corsarios"
     ],
     "award": "",
     "cover": "covers/la_patente_de_corso_patrick_o_brian.jpg",
@@ -4302,7 +4367,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "César Pérez Gellida",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "🏆 Premio Nadal",
     "cover": "covers/bajo_tierra_seca_c_sar_p_rez_gellida.jpg",
@@ -4370,8 +4435,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "La historia de Clarice #1",
     "genres": [
-      "Novela negra y suspense",
-      "Ciencia ficción",
       "Fantasía",
       "Novela histórica"
     ],
@@ -4390,7 +4453,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Eslava Galán",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -4408,8 +4470,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "La historia de Clarice #6",
     "genres": [
-      "Novela negra y suspense",
-      "Ciencia ficción",
       "Fantasía",
       "Novela histórica"
     ],
@@ -4445,7 +4505,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Las doce puertas #8",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -4463,8 +4522,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "La historia de Clarice #2",
     "genres": [
-      "Novela negra y suspense",
-      "Ciencia ficción",
       "Fantasía",
       "Novela histórica"
     ],
@@ -4483,8 +4540,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "La historia de Clarice #4",
     "genres": [
-      "Novela negra y suspense",
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -4502,7 +4557,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Las doce puertas #7",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -4554,8 +4608,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "La historia de Clarice #3",
     "genres": [
-      "Novela negra y suspense",
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -4590,7 +4642,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Las doce puertas #5",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -4608,7 +4659,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Las doce puertas #1",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -4626,9 +4676,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "La historia de Clarice #5",
     "genres": [
-      "Novela negra y suspense",
-      "Romántica",
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -4664,7 +4711,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Miguel de león",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/los_amores_perdidos_miguel_de_le_n.jpg",
@@ -4681,7 +4728,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Las doce puertas #9",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -4699,7 +4745,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pilar Gonzalez Alvarez",
     "series": "La detective #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/miradas_de_humo_pilar_gonzalez_alvarez.jpg",
@@ -4716,7 +4762,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Las doce puertas #2",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -4734,7 +4779,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Vallés",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -4786,7 +4830,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pilar Gonzalez Alvarez",
     "series": "La detective #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/silencios_de_niebla_pilar_gonzalez_alvarez.jpg",
@@ -4803,7 +4847,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Las doce puertas #3",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -4906,8 +4949,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Romántica",
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/orgullo_y_prejuicio_jane_austen.jpg",
@@ -4941,7 +4984,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "George R. R. Martin",
     "series": "Juego de Tronos #3",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -4959,7 +5001,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "George R. R. Martin",
     "series": "Juego de Tronos #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -4977,7 +5018,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #3",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_se_ores_del_tiempo_eva_garc_a_s_enz_de_urturi.jpg",
@@ -5012,7 +5054,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Gwynne",
     "series": "Hermanos de Sangre #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -5030,7 +5071,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stieg Larsson",
     "series": "Millenium #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_hombres_que_no_amaban_a_las_mujeres__serie_mil.jpg",
@@ -5047,7 +5088,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Cercas",
     "series": "Terra Alta #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/terra_alta_javier_cercas.jpg",
@@ -5064,7 +5105,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #0",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_cicatriz_de_m_nica_-_precuela_luis_a__santamar_.jpg",
@@ -5081,7 +5123,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_ritos_del_agua_eva_garc_a_s_enz_de_urturi.jpg",
@@ -5098,7 +5142,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/entre_viejos_desconocidos_luis_a__santamar_a.jpg",
@@ -5115,7 +5159,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/entre_l_neas_luis_a__santamar_a.jpg",
@@ -5132,7 +5176,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/entre_bambalinas_luis_a__santamar_a.jpg",
@@ -5149,7 +5193,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/secretos_entrelazados_luis_a__santamar_a.jpg",
@@ -5166,7 +5210,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/heridas_abiertas_luis_a__santamar_a.jpg",
@@ -5183,7 +5227,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis David Pérez",
     "series": "Inspectora Escudero #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_ladr_n_de_miedos_luis_david_p_rez.jpg",
@@ -5200,7 +5244,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis David Pérez",
     "series": "Inspectora Escudero #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_ladr_n_de_letras_luis_david_p_rez.jpg",
@@ -5217,7 +5261,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/asuntos_pendientes_luis_a__santamar_a.jpg",
@@ -5234,7 +5278,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis David Pérez",
     "series": "Inspectora Escudero #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_ladr_n_de_barro_luis_david_p_rez.jpg",
@@ -5251,7 +5295,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_precio_del_silencio_luis_a__santamar_a.jpg",
@@ -5285,7 +5329,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis David Pérez",
     "series": "Inspectora Escudero #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_ladr_n_de_silencios_luis_david_p_rez.jpg",
@@ -5302,7 +5346,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis David Pérez",
     "series": "Inspectora Escudero #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_ladr_n_de_cuerpos_luis_david_p_rez.jpg",
@@ -5319,7 +5363,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sonia López Souto",
     "series": "Saga Campbell #2",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_campbell_sombr_o_sonia_l_pez_souto.jpg",
@@ -5336,7 +5380,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sonia López Souto",
     "series": "Saga Campbell #1",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/enga_os_en_las_highlands_sonia_l_pez_souto.jpg",
@@ -5353,7 +5397,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sonia López Souto",
     "series": "Saga Campbell #3",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_highlander_rebelde_sonia_l_pez_souto.jpg",
@@ -5421,7 +5465,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Kristi Ann Hunter",
     "series": "Haven Manor #4",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/de_vuelta_al_hogar_kristi_ann_hunter.jpg",
@@ -5455,7 +5499,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Captivating History",
     "series": "Independiente",
     "genres": [
-      "Educación y formación",
       "Historia",
       "Novela histórica"
     ],
@@ -5544,7 +5587,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alvaro Lozano",
     "series": "Independiente",
     "genres": [
-      "Biografías y memorias",
       "Historia"
     ],
     "award": "",
@@ -5615,7 +5657,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Ángeles #1",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -5633,7 +5674,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Ángeles #2",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
       "Antiguo Egipto"
     ],
@@ -5652,7 +5692,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Ángeles #3",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -5670,7 +5709,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Martin Simonson, J. R. R. Tolkien",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/beren_y_l_thien_martin_simonson__j__r__r__tolkien.jpg",
@@ -5687,7 +5726,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luz Gabás",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "🏆 Premio Planeta",
@@ -5705,7 +5743,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luz Gabás",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -5740,7 +5777,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Anthony Khaseria",
     "series": "El Flautista #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_flautista_2_anthony_khaseria.jpg",
@@ -5808,7 +5845,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alicia G. García",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_c_rcel_alicia_g__garc_a.jpg",
@@ -5825,7 +5862,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mayte Uceda",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_maestro_de_az_car_mayte_uceda.jpg",
@@ -5842,7 +5879,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Matt Killeen",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_esp_a_de_hitler_matt_killeen.jpg",
@@ -5876,7 +5913,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Ángeles #6",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -5895,7 +5931,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_pen_nsula_de_las_casas_vac_as_david_ucl_s.jpg",
@@ -5946,7 +5983,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Las doce puertas #4",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -5964,7 +6000,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Francisco Narla",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía",
       "Novela histórica"
     ],
@@ -5983,7 +6018,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Ángeles #4",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -6018,7 +6052,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mayte Uceda",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/un_amor_para_rebeca_mayte_uceda.jpg",
@@ -6035,7 +6069,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan del Val",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Romance"
     ],
     "award": "",
     "cover": "covers/vera__una_historia_de_amor_juan_del_val.jpg",
@@ -6086,7 +6120,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luz Gabás",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "🏆 Premio Planeta",
     "cover": "covers/lejos_de_luisiana_luz_gab_s.jpg",
@@ -6103,7 +6137,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_v_spera_de_casi_todo_-_premio_nadal_2016_v_ctor.jpg",
@@ -6120,7 +6154,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. R. R. Tolkien",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -6156,7 +6189,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Martí",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_mala_hija_pedro_mart_.jpg",
@@ -6173,7 +6206,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Anthony Khaseria",
     "series": "El Flautista #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_flautista_iii_anthony_khaseria.jpg",
@@ -6190,7 +6223,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Anthony Khaseria",
     "series": "El Flautista #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_flautista_i_anthony_khaseria.jpg",
@@ -6207,7 +6240,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Vicente Raga",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -6328,7 +6360,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción Militar Histórica",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/retaguardia_roja__violencia_y_revolucion_en_la_gue.jpg",
@@ -6362,7 +6396,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis David Pérez",
     "series": "Inspectora Escudero #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_ladr_n_de_sombras_luis_david_p_rez.jpg",
@@ -6447,8 +6481,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jean M. Auel",
     "series": "Los hijos de la tierra #6",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_tierra_de_las_cuevas_pintadas_jean_m__auel.jpg",
@@ -6465,7 +6499,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Martí",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_pieza_invisible_pedro_mart_.jpg",
@@ -6482,7 +6516,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #10",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/a_rey_muerto__rey_puesto_riccardo_braccaioli.jpg",
@@ -6499,7 +6533,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/cuando_barcelona_perdi__la_cordura_riccardo_bracca.jpg",
@@ -6516,7 +6550,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #12",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/barcelona_calibre_12_riccardo_braccaioli.jpg",
@@ -6533,7 +6567,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el__ltimo_criptograma_riccardo_braccaioli.jpg",
@@ -6550,7 +6584,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_diablo_nunca_duerme_riccardo_braccaioli.jpg",
@@ -6567,7 +6601,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_hedor_de_la_verdad_riccardo_braccaioli.jpg",
@@ -6584,7 +6618,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #13",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_s_ndrome_greenwich_riccardo_braccaioli.jpg",
@@ -6601,7 +6635,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #8",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_secreto_del_pantano_riccardo_braccaioli.jpg",
@@ -6618,7 +6652,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/un_vampiro_de_barcelona_riccardo_braccaioli.jpg",
@@ -6635,7 +6669,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Nuria Badal #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/piel_fernando_gamboa.jpg",
@@ -6652,7 +6686,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/un_cad_ver_en_llamas_riccardo_braccaioli.jpg",
@@ -6669,7 +6703,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #11",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/una_piscina_para_la_muerte_riccardo_braccaioli.jpg",
@@ -6686,7 +6720,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #9",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/vivo_porque_mato_riccardo_braccaioli.jpg",
@@ -6703,7 +6737,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Riccardo Braccaioli",
     "series": "Inspector Álex Cortés #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/asesino_a_bordo_riccardo_braccaioli.jpg",
@@ -6720,7 +6754,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "César Pérez Gellida",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/nada_bueno_germina_c_sar_p_rez_gellida.jpg",
@@ -6737,7 +6771,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Los pilares de la Tierra #4",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_armadura_de_la_luz__saga_los_pilares_de_la_tier.jpg",
@@ -6754,7 +6790,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Inspectora Elena Blanco #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/las_madres_carmen_mola.jpg",
@@ -6788,7 +6824,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Los pilares de la Tierra #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/una_columna_de_fuego_ken_follett.jpg",
@@ -6805,7 +6843,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Inspectora Elena Blanco #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_nena_carmen_mola.jpg",
@@ -6856,7 +6894,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Los pilares de la Tierra #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/un_mundo_sin_fin_ken_follett.jpg",
@@ -6873,7 +6913,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Los pilares de la Tierra #0",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/las_tinieblas_y_el_alba_ken_follett.jpg",
@@ -6890,7 +6932,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Inspectora Elena Blanco #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_novia_gitana_carmen_mola.jpg",
@@ -6907,7 +6949,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Los pilares de la Tierra #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/los_pilares_de_la_tierra_ken_follett.jpg",
@@ -6941,7 +6985,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/aquitania_eva_garc_a_s_enz_de_urturi.jpg",
@@ -6958,7 +7003,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manel Loureiro",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/cuando_la_tormenta_pase_manel_loureiro.jpg",
@@ -7009,7 +7054,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pilar Gonzalez Alvarez",
     "series": "La detective #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/palabras_de_cenizas_pilar_gonzalez_alvarez.jpg",
@@ -7026,7 +7071,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Marcos Vázquez",
     "series": "Independiente",
     "genres": [
-      "Desarrollo personal y psicología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/sabia_mente_marcos_v_zquez.jpg",
@@ -7043,7 +7088,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Steve Cavanagh",
     "series": "Eddie Flynn #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/c_mplice_steve_cavanagh.jpg",
@@ -7060,7 +7105,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carme Chaparro",
     "series": "Delito #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/castigo_carme_chaparro.jpg",
@@ -7077,7 +7123,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Steve Cavanagh",
     "series": "Eddie Flynn #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/trece_steve_cavanagh.jpg",
@@ -7094,7 +7140,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Steve Cavanagh",
     "series": "Eddie Flynn #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_abogado_del_diablo_steve_cavanagh.jpg",
@@ -7111,7 +7157,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carme Chaparro",
     "series": "Delito #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/venganza_carme_chaparro.jpg",
@@ -7128,7 +7174,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carme Chaparro",
     "series": "Delito #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/delito_carme_chaparro.jpg",
@@ -7162,7 +7208,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Phavy Prieto",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/infinito_phavy_prieto.jpg",
@@ -7179,7 +7225,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Díaz",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/tali_n_santiago_d_az.jpg",
@@ -7196,7 +7242,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Phavy Prieto",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/de_plebeya_a_princesa_por_una_noche_en_las_vegas__.jpg",
@@ -7213,7 +7259,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Piratas #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Piratas y Corsarios"
     ],
     "award": "",
     "cover": "covers/piratas_alberto_v_zquez_figueroa.jpg",
@@ -7281,7 +7328,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis García-Rey",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/axel_luis_garc_a-rey.jpg",
@@ -7298,7 +7345,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Sepúlveda",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/un_viejo_que_le_a_novelas_de_amor_luis_sep_lveda.jpg",
@@ -7315,7 +7363,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Sepúlveda",
     "series": "Independiente",
     "genres": [
-      "Infantil"
+      "Infantil",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/historia_de_un_perro_llamado_leal_luis_sep_lveda.jpg",
@@ -7332,7 +7381,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Sepúlveda",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/historia_de_una_ballena_blanca_luis_sep_lveda.jpg",
@@ -7349,7 +7399,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Sepúlveda",
     "series": "Independiente",
     "genres": [
-      "Infantil"
+      "Infantil",
+      "Thriller de Espionaje",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/historia_de_un_caracol_que_descubri__la_importanci.jpg",
@@ -7366,7 +7418,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Sepúlveda",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Chile"
     ],
     "award": "",
     "cover": "covers/diario_de_un_killer_sentimental_seguido_de_yacar__.jpg",
@@ -7383,7 +7435,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Sepúlveda",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/el_fin_de_la_historia_luis_sep_lveda.jpg",
@@ -7400,7 +7453,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Sepúlveda",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/mundo_del_fin_del_mundo_luis_sep_lveda.jpg",
@@ -7417,7 +7471,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Sepúlveda",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/patagonia_express_luis_sep_lveda.jpg",
@@ -7434,7 +7489,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristina Hernando Polo",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -7503,8 +7557,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Héctor García, Francesc Miralles",
     "series": "Independiente",
     "genres": [
-      "Salud y bienestar",
-      "Desarrollo personal y psicología"
+      "Salud y bienestar"
     ],
     "award": "",
     "cover": "covers/ikigai__los_secretos_de_jap_n_para_una_vida_larga_.jpg",
@@ -7521,7 +7574,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Martínez",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Romance"
     ],
     "award": "",
     "cover": "covers/donde_habitan_las_sirenas_mar_a_mart_nez.jpg",
@@ -7573,7 +7626,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Delphine de Vigan",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Política y ciencias sociales",
       "Novela contemporánea"
     ],
@@ -7592,7 +7644,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Martínez",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/t__y_otros_desastres_naturales_mar_a_mart_nez.jpg",
@@ -7609,7 +7662,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Piratas #2",
     "genres": [
-      "Novela negra y suspense"
+      "Ficción de Piratas y Corsarios"
     ],
     "award": "",
     "cover": "covers/negreros_alberto_v_zquez_figueroa.jpg",
@@ -7626,7 +7679,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sonsoles Ónega",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -7661,7 +7713,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Piratas #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Piratas y Corsarios"
     ],
     "award": "",
     "cover": "covers/le_n_bocanegra_alberto_v_zquez_figueroa.jpg",
@@ -7678,7 +7731,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Nuria Badal #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/ella__hasta_la_muerte_todo_es_mentira_fernando_gam.jpg",
@@ -7695,7 +7748,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio César Cano",
     "series": "Inspector Bartolomé Monfort #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/ojal__estuvieras_aqu__julio_c_sar_cano.jpg",
@@ -7712,7 +7765,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio César Cano",
     "series": "Inspector Bartolomé Monfort #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/incluso_la_muerte_miente_julio_c_sar_cano.jpg",
@@ -7729,7 +7782,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. D. Barker",
     "series": "El Cuarto Mono #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_sexta_trampa_j__d__barker.jpg",
@@ -7746,7 +7799,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Nuria Badal #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/redenci_n_fernando_gamboa.jpg",
@@ -7763,7 +7816,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio César Cano",
     "series": "Inspector Bartolomé Monfort #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_soledad_del_perro_julio_c_sar_cano.jpg",
@@ -7780,7 +7833,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio César Cano",
     "series": "Inspector Bartolomé Monfort #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/flores_muertas_julio_c_sar_cano.jpg",
@@ -7797,7 +7850,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio César Cano",
     "series": "Inspector Bartolomé Monfort #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/coraz_n_en_silencio_julio_c_sar_cano.jpg",
@@ -7814,7 +7867,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio César Cano",
     "series": "Inspector Bartolomé Monfort #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/asesinato_en_la_plaza_de_la_farola_-_el_primer_cas.jpg",
@@ -7831,7 +7884,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio César Cano",
     "series": "Inspector Bartolomé Monfort #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/ma_ana__si_dios_y_el_diablo_quieren_julio_c_sar_ca.jpg",
@@ -7865,7 +7920,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Patricia Bonet",
     "series": "Chicago #2",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/ginevra_patricia_bonet.jpg",
@@ -7882,7 +7937,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. D. Barker",
     "series": "El Cuarto Mono #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_quinta_v_ctima_j__d__barker.jpg",
@@ -7899,7 +7954,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. D. Barker",
     "series": "El Cuarto Mono #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_cuarto_mono_j__d__barker.jpg",
@@ -7916,7 +7971,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Donato Carrisi",
     "series": "Marcus & Sandra #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_susurrador_donato_carrisi.jpg",
@@ -7933,7 +7988,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #2",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "🏆 Premio Nadal",
     "cover": "covers/el_alquimista_impaciente_lorenzo_silva.jpg",
@@ -7950,7 +8006,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva, Noemí Trujillo",
     "series": "Inspectora Manuela Mauri #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_innombrable_lorenzo_silva__noem__trujillo.jpg",
@@ -7967,7 +8023,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/nadie_vale_m_s_que_otro_lorenzo_silva.jpg",
@@ -7984,7 +8040,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_lejano_pa_s_de_los_estanques_lorenzo_silva.jpg",
@@ -8001,7 +8057,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_niebla_y_la_doncella_lorenzo_silva.jpg",
@@ -8018,7 +8074,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #12",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_mal_de_corcira_lorenzo_silva.jpg",
@@ -8035,7 +8091,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #9",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/donde_los_escorpiones_lorenzo_silva.jpg",
@@ -8052,7 +8108,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_estrategia_del_agua_lorenzo_silva.jpg",
@@ -8069,7 +8125,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #14",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/las_fuerzas_contrarias_lorenzo_silva.jpg",
@@ -8086,7 +8142,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #11",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/lejos_del_coraz_n_lorenzo_silva.jpg",
@@ -8103,7 +8159,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #8",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_cuerpos_extra_os_lorenzo_silva.jpg",
@@ -8120,7 +8176,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "James Patterson, J. D. Barker",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/los_cr_menes_de_la_carretera_james_patterson__j__d.jpg",
@@ -8137,7 +8194,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_reina_sin_espejo_lorenzo_silva.jpg",
@@ -8154,7 +8211,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/crimen_en_directo_camilla_l_ckberg.jpg",
@@ -8171,7 +8228,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #8",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_mirada_de_los__ngeles_camilla_l_ckberg.jpg",
@@ -8188,7 +8245,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #13",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_llama_de_focea_lorenzo_silva.jpg",
@@ -8205,7 +8263,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_sombra_de_la_sirena_camilla_l_ckberg.jpg",
@@ -8222,8 +8280,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #5",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/las_huellas_imborrables_camilla_l_ckberg.jpg",
@@ -8240,7 +8298,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_princesa_de_hielo_camilla_l_ckberg.jpg",
@@ -8257,7 +8315,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_gritos_del_pasado_camilla_l_ckberg.jpg",
@@ -8274,7 +8332,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_vigilantes_del_faro_camilla_l_ckberg.jpg",
@@ -8291,7 +8349,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/las_hijas_del_fr_o_camilla_l_ckberg.jpg",
@@ -8308,7 +8366,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #9",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_domador_de_leones_camilla_l_ckberg.jpg",
@@ -8325,7 +8383,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva, Noemí Trujillo",
     "series": "Inspectora Manuela Mauri #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_forja_de_una_rebelde_lorenzo_silva__noem__truji.jpg",
@@ -8342,7 +8401,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #11",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "🏆 Premio Nobel",
     "cover": "covers/el_nido_del_cuco_camilla_l_ckberg.jpg",
@@ -8359,7 +8418,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Inspectora Manuela Mauri #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/si_esto_es_una_mujer_lorenzo_silva.jpg",
@@ -8376,7 +8435,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "Los crímenes de Fjällbacka #10",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_bruja_camilla_l_ckberg.jpg",
@@ -8446,7 +8506,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Donna kenci",
     "series": "Si tú... #1",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/si_t__quisieras_donna_kenci.jpg",
@@ -8481,7 +8541,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Donna kenci",
     "series": "Si tú... #2",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/si_t__regresas_donna_kenci.jpg",
@@ -8498,7 +8558,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Donna kenci",
     "series": "Si tú... #3",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/si_t__deseas_donna_kenci.jpg",
@@ -8515,7 +8575,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Michael Wood",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/tal_vez_ma_ana_michael_wood.jpg",
@@ -8532,7 +8592,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Abril Laínez",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/una_raz_n_y_media_para_odiarte_abril_la_nez.jpg",
@@ -8549,7 +8609,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Martínez",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Romance"
     ],
     "award": "",
     "cover": "covers/la_fragilidad_de_un_coraz_n_bajo_la_lluvia_mar_a_m.jpg",
@@ -8566,7 +8626,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dolores Redondo",
     "series": "Trilogía del Baztán #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/ofrenda_a_la_tormenta_dolores_redondo.jpg",
@@ -8600,7 +8661,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dolores Redondo",
     "series": "Trilogía del Baztán #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_guardi_n_invisible_dolores_redondo.jpg",
@@ -8617,7 +8679,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dolores Redondo",
     "series": "Trilogía del Baztán #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/legado_en_los_huesos_dolores_redondo.jpg",
@@ -8634,7 +8697,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Martínez",
     "series": "Independiente",
     "genres": [
-      "Juvenil"
+      "Juvenil",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/el_encanto_del_cuervo_mar_a_mart_nez.jpg",
@@ -8651,7 +8715,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jesús Maeso de la Torre",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -8686,7 +8749,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Martínez",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Romance"
     ],
     "award": "",
     "cover": "covers/cuando_no_queden_m_s_estrellas_que_contar_mar_a_ma.jpg",
@@ -8771,7 +8834,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Martínez",
     "series": "Serie Tú y yo #2",
     "genres": [
-      "Romántica"
+      "Romance"
     ],
     "award": "",
     "cover": "covers/yo__t__y_un_quiz_s_mar_a_mart_nez.jpg",
@@ -8925,7 +8988,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Steve Cavanagh",
     "series": "Eddie Flynn #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/cincuenta-cincuenta_steve_cavanagh.jpg",
@@ -8942,7 +9005,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pol Gise",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -8960,7 +9022,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Martínez",
     "series": "Serie Tú y yo #1",
     "genres": [
-      "Romántica"
+      "Romance"
     ],
     "award": "",
     "cover": "covers/t___yo_y_un_tal_vez_mar_a_mart_nez.jpg",
@@ -9011,7 +9073,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Los casos de Vega Martín #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/a_la_velocidad_del_miedo_lorena_franco.jpg",
@@ -9028,7 +9090,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_hijo_del_padre_v_ctor_del__rbol.jpg",
@@ -9045,7 +9107,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Los casos de Vega Martín #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_juego_de_leiva_lorena_franco.jpg",
@@ -9062,7 +9124,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Los casos de Vega Martín #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_pareja_perfecta__es_un_fraude__lorena_franco.jpg",
@@ -9079,7 +9141,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Los casos de Vega Martín #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/no_digas_mi_nombre_lorena_franco.jpg",
@@ -9096,7 +9158,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Trilogía del sicario sin nombre #2",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_tiempo_de_las_fieras_v_ctor_del__rbol.jpg",
@@ -9113,7 +9175,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Los casos de Vega Martín #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/un_reparto_deplorable_lorena_franco.jpg",
@@ -9130,7 +9192,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Trilogía del sicario sin nombre #1",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/nadie_en_esta_tierra_v_ctor_del__rbol.jpg",
@@ -9147,7 +9209,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Los casos de Vega Martín #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/nada_sucede_dos_veces_lorena_franco.jpg",
@@ -9181,7 +9243,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/sentido_y_sensibilidad_jane_austen.jpg",
@@ -9198,7 +9261,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Trilogía del sicario sin nombre #3",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/las_buenas_intenciones_v_ctor_del__rbol.jpg",
@@ -9266,7 +9329,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Romance"
     ],
     "award": "",
     "cover": "covers/orgullo_y_prejuicio_jane_austen.jpg",
@@ -9301,7 +9364,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Infantil",
-      "Aventuras"
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_vuelta_al_mundo_en_80_d_as_julio_verne.jpg",
@@ -9335,7 +9399,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Wilkie Collins",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_dama_de_blanco__wilkie_collins.jpg",
@@ -9352,7 +9416,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_tristeza_del_samur_i_v_ctor_del__rbol.jpg",
@@ -9386,7 +9450,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ayn Rand",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_manantial_ayn_rand.jpg",
@@ -9472,7 +9537,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Batallas Navales"
+      "Ficción de Piratas y Corsarios",
+      "Capa y Espada"
     ],
     "award": "",
     "cover": "covers/el_capit_n_blood_rafael_sabatini.jpg",
@@ -9489,7 +9555,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pere Cervantes",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_esp_a_de_cristal_pere_cervantes.jpg",
@@ -9506,7 +9572,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pere Cervantes",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/no_nos_dejan_ser_ni_os_pere_cervantes.jpg",
@@ -9523,7 +9589,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pere Cervantes",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/me_olvid__del_cielo_pere_cervantes.jpg",
@@ -9557,7 +9623,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Daphne du Maurier",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/rebeca_daphne_du_maurier.jpg",
@@ -9574,7 +9640,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pere Cervantes",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_chico_de_las_bobinas_pere_cervantes.jpg",
@@ -9608,8 +9674,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "George Orwell",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/rebeli_n_en_la_granja_george_orwell.jpg",
@@ -9695,7 +9761,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada"
     ],
     "award": "",
     "cover": "covers/el_conde_de_montecristo_alejandro_dumas.jpg",
@@ -9730,6 +9796,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
+      "Ficción de Aventuras y Exploración",
       "Mitología"
     ],
     "award": "",
@@ -9747,7 +9814,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Colección Sherlock Holmes #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/sherlock_holmes_-_el_perro_de_los_baskerville_arth.jpg",
@@ -9764,7 +9833,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Colección Sherlock Holmes #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/sherlock_holmes_-_el_signo_de_los_cuatro_arthur_co.jpg",
@@ -9781,7 +9852,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Colección Sherlock Holmes #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/sherlock_holmes_-_estudio_en_escarlata_arthur_cona.jpg",
@@ -9939,7 +10012,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Rudyard Kipling",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_libro_de_la_selva_rudyard_kipling.jpg",
@@ -9991,8 +10065,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ray Bradbury",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Thriller de Espionaje",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/cr_nicas_marcianas_ray_bradbury.jpg",
@@ -10026,8 +10101,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ursula K. Le Guin",
     "series": "El Ciclo de Terramar #6",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/en_el_otro_viento_ursula_k__le_guin.jpg",
@@ -10044,8 +10119,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ray Bradbury",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/fahrenheit_451_ray_bradbury.jpg",
@@ -10062,8 +10137,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "H. G. Wells",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_guerra_de_los_mundos_h__g__wells.jpg",
@@ -10080,7 +10156,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mary Shelley",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/frankenstein_mary_shelley.jpg",
@@ -10114,8 +10190,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "H. G. Wells",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_m_quina_del_tiempo_h__g__wells.jpg",
@@ -10132,8 +10209,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ursula K. Le Guin",
     "series": "El Ciclo de Terramar #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/las_tumbas_de_atuan_ursula_k__le_guin.jpg",
@@ -10150,8 +10227,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ursula K. Le Guin",
     "series": "El Ciclo de Terramar #4",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/tehanu_ursula_k__le_guin.jpg",
@@ -10168,8 +10245,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ursula K. Le Guin",
     "series": "El Ciclo de Terramar #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/un_mago_de_terramar_ursula_k__le_guin.jpg",
@@ -10238,8 +10315,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Aldous Huxley",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/un_mundo_feliz_aldous_huxley.jpg",
@@ -10274,8 +10351,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ursula K. Le Guin",
     "series": "El Ciclo de Terramar #3",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/la_costa_m_s_lejana_ursula_k__le_guin.jpg",
@@ -10292,7 +10369,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Charlotte Brontë",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/jane_eyre_charlotte_bront_.jpg",
@@ -10309,7 +10386,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. D. Barker",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el__ltimo_juego_j__d__barker.jpg",
@@ -10326,7 +10403,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ursula K. Le Guin",
     "series": "Independiente",
     "genres": [
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/lavinia_ursula_k__le_guin.jpg",
@@ -10431,7 +10509,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Océano #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/yaiza_alberto_v_zquez_figueroa.jpg",
@@ -10448,7 +10527,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Océano #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/oc_ano_i_alberto_v_zquez_figueroa.jpg",
@@ -10465,7 +10545,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Independiente",
     "genres": [
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/el_amante_japon_s_isabel_allende.jpg",
@@ -10482,7 +10563,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Océano #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/maradentro_alberto_v_zquez_figueroa.jpg",
@@ -10499,7 +10581,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Independiente",
     "genres": [
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/violeta_isabel_allende.jpg",
@@ -10637,9 +10720,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo Pérez-Reverte",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_piel_del_tambor_arturo_p_rez-reverte.jpg",
@@ -10690,7 +10774,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Trilogía del Siglo #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_invierno_del_mundo_ken_follett.jpg",
@@ -10707,7 +10793,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Trilogía del Siglo #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_umbral_de_la_eternidad_ken_follett.jpg",
@@ -10724,7 +10812,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mario Puzo",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el__ltimo_don_mario_puzo.jpg",
@@ -10741,7 +10829,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mario Puzo",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/omert__mario_puzo.jpg",
@@ -10758,7 +10846,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/la_milla_verde_stephen_king.jpg",
@@ -10793,7 +10881,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_italiano_arturo_p_rez-reverte.jpg",
@@ -10810,9 +10900,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo Pérez-Reverte",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_problema_final_arturo_p_rez-reverte.jpg",
@@ -10830,7 +10921,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/revoluci_n_arturo_p_rez-reverte.jpg",
@@ -10847,7 +10940,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Empar Fernández, Pablo Bonell Goytisolo",
     "series": "Inspector Santiago Escalona #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/mala_sangre_empar_fern_ndez__pablo_bonell_goytisol.jpg",
@@ -10882,7 +10975,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Empar Fernández, Pablo Bonell Goytisolo",
     "series": "Inspector Santiago Escalona #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/las_cosas_de_la_muerte_empar_fern_ndez__pablo_bone.jpg",
@@ -10899,7 +10992,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Empar Fernández, Pablo Bonell Goytisolo",
     "series": "Inspector Santiago Escalona #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/un_mal_d_a_para_morir_empar_fern_ndez__pablo_bonel.jpg",
@@ -10916,8 +11009,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "Independiente",
     "genres": [
-      "Mitología",
-      "Fantasía"
+      "Fantasía",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/mitologia_n_rdica_neil_gaiman.jpg",
@@ -10988,7 +11081,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Christina Larsson",
     "series": "Sektion M #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/sektion_m_iii_christina_larsson.jpg",
@@ -11005,7 +11098,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Christina Larsson",
     "series": "Sektion M #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/sektion_m_ii_christina_larsson.jpg",
@@ -11022,7 +11115,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_asesinato_de_roger_ackroyd_agatha_christie.jpg",
@@ -11039,7 +11132,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Christina Larsson",
     "series": "Ingrid Bergman #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/el_quinto_libro_de_mois_s_christina_larsson.jpg",
@@ -11056,7 +11149,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Christina Larsson",
     "series": "Sektion M #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/sektion_m_4_christina_larsson.jpg",
@@ -11073,7 +11166,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Christina Larsson",
     "series": "Sektion M #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/sektion_m_5_christina_larsson.jpg",
@@ -11141,7 +11234,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Verdon",
     "series": "David Gurney #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/arder_s_en_la_tormenta_john_verdon.jpg",
@@ -11175,7 +11268,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mikel Santiago",
     "series": "Trilogía de Illumbe #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/entre_los_muertos_mikel_santiago.jpg",
@@ -11192,7 +11286,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mikel Santiago",
     "series": "Trilogía de Illumbe #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_mentiroso__trilog_a_de_illumbe_1__mikel_santiag.jpg",
@@ -11209,7 +11304,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip Pullman",
     "series": "La Materia Oscura #2",
     "genres": [
-      "Juvenil"
+      "Juvenil",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/la_daga_philip_pullman.jpg",
@@ -11226,7 +11322,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Rafael Tarradas Bultó",
     "series": "Segunda Guerra Mundial #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/el_heredero_rafael_tarradas_bult_.jpg",
@@ -11260,7 +11357,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Rafael Tarradas Bultó",
     "series": "Segunda Guerra Mundial #4",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/el_hijo_del_reich_rafael_tarradas_bult_.jpg",
@@ -11295,7 +11393,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip Pullman",
     "series": "La Materia Oscura #3",
     "genres": [
-      "Juvenil"
+      "Juvenil",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/el_catalejo_lacado_philip_pullman.jpg",
@@ -11312,7 +11411,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Rafael Tarradas Bultó",
     "series": "Segunda Guerra Mundial #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/el_valle_de_los_arc_ngeles_rafael_tarradas_bult_.jpg",
@@ -11329,7 +11429,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip Pullman",
     "series": "La Materia Oscura #1",
     "genres": [
-      "Juvenil"
+      "Juvenil",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/la_brujula_dorada_philip_pullman.jpg",
@@ -11346,7 +11447,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mikel Santiago",
     "series": "Trilogía de Illumbe #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/en_plena_noche_mikel_santiago.jpg",
@@ -11414,7 +11516,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Verdon",
     "series": "David Gurney #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el__ngel_negro_john_verdon.jpg",
@@ -11465,7 +11567,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dolores Redondo",
     "series": "Los Valles Tranquilos #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/esperando_al_diluvio_dolores_redondo.jpg",
@@ -11482,7 +11584,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Christina Larsson",
     "series": "Sektion M #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/sektion_m_i_christina_larsson.jpg",
@@ -11499,7 +11601,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Christina Larsson",
     "series": "Ingrid Bergman #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/el_trabajo_sucio_christina_larsson.jpg",
@@ -11516,7 +11618,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dolores Redondo",
     "series": "Los Valles Tranquilos #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/las_que_no_duermen_nash_dolores_redondo.jpg",
@@ -11533,7 +11635,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carme Chaparro",
     "series": "Ana Arén #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "🏆 Premio Primavera",
     "cover": "covers/la_qu_mica_del_odio_carme_chaparro.jpg",
@@ -11550,8 +11653,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carme Chaparro",
     "series": "Ana Arén #3",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/no_decepciones_a_tu_padre_carme_chaparro.jpg",
@@ -11568,7 +11671,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Donato Carrisi",
     "series": "Marcus & Sandra #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_cazador_de_la_oscuridad_donato_carrisi.jpg",
@@ -11585,7 +11688,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #5",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico",
+      "Novela Negra / Policial"
     ],
     "award": "🏆 Premio Planeta",
     "cover": "covers/el__ngel_de_la_ciudad_eva_garc_a_s_enz_de_urturi.jpg",
@@ -11602,8 +11706,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Frank Herbert",
     "series": "Las crónicas de Dune #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "🏆 Premio Hugo",
     "cover": "covers/dune_frank_herbert.jpg",
@@ -11620,8 +11724,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Frank Herbert",
     "series": "Las crónicas de Dune #3",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/hijos_de_dune_frank_herbert.jpg",
@@ -11638,8 +11742,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Frank Herbert",
     "series": "Las crónicas de Dune #4",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/dios_emperador_de_dune_frank_herbert.jpg",
@@ -11656,8 +11760,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Frank Herbert",
     "series": "Las crónicas de Dune #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/el_mes_as_de_dune_frank_herbert.jpg",
@@ -11674,8 +11778,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Frank Herbert",
     "series": "Las crónicas de Dune #6",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/casa_capitular_frank_herbert.jpg",
@@ -11726,8 +11830,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Frank Herbert",
     "series": "Las crónicas de Dune #5",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/herejes_de_dune_frank_herbert.jpg",
@@ -11761,7 +11865,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jorge Marcos Baradit Morales",
     "series": "Independiente",
     "genres": [
-      "Biografías y memorias",
       "Historia",
       "Mitología"
     ],
@@ -11797,7 +11900,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Kristin Hannah",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -11832,7 +11934,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Markus Zusak",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_ladrona_de_libros_markus_zusak.jpg",
@@ -11866,7 +11968,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paul Pen",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/a_un_lado_de_la_carretera_paul_pen.jpg",
@@ -11885,7 +11988,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Dibulgación",
       "Historia",
-      "Novela histórica"
+      "Novela histórica",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_noche_en_que_frankenstein_ley__el_quijote_santi.jpg",
@@ -11920,8 +12024,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Umberto Eco",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_nombre_de_la_rosa_umberto_eco.jpg",
@@ -11955,7 +12059,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Zen Cho",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -11973,7 +12076,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Zen Cho",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -11991,7 +12093,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carme Chaparro",
     "series": "Ana Arén #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/no_soy_un_monstruo_carme_chaparro.jpg",
@@ -12114,7 +12217,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Verdon",
     "series": "David Gurney #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/s__lo_que_est_s_pensando_john_verdon.jpg",
@@ -12131,7 +12234,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Verdon",
     "series": "David Gurney #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/no_abras_los_ojos_john_verdon.jpg",
@@ -12148,7 +12251,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Verdon",
     "series": "David Gurney #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/deja_en_paz_al_diablo_john_verdon.jpg",
@@ -12165,7 +12268,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Verdon",
     "series": "David Gurney #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/no_conf_es_en_peter_pan_john_verdon.jpg",
@@ -12182,7 +12285,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Verdon",
     "series": "David Gurney #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/controlar__tus_sue_os_john_verdon.jpg",
@@ -12199,9 +12302,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/in_s_del_alma_m_a_isabel_allende.jpg",
@@ -12219,6 +12322,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Cincuenta Sombras de Grey #1",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -12254,6 +12358,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Cincuenta Sombras de Grey #2",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -12322,7 +12427,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "E. L. James",
     "series": "Cincuenta Sombras de Grey #3",
     "genres": [
-      "Romántica",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "🏆 Bestseller",
@@ -12340,7 +12445,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "Jake Brigance #3",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/tiempo_de_perd_n_john_grisham.jpg",
@@ -12357,7 +12462,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "Jake Brigance #1",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/tiempo_de_matar_john_grisham.jpg",
@@ -12374,7 +12479,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dot Hutchison",
     "series": "El Coleccionista #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_rosas_de_mayo_dot_hutchison.jpg",
@@ -12391,7 +12496,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_informe_pel_cano_john_grisham.jpg",
@@ -12408,7 +12514,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_cliente_john_grisham.jpg",
@@ -12442,7 +12549,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "La tapadera #1",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/la_tapadera_john_grisham.jpg",
@@ -12476,7 +12583,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manuel Vázquez Montalbán",
     "series": "Pepe Carvalho #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/tatuaje_manuel_v_zquez_montalb_n.jpg",
@@ -12527,7 +12634,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julia Navarro",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/dispara__yo_ya_estoy_muerto_julia_navarro.jpg",
@@ -12544,7 +12652,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manuel Vázquez Montalbán",
     "series": "Pepe Carvalho #6",
     "genres": [
-      "Terror"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/los_p_jaros_de_bangkok_manuel_v_zquez_montalb_n.jpg",
@@ -12561,8 +12669,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julia Navarro",
     "series": "Independiente",
     "genres": [
-      "Romántica",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/dime_qui_n_soy_julia_navarro.jpg",
@@ -12596,7 +12704,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Sierra",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_fuego_invisible_javier_sierra.jpg",
@@ -12632,7 +12741,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Memorias de Cleopatra #2",
     "genres": [
       "Novela contemporánea",
-      "Antiguo Egipto"
+      "Antiguo Egipto",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_seducci_n_de_marco_antonio_margaret_george.jpg",
@@ -12667,7 +12777,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_cr_menes_del_lago_gemma_herrero_virto.jpg",
@@ -12684,7 +12794,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sonsoles Ónega",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/llevar__tu_nombre_sonsoles__nega.jpg",
@@ -12718,7 +12828,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sonsoles Ónega",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_hijas_de_la_criada_sonsoles__nega.jpg",
@@ -12735,7 +12845,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sonsoles Ónega",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/mil_besos_prohibidos_sonsoles__nega.jpg",
@@ -12752,7 +12862,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "¿Tú me ves? #5",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -12770,7 +12879,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "Caronte #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/suicidios_inducidos_gemma_herrero_virto.jpg",
@@ -12787,7 +12896,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Korn",
     "series": "Saga Hijas de una nueva era #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/tiempo_de_mujeres__saga_hijas_de_una_nueva_era_2__.jpg",
@@ -12804,9 +12914,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manel Loureiro",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/apocalipsis_z_-_el_principio_del_fin_manel_loureir.jpg",
@@ -12840,7 +12949,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "¿Tú me ves? #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/carpe_diem_gemma_herrero_virto.jpg",
@@ -12857,7 +12966,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Toni Galán #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/crimen_fuera_de_escena_-_todo_est__escrito_luis_a_.jpg",
@@ -12874,8 +12983,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "¿Tú me ves? #4",
     "genres": [
-      "Novela negra y suspense",
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -12893,7 +13000,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "¿Tú me ves? #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_susurro_de_los_condenados_gemma_herrero_virto.jpg",
@@ -12910,7 +13017,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Loreth Anne White",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_secreto_del_paciente_loreth_anne_white.jpg",
@@ -12927,7 +13034,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Toni Galán #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la__ltima_noche_de_anne_miller_luis_a__santamar_a.jpg",
@@ -12944,7 +13051,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Loreth Anne White",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_chica_de_la_limpieza_loreth_anne_white.jpg",
@@ -12961,7 +13068,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "¿Tú me ves? #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_maldici_n_de_la_casa_cavendish_gemma_herrero_vi.jpg",
@@ -12978,7 +13085,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manel Loureiro",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_ladrona_de_huesos_manel_loureiro.jpg",
@@ -12995,7 +13102,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manel Loureiro",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_puerta_manel_loureiro.jpg",
@@ -13012,7 +13119,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "Caronte #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_campanas_del_diablo_gemma_herrero_virto.jpg",
@@ -13029,7 +13136,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fermina Cañaveras",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -13047,7 +13153,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Korn",
     "series": "Saga Hijas de una nueva era #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/las_cuatro_amigas_carmen_korn.jpg",
@@ -13064,7 +13171,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "Caronte #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_red_de_caronte_gemma_herrero_virto.jpg",
@@ -13081,7 +13188,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "¿Tú me ves? #6",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -13099,7 +13205,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristina Campos",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "🏆 Premio Planeta",
     "cover": "covers/historias_de_mujeres_casadas_cristina_campos.jpg",
@@ -13116,7 +13222,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "Caronte #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_cad_veres_blancos_gemma_herrero_virto.jpg",
@@ -13150,7 +13256,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "Caronte #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/reflejo_mortal_gemma_herrero_virto.jpg",
@@ -13167,7 +13273,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Los libros del Puerto Escondido #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/lo_que_la_marea_esconde_mar_a_oru_a.jpg",
@@ -13184,7 +13290,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "La saga de los longevos #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_hijos_de_ad_n_eva_garc_a_s_enz_de_urturi.jpg",
@@ -13235,7 +13342,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Dueñas",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -13253,7 +13359,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Los libros del Puerto Escondido #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/donde_fuimos_invencibles_mar_a_oru_a.jpg",
@@ -13270,7 +13376,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Los libros del Puerto Escondido #5",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -13322,7 +13427,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alyson Richman",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_coleccionista_de_historias_alyson_richman.jpg",
@@ -13339,7 +13444,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alyson Richman",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_jard_n_italiano_alyson_richman.jpg",
@@ -13390,7 +13495,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Francisco Cruz",
     "series": "Independiente",
     "genres": [
-      "Política y ciencias sociales"
+      "Política y ciencias sociales",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/garc_a_luna__el_se_or_de_la_muerte_francisco_cruz.jpg",
@@ -13409,7 +13515,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Roma Clásica"
+      "Roma Clásica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_conquista_romana_de_hispania_javier_negrete.jpg",
@@ -13426,7 +13533,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "La saga de los longevos #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_vieja_familia_eva_garc_a_s_enz_de_urturi.jpg",
@@ -13443,8 +13551,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Madeline Miller",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Grecia Clásica"
+      "Grecia Clásica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/la_canci_n_de_aquiles_madeline_miller.jpg",
@@ -13461,7 +13569,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carla Montero Maglano",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -13479,7 +13586,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Los libros del Puerto Escondido #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/un_lugar_a_donde_ir_mar_a_oru_a.jpg",
@@ -13496,9 +13603,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "La saga de los longevos #3",
     "genres": [
-      "Novela negra y suspense",
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_camino_del_padre_eva_garc_a_s_enz_de_urturi.jpg",
@@ -13515,7 +13621,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Los libros del Puerto Escondido #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/los_inocentes_mar_a_oru_a.jpg",
@@ -13532,7 +13638,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Los libros del Puerto Escondido #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/puerto_escondido_mar_a_oru_a.jpg",
@@ -13549,7 +13655,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Dueñas",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -13567,7 +13672,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Florencia Bonelli",
     "series": "Caballo de fuego #2",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/caballo_de_fuego_-_congo_florencia_bonelli.jpg",
@@ -13584,7 +13689,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Historia de Judith y Eric #3",
     "genres": [
-      "Romántica",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -13602,7 +13707,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Florencia Bonelli",
     "series": "La Casa Neville #2",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/no_quieras_nada_vil_florencia_bonelli.jpg",
@@ -13619,7 +13724,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Historia de Judith y Eric #1",
     "genres": [
-      "Romántica",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -13637,7 +13742,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Florencia Bonelli",
     "series": "Caballo de fuego #1",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/caballo_de_fuego_-_par_s_florencia_bonelli.jpg",
@@ -13654,7 +13759,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Historia de Judith y Eric #2",
     "genres": [
-      "Romántica",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -13673,6 +13778,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Historia de Judith y Eric #4",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -13690,7 +13796,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_misterio_de_la_gu_a_de_ferrocarriles_agatha_chr.jpg",
@@ -13759,7 +13865,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Florencia Bonelli",
     "series": "La Casa Neville #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_formidable_se_orita_manon_florencia_bonelli.jpg",
@@ -13951,7 +14057,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Madeline Miller",
     "series": "Independiente",
     "genres": [
-      "Grecia Clásica"
+      "Grecia Clásica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/circe_madeline_miller.jpg",
@@ -13969,7 +14076,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Japón Feudal"
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/47_ronin_tamenaga_shunsui.jpg",
@@ -14004,7 +14111,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Japón Feudal"
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/el_samur_i_barbudo_koda_rohan.jpg",
@@ -14039,7 +14146,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Japón Feudal"
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/hagakure__el_libro_del_samur_i_yamamoto_tsunemoto.jpg",
@@ -14090,7 +14197,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Robert Greene",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_leyes_de_la_naturaleza_humana_robert_greene.jpg",
@@ -14142,7 +14250,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Japón Feudal"
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/ronin_francisco_narla.jpg",
@@ -14176,7 +14284,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Sierra",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_maestro_del_prado_javier_sierra.jpg",
@@ -14193,7 +14302,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Sierra",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_cena_secreta_javier_sierra.jpg",
@@ -14210,9 +14320,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Sierra",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_pir_mide_inmortal_javier_sierra.jpg",
@@ -14229,7 +14339,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Primo Levi",
     "series": "Independiente",
     "genres": [
-      "Biografías y memorias",
       "Historia"
     ],
     "award": "",
@@ -14282,7 +14391,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manuel Vázquez Montalbán",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_estrangulador_manuel_v_zquez_montalb_n.jpg",
@@ -14333,7 +14442,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manuel Vázquez Montalbán",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_pianista_manuel_v_zquez_montalb_n.jpg",
@@ -14435,7 +14544,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Sierra",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_plan_maestro_javier_sierra.jpg",
@@ -14469,7 +14579,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Manuel Vázquez Montalbán",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -14487,7 +14596,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Sierra",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el__ngel_perdido_javier_sierra.jpg",
@@ -14555,7 +14664,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Rosario Raro",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_novia_de_la_paz_rosario_raro.jpg",
@@ -14623,7 +14732,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jesús Carrasco",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/ll_vame_a_casa_jes_s_carrasco.jpg",
@@ -14640,7 +14750,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sandra Barneda",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/un_oc_ano_para_llegar_a_ti_sandra_barneda.jpg",
@@ -14725,7 +14836,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el__ltimo_har_n_alberto_v_zquez_figueroa.jpg",
@@ -14742,7 +14853,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Independiente",
     "genres": [
-      "Biografías y memorias"
+      "Historia"
     ],
     "award": "",
     "cover": "covers/el_agua_prometida_alberto_v_zquez_figueroa.jpg",
@@ -14793,7 +14904,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Captivating History",
     "series": "Independiente",
     "genres": [
-      "Educación y formación",
       "Historia",
       "Novela histórica"
     ],
@@ -14812,7 +14922,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_puerta_del_pac_fico_alberto_v_zquez_figueroa.jpg",
@@ -14829,7 +14939,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paulo Coelho",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/manual_del_guerrero_de_la_luz_paulo_coelho.jpg",
@@ -14846,7 +14957,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/tuareg_alberto_v_zquez_figueroa.jpg",
@@ -14880,7 +14992,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/vivos_y_muertos_alberto_v_zquez_figueroa.jpg",
@@ -14931,7 +15043,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Linwood Barclay",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/conf_a_en_lo_que_ves_linwood_barclay.jpg",
@@ -14948,7 +15060,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Linwood Barclay",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_choque_linwood_barclay.jpg",
@@ -14965,7 +15077,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Linwood Barclay",
     "series": "Sin rastro #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/no_hay_casa_segura_linwood_barclay.jpg",
@@ -14982,7 +15094,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Linwood Barclay",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/no_lo_vi_venir_linwood_barclay.jpg",
@@ -14999,7 +15111,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Linwood Barclay",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/temer_s_lo_peor_linwood_barclay.jpg",
@@ -15050,7 +15162,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Linwood Barclay",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/un_golpecito_en_la_ventanilla_linwood_barclay.jpg",
@@ -15084,7 +15196,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lisa Jewell",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Romántico"
     ],
     "award": "",
     "cover": "covers/a_n_siguen_aqu__lisa_jewell.jpg",
@@ -15101,7 +15213,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jennifer L. Armentrout",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Juvenil"
     ],
     "award": "",
@@ -15119,7 +15230,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Don Winslow",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/corrupci_n_policial_don_winslow.jpg",
@@ -15136,7 +15248,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "M.W. Craven",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_bot_nico_m_w__craven.jpg",
@@ -15153,7 +15265,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el__ltimo_tuareg_alberto_v_zquez_figueroa.jpg",
@@ -15170,7 +15283,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "R. F. Kuang",
     "series": "Poppy War #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/el_dios_en_llamas_r__f__kuang.jpg",
@@ -15187,7 +15301,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jay Kristoff",
     "series": "El imperio del vampiro #2",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -15205,7 +15318,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cecy Robson",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -15223,7 +15335,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Trilogía del Siglo #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_ca_da_de_los_gigantes_ken_follett.jpg",
@@ -15240,8 +15354,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "R. F. Kuang",
     "series": "Poppy War #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/la_rep_blica_del_drag_n_r__f__kuang.jpg",
@@ -15258,7 +15372,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Joël Dicker",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -15276,7 +15389,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Díaz",
     "series": "Indira Ramos #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_buen_padre_santiago_d_az.jpg",
@@ -15310,7 +15423,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Kate Danon",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/peque_a_heather__las_flores_de_wadlow_1_kate_danon.jpg",
@@ -15327,7 +15440,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Díaz",
     "series": "Indira Ramos #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/indira_santiago_d_az.jpg",
@@ -15344,7 +15457,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Díaz",
     "series": "Jotadé #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/jotad__santiago_d_az.jpg",
@@ -15361,7 +15474,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Díaz",
     "series": "Indira Ramos #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_otras_ni_as_santiago_d_az.jpg",
@@ -15395,7 +15508,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "David Grann",
     "series": "Independiente",
     "genres": [
-      "Biografías y memorias"
+      "Historia"
     ],
     "award": "",
     "cover": "covers/los_n_ufragos_del_wager_david_grann.jpg",
@@ -15413,7 +15526,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Japón Feudal"
+      "Ficción Histórica de Japón Feudal / Samuráis",
+      "Ficción Militar Histórica"
     ],
     "award": "🏆 Premio Fernando Lara",
     "cover": "covers/el_guerrero_a_la_sombra_del_cerezo_david_b__gil.jpg",
@@ -15448,7 +15562,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Nacho Ares",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
       "Antiguo Egipto"
     ],
@@ -15468,7 +15581,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #7",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_puente_de_los_asesinos_arturo_p_rez-reverte.jpg",
@@ -15486,8 +15603,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #6",
     "genres": [
       "Novela histórica",
-      "Aventuras",
-      "Batallas Navales"
+      "Ficción de Piratas y Corsarios",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/corsarios_de_levante_arturo_p_rez-reverte.jpg",
@@ -15505,7 +15626,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #5",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_caballero_del_jub_n_amarillo_arturo_p_rez-rever.jpg",
@@ -15523,7 +15648,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #3",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_sol_de_breda_arturo_p_rez-reverte.jpg",
@@ -15540,9 +15669,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo Pérez-Reverte",
     "series": "Las aventuras del capitán Alatriste #2",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/limpieza_de_sangre_arturo_p_rez-reverte.jpg",
@@ -15560,7 +15692,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #8",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/misi_n_en_par_s_arturo_p_rez-reverte.jpg",
@@ -15578,7 +15714,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #1",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_capit_n_alatriste_arturo_p_rez-reverte.jpg",
@@ -15595,7 +15735,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Díaz",
     "series": "Jotadé #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_amo_santiago_d_az.jpg",
@@ -15613,7 +15753,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #4",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_oro_del_rey_arturo_p_rez-reverte.jpg",
@@ -15630,8 +15774,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "R. F. Kuang",
     "series": "Poppy War #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/la_guerra_de_la_amapola_r__f__kuang.jpg",
@@ -15648,8 +15792,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Orson Scott Card",
     "series": "El Juego de Ender #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción Militar"
     ],
     "award": "",
     "cover": "covers/el_juego_de_ender_orson_scott_card.jpg",
@@ -15700,7 +15844,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Romper el Círculo #2",
     "genres": [
-      "Romántica"
+      "Thriller Romántico",
+      "Ciencia Ficción de Viajes en el Tiempo",
+      "Romance"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/volver_a_empezar_colleen_hoover.jpg",
@@ -15717,8 +15863,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "R. F. Kuang",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/babel_r__f__kuang.jpg",
@@ -15735,8 +15881,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Romántica"
+      "Thriller Romántico",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/hundida_colleen_hoover.jpg",
@@ -15753,7 +15899,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Iñaki Biggi",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/proyecto_mois_s_i_aki_biggi.jpg",
@@ -15770,7 +15916,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Edmond Rostand",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Capa y Espada"
     ],
     "award": "",
     "cover": "covers/cyrano_de_bergerac_edmond_rostand.jpg",
@@ -15787,8 +15934,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Emilio Salgari",
     "series": "Independiente",
     "genres": [
-      "Romántica",
-      "Aventuras"
+      "Ficción de Piratas y Corsarios",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/sandokan_-_los_tigres_de_momprac_n_emilio_salgari.jpg",
@@ -15805,9 +15952,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Emilio Salgari",
     "series": "Independiente",
     "genres": [
-      "Aventuras",
       "Novela histórica",
-      "Batallas Navales"
+      "Ficción de Piratas y Corsarios",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_corsario_negro_emilio_salgari.jpg",
@@ -15875,7 +16022,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #4",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Histórico / Misterio Histórico",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_libro_negro_de_las_horas_eva_garc_a_s_enz_de_ur.jpg",
@@ -15892,7 +16040,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/pasaje_a_tahit__eva_garc_a_s_enz_de_urturi.jpg",
@@ -15909,8 +16058,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julia Navarro",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_sangre_de_los_inocentes_julia_navarro.jpg",
@@ -15927,7 +16076,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julia Navarro",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_ni_o_que_perdi__la_guerra_julia_navarro.jpg",
@@ -15944,7 +16094,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julia Navarro",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_hermandad_de_la_s_bana_santa_julia_navarro.jpg",
@@ -15961,7 +16112,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julia Navarro",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_biblia_de_barro_julia_navarro.jpg",
@@ -15978,8 +16130,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julia Navarro",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/t__no_matar_s__you_will_not_kill__julia_navarro.jpg",
@@ -16013,7 +16165,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "José Ángel Mañas",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/guerrero_jos___ngel_ma_as.jpg",
@@ -16030,7 +16183,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paul Pen",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/el_brillo_de_las_luci_rnagas_paul_pen.jpg",
@@ -16064,7 +16217,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_tablero_de_la_reina_luis_zueco.jpg",
@@ -16081,7 +16235,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_mercader_de_libros_luis_zueco.jpg",
@@ -16098,8 +16253,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Trilogía Medieval #2",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_ciudad_luis_zueco.jpg",
@@ -16116,7 +16272,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Trilogía Medieval #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_castillo_luis_zueco.jpg",
@@ -16133,8 +16291,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Trilogía Medieval #3",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_monasterio_luis_zueco.jpg",
@@ -16152,7 +16311,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Batallas Navales"
+      "Ficción Naval",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/rojo_amanecer_en_lepanto_luis_zueco.jpg",
@@ -16169,9 +16329,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo Pérez-Reverte",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_club_dumas_arturo_p_rez-reverte.jpg",
@@ -16222,7 +16383,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/tierra_sin_rey_luis_zueco.jpg",
@@ -16256,7 +16418,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_juicio_luis_zueco.jpg",
@@ -16273,7 +16436,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_cirujano_de_almas_luis_zueco.jpg",
@@ -16307,7 +16471,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Zueco",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_mapa_de_un_mundo_nuevo_luis_zueco.jpg",
@@ -16324,9 +16489,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo Pérez-Reverte",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_tabla_de_flandes_arturo_p_rez-reverte.jpg",
@@ -16344,7 +16510,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/sidi__spanish_edition__arturo_p_rez-reverte.jpg",
@@ -16362,7 +16530,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/l_nea_de_fuego_arturo_p_rez-reverte.jpg",
@@ -16379,9 +16549,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo Pérez-Reverte",
     "series": "Serie Falcó #1",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/falc__arturo_p_rez-reverte.jpg",
@@ -16399,7 +16570,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_carta_esf_rica_arturo_p_rez-reverte.jpg",
@@ -16416,9 +16589,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo Pérez-Reverte",
     "series": "Serie Falcó #2",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/eva_arturo_p_rez-reverte.jpg",
@@ -16435,7 +16609,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Hiromi Kawakami",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_cielo_es_azul__la_tierra_blanca_hiromi_kawakami.jpg",
@@ -16452,8 +16626,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Andy Weir",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Thriller de Espionaje",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/el_marciano__the_martian__andy_weir.jpg",
@@ -16470,9 +16645,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo Pérez-Reverte",
     "series": "Serie Falcó #3",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/sabotaje__serie_falc___arturo_p_rez-reverte.jpg",
@@ -16489,7 +16665,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #10",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/tantos_lobos_lorenzo_silva.jpg",
@@ -16506,7 +16682,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Hiromi Kawakami",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -16524,8 +16699,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Andy Weir",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/proyecto_hail_mary_andy_weir.jpg",
@@ -16542,7 +16717,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Trilogía Verhoeven #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/ir_ne_pierre_lemaitre.jpg",
@@ -16559,7 +16734,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Trilogía Verhoeven #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/alex_pierre_lemaitre.jpg",
@@ -16594,7 +16769,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Los años gloriosos #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_silencio_y_la_c_lera_pierre_lemaitre.jpg",
@@ -16611,7 +16787,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Los años gloriosos #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_ancho_mundo_pierre_lemaitre.jpg",
@@ -16628,7 +16805,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Los Hijos del Desastre #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/nos_vemos_all__arriba_pierre_lemaitre.jpg",
@@ -16645,7 +16822,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Trilogía Verhoeven #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/rosy__amp__john_pierre_lemaitre.jpg",
@@ -16662,7 +16839,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Trilogía Verhoeven #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/camille_pierre_lemaitre.jpg",
@@ -16679,7 +16856,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Chufo Lloréns",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -16789,7 +16965,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Involuntaria #2, Saga del Valle #3",
     "genres": [
       "Novela histórica",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/retrato_en_sepia_isabel_allende.jpg",
@@ -16806,7 +16983,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Trilogía Involuntaria #1, Saga del Valle #1",
     "genres": [
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/hija_de_la_fortuna_isabel_allende.jpg",
@@ -16823,8 +17001,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Independiente",
     "genres": [
-      "Biografías y memorias",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile",
+      "Historia"
     ],
     "award": "",
     "cover": "covers/paula_isabel_allende.jpg",
@@ -16842,7 +17021,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Saga del Valle #2",
     "genres": [
       "Novela histórica",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/mi_nombre_es_emilia_del_valle_isabel_allende.jpg",
@@ -16860,7 +17040,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Ficción Naval",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/largo_p_talo_de_mar_isabel_allende.jpg",
@@ -16928,7 +17110,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras del capitán Riley #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/tierra_de_nadie_fernando_gamboa.jpg",
@@ -16945,9 +17128,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras de Ulises Vidal #2",
     "genres": [
-      "Novela negra y suspense",
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/ciudad_negra_fernando_gamboa.jpg",
@@ -16964,7 +17147,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras del capitán Riley #2",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/tinieblas_fernando_gamboa.jpg",
@@ -16981,7 +17165,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras del capitán Riley #0",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_cielo_sobre_or_n_fernando_gamboa.jpg",
@@ -16998,8 +17183,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras del capitán Riley #4",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/hijos_de_las_sombras_fernando_gamboa.jpg",
@@ -17016,7 +17201,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras de Ulises Vidal #1",
     "genres": [
-      "Novela negra y suspense"
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la__ltima_cripta_fernando_gamboa.jpg",
@@ -17084,7 +17269,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_c_mara_de_las_maravillas_mar_a_oru_a.jpg",
@@ -17101,7 +17286,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras del capitán Riley #1",
     "genres": [
-      "Novela negra y suspense"
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/capitan_riley_fernando_gamboa.jpg",
@@ -17118,7 +17303,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras de Ulises Vidal #3",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la__ltima_revelaci_n_fernando_gamboa.jpg",
@@ -17152,7 +17338,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Hideo Yokoyama",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_luz_del_norte_hideo_yokoyama.jpg",
@@ -17169,7 +17355,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Niklas Natt Och Dag",
     "series": "Trilogía de Estocolmo #2",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -17187,7 +17372,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Niklas Natt Och Dag",
     "series": "Trilogía de Estocolmo #1",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -17205,7 +17389,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lisa Jewell",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Romántico"
     ],
     "award": "",
     "cover": "covers/cuando_ellie_se_fue_lisa_jewell.jpg",
@@ -17256,7 +17440,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "James Islington",
     "series": "Licanius #3",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -17274,7 +17457,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "George R. R. Martin",
     "series": "La Dinastía Targaryen: La Casa del Dragón",
     "genres": [
-      "Ciencia ficción",
       "Fantasía",
       "Novela histórica"
     ],
@@ -17293,7 +17475,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "James Islington",
     "series": "Licanius #2",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -17345,7 +17526,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "James Islington",
     "series": "Licanius #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -17397,7 +17577,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Charlotte Link",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/dame_la_mano_charlotte_link.jpg",
@@ -17431,7 +17611,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/un_lugar_llamado_libertad_ken_follett.jpg",
@@ -17465,7 +17647,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Roberto Bolaño",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/los_detectives_salvajes_roberto_bola_o.jpg",
@@ -17482,8 +17665,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/nunca_ken_follett.jpg",
@@ -17500,7 +17684,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/leg_tima_defensa_john_grisham.jpg",
@@ -17534,7 +17718,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Roberto Bolaño",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/2666_roberto_bola_o.jpg",
@@ -17551,9 +17736,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Trilogía del tiempo #3",
     "genres": [
-      "Fantasía",
-      "Novela negra y suspense",
-      "Romántica"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/la_memoria_del_tiempo_lorena_franco.jpg",
@@ -17587,7 +17770,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Verdon",
     "series": "David Gurney #8",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_favor_john_verdon.jpg",
@@ -17604,8 +17787,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Kate Morton",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -17623,7 +17804,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Henrik Fexeus",
     "series": "saga de Mina y Vincent #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_mentalista_henrik_fexeus.jpg",
@@ -17640,7 +17821,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jay Kristoff",
     "series": "El imperio del vampiro #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -17658,8 +17838,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Kate Morton",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_casa_de_riverton_kate_morton.jpg",
@@ -17676,8 +17855,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Trilogía del tiempo #1",
     "genres": [
-      "Romántica",
-      "Ciencia ficción",
       "Fantasía",
       "Novela histórica"
     ],
@@ -17696,7 +17873,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorena Franco",
     "series": "Trilogía del tiempo #2",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -17714,7 +17890,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Thomas Harris",
     "series": "Saga Hannibal Lecter #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_silencio_de_los_corderos_thomas_harris.jpg",
@@ -17748,8 +17924,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ken Follett",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_hombre_de_san_petersburgo_ken_follett.jpg",
@@ -17800,7 +17977,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mai Mochizuki",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -17818,7 +17994,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Kate Morton",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -17836,7 +18011,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "saga de Mina y Vincent #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_espejismo_camilla_l_ckberg.jpg",
@@ -17853,7 +18028,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lisa Jewell",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Romántico"
     ],
     "award": "",
     "cover": "covers/nada_de_esto_es_verdad_lisa_jewell.jpg",
@@ -17870,7 +18045,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "saga de Mina y Vincent #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_secta_camilla_l_ckberg.jpg",
@@ -17887,7 +18062,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #7",
     "genres": [
-      "Romántica"
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_perdida_lucinda_riley.jpg",
@@ -17904,7 +18079,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Florencia Bonelli",
     "series": "Caballo de fuego #3",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/gaza_florencia_bonelli.jpg",
@@ -17921,7 +18096,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #6",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_sol_lucinda_riley.jpg",
@@ -17938,8 +18114,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #2",
     "genres": [
-      "Romántica",
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_tormenta_lucinda_riley.jpg",
@@ -17956,7 +18132,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #4",
     "genres": [
-      "Romántica"
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_perla_lucinda_riley.jpg",
@@ -17973,7 +18149,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #3",
     "genres": [
-      "Romántica"
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_sombra__la_historia_de_star_lucinda_ril.jpg",
@@ -17990,7 +18166,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #8",
     "genres": [
-      "Romántica"
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/atlas__la_historia_de_pa_salt_lucinda_riley.jpg",
@@ -18024,7 +18200,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_habitaci_n_de_las_mariposas_lucinda_riley.jpg",
@@ -18041,7 +18217,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #1",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_siete_hermanas_lucinda_riley.jpg",
@@ -18058,7 +18235,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_rosa_de_medianoche_lucinda_riley.jpg",
@@ -18075,8 +18252,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #5",
     "genres": [
-      "Romántica",
-      "Novela histórica"
+      "Novela histórica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_luna_lucinda_riley.jpg",
@@ -18128,7 +18305,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Taylor Caldwell",
     "series": "Independiente",
     "genres": [
-      "Biografías y memorias"
+      "Historia"
     ],
     "award": "",
     "cover": "covers/m_dico_de_cuerpos_y_almas_taylor_caldwell.jpg",
@@ -18145,7 +18322,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Weina Dai Randel",
     "series": "Independiente",
     "genres": [
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -18180,7 +18356,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Sierra",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_dama_azul_javier_sierra.jpg",
@@ -18299,8 +18476,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
-      "Aventuras"
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_isla_misteriosa_julio_verne.jpg",
@@ -18351,7 +18528,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Alandes",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -18403,8 +18579,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Romántica",
-      "Novela histórica"
+      "Novela histórica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/persuasi_n_jane_austen.jpg",
@@ -18421,7 +18597,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Robert Louis Stevenson",
     "series": "Independiente",
     "genres": [
-      "Aventuras"
+      "Ficción de Piratas y Corsarios",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_isla_del_tesoro_robert_louis_stevenson.jpg",
@@ -18438,7 +18615,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cormac McCarthy",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "🏆 Premio Pulitzer",
@@ -18507,8 +18683,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip K. Dick",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Ficción postapocalíptica"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/_sue_an_los_androides_con_ovejas_el_ctricas__phili.jpg",
@@ -18525,8 +18700,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cormac McCarthy",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/la_carretera_cormac_mccarthy.jpg",
@@ -18543,8 +18718,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip K. Dick",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Thriller de Espionaje",
+      "Novela Negra / Policial",
+      "Ciencia Ficción"
     ],
     "award": "🏆 Premio Hugo",
     "cover": "covers/fluyan_mis_l_grimas__dijo_el_polic_a_philip_k__dic.jpg",
@@ -18596,7 +18773,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los Reyes Malditos #7",
     "genres": [
       "Historia",
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/de_c_mo_un_rey_perdi__francia_maurice_druon.jpg",
@@ -18630,7 +18808,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Boyne",
     "series": "Independiente",
     "genres": [
-      "Romántica"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_casa_del_prop_sito_especial_john_boyne.jpg",
@@ -18647,7 +18825,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Boyne",
     "series": "La historia de Bruno y Gretel #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/todas_las_piezas_rotas_john_boyne.jpg",
@@ -18664,7 +18842,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip K. Dick",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/ubik_philip_k__dick.jpg",
@@ -18681,7 +18859,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Druon",
     "series": "Los Reyes Malditos #5",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_loba_de_francia_maurice_druon.jpg",
@@ -18715,7 +18894,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Boyne",
     "series": "Independiente",
     "genres": [
-      "LGBTQ+"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_furias_invisibles_del_coraz_n_john_boyne.jpg",
@@ -18732,7 +18911,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip K. Dick",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/el_hombre_en_el_castillo_philip_k__dick.jpg",
@@ -18749,7 +18930,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Matilde Asensi",
     "series": "Trilogía Martín Ojo de Plata #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/tierra_firme_matilde_asensi.jpg",
@@ -18766,7 +18948,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Susana Martín Gijón",
     "series": "Inspectora Camino Vargas #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/progenie_susana_mart_n_gij_n.jpg",
@@ -18800,7 +18982,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Matilde Asensi",
     "series": "Trilogía Martín Ojo de Plata #3",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_conjura_de_cort_s_matilde_asensi.jpg",
@@ -18817,7 +19000,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mario Vargas LLosa",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "🏆 Premio Nobel",
     "cover": "covers/la_ciudad_y_los_perros_mario_vargas_llosa.jpg",
@@ -18834,7 +19018,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Susana Martín Gijón",
     "series": "Inspectora Camino Vargas #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/especie_susana_mart_n_gij_n.jpg",
@@ -18851,7 +19035,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Charlotte Link",
     "series": "Kate Linville & Caleb Hale #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_enga_o_charlotte_link.jpg",
@@ -18868,7 +19052,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Matilde Asensi",
     "series": "Trilogía Martín Ojo de Plata #2",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/venganza_en_sevilla_matilde_asensi.jpg",
@@ -18902,7 +19087,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Matilde Asensi",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/iacobus_matilde_asensi.jpg",
@@ -18919,7 +19105,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Susana Martín Gijón",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_capitana_susana_mart_n_gij_n.jpg",
@@ -18953,7 +19139,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Susana Martín Gijón",
     "series": "Inspectora Camino Vargas #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/planeta_susana_mart_n_gij_n.jpg",
@@ -18987,7 +19173,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Matilde Asensi",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_origen_perdido_matilde_asensi.jpg",
@@ -19004,7 +19192,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #7",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller de Espionaje",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_agencia_barnett_y_compa__a_maurice_leblanc.jpg",
@@ -19021,7 +19211,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_se_orita_de_los_ojos_verdes_maurice_leblanc.jpg",
@@ -19038,7 +19228,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #10",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el__ltimo_amor_de_ars_ne_lupin_maurice_leblanc.jpg",
@@ -19055,7 +19245,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/caballero_ladr_n_maurice_leblanc.jpg",
@@ -19072,7 +19262,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_condesa_de_cagliostro_maurice_leblanc.jpg",
@@ -19089,7 +19279,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #6",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_tri_ngulo_de_oro_maurice_leblanc.jpg",
@@ -19106,7 +19297,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #8",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_mansi_n_misteriosa_maurice_leblanc.jpg",
@@ -19123,7 +19315,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #9",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/813_maurice_leblanc.jpg",
@@ -19140,7 +19332,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/ars_ne_lupin_contra_sherlock_holmes_maurice_leblan.jpg",
@@ -19157,7 +19349,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #4",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/las_ocho_campanadas_del_reloj_maurice_leblanc.jpg",
@@ -19174,7 +19367,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Frank McCourt",
     "series": "Independiente",
     "genres": [
-      "Biografías y memorias"
+      "Historia"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/las_cenizas_de__ngela_frank_mccourt.jpg",
@@ -19208,7 +19401,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Joël Dicker",
     "series": "Marcus Goldman #3",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "🏆 Bestseller",
@@ -19226,7 +19418,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "S.T. Abby",
     "series": "Mindf*ck Series #1",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/peligro__the_risk__s_t__abby.jpg",
@@ -19243,7 +19435,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Noelia Medina",
     "series": "Dark Romance #1",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/perd_neme__padre____noelia_medina.jpg",
@@ -19260,7 +19452,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Noelia Medina",
     "series": "Dark Romance #2",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/____porque_he_pecado_noelia_medina.jpg",
@@ -19277,7 +19469,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #6",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/rey_blanco_juan_g_mez-jurado.jpg",
@@ -19294,7 +19487,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "S.T. Abby",
     "series": "Mindf*ck Series #2",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/sidetracked_s_t__abby.jpg",
@@ -19311,8 +19504,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #2",
     "genres": [
-      "Novela negra y suspense",
-      "Romántica"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/cicatriz_juan_g_mez-jurado.jpg",
@@ -19329,7 +19522,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Joël Dicker",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_desaparici_n_de_stephanie_mailer_jo_l_dicker.jpg",
@@ -19346,7 +19539,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #5",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/loba_negra_juan_g_mez-jurado.jpg",
@@ -19363,7 +19557,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Joël Dicker",
     "series": "Marcus Goldman #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_libro_de_los_baltimore_jo_l_dicker.jpg",
@@ -19380,7 +19574,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #4",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/reina_roja_juan_g_mez-jurado.jpg",
@@ -19397,7 +19592,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #3",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/reina_roja_-_origen__el_primer_caso_juan_g_mez-jur.jpg",
@@ -19414,7 +19610,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/mentira_juan_g_mez-jurado.jpg",
@@ -19431,7 +19628,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Joël Dicker",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_enigma_de_la_habitaci_n_622_jo_l_dicker.jpg",
@@ -19449,6 +19646,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Salacious Player's Club #1",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -19466,7 +19664,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Todo arde #2, Universo Reina Roja #8",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/todo_vuelve_juan_g_mez-jurado.jpg",
@@ -19483,7 +19682,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Laura Gallego",
     "series": "Todas las hadas del reino #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía",
       "Juvenil"
     ],
@@ -19502,7 +19700,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_leyenda_del_ladr_n_juan_g_mez-jurado.jpg",
@@ -19536,7 +19736,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Laura Gallego",
     "series": "Guardianes de la Ciudadela #2",
     "genres": [
-      "Juvenil"
+      "Juvenil",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_secreto_de_xein_laura_gallego.jpg",
@@ -19570,7 +19771,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #7, Todo arde #1",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/todo_arde_juan_g_mez-jurado.jpg",
@@ -19587,7 +19789,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "TJ Klune",
     "series": "Crónicas del mar más azul #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -19605,7 +19806,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "TJ Klune",
     "series": "Crónicas del mar más azul #2",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -19641,6 +19841,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Salacious Player's Club #2",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -19676,6 +19877,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Salacious Player's Club #3",
     "genres": [
       "Novela contemporánea",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -19710,8 +19912,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "José Saramago",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/las_intermitencias_de_la_muerte_jos__saramago.jpg",
@@ -19728,7 +19930,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/mansfield_park_jane_austen.jpg",
@@ -19745,7 +19948,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mick Herron",
     "series": "Serie Jackson Lamb #1",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/caballos_lentos_mick_herron.jpg",
@@ -19762,7 +19965,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sara Cate",
     "series": "Salacious Player's Club #4",
     "genres": [
-      "Romántica",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -19780,7 +19983,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mick Herron",
     "series": "Serie Jackson Lamb #5",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/las_reglas_de_londres_mick_herron.jpg",
@@ -19797,7 +20000,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mick Herron",
     "series": "Serie Jackson Lamb #6",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/en_el_pa_s_de_los_esp_as_mick_herron.jpg",
@@ -19814,7 +20017,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mick Herron",
     "series": "Serie Jackson Lamb #4",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_calle_de_los_esp_as_mick_herron.jpg",
@@ -19831,7 +20034,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mick Herron",
     "series": "Serie Jackson Lamb #2",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/leones_muertos_mick_herron.jpg",
@@ -19848,7 +20051,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "José Saramago",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "🏆 Premio Nobel",
     "cover": "covers/todos_los_nombres_jos__saramago.jpg",
@@ -19865,9 +20068,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "David B. Gil",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica",
-      "Japón Feudal"
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/ocho_millones_de_dioses_david_b__gil.jpg",
@@ -19884,7 +20086,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mick Herron",
     "series": "Serie Jackson Lamb #3",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/tigres_de_verdad_mick_herron.jpg",
@@ -19901,7 +20103,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "El Archivo de las Tormentas #2, Cosmere #10",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -19919,7 +20120,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "El Archivo de las Tormentas #1, Cosmere #9",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -19937,7 +20137,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "El Archivo de las Tormentas #3, Cosmere #11",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -19955,7 +20154,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sarah M. Eden",
     "series": "Los Lancaster #4",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_lugarteniente_lancaster_sarah_m__eden.jpg",
@@ -19972,7 +20171,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Megan Maxwell",
     "series": "Independiente",
     "genres": [
-      "Romántica",
+      "Romance",
       "Literatura de los sentidos"
     ],
     "award": "",
@@ -19990,7 +20189,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sarah M. Eden",
     "series": "Los Lancaster #1",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/en_busca_de_pers_fone_sarah_m__eden.jpg",
@@ -20007,7 +20206,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sarah M. Eden",
     "series": "Los Lancaster #5",
     "genres": [
-      "Romántica"
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/el_encanto_de_artemisa_sarah_m__eden.jpg",
@@ -20024,7 +20223,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sarah M. Eden",
     "series": "Los Lancaster #2",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_dama_y_el_plebeyo_sarah_m__eden.jpg",
@@ -20041,7 +20240,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Sarah M. Eden",
     "series": "Los Lancaster #3",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_amor_de_dafne_sarah_m__eden.jpg",
@@ -20058,7 +20257,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "El Archivo de las Tormentas #4, Cosmere #13",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20076,7 +20274,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "Nacidos de la bruma #2, Cosmere #3",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20094,7 +20291,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "Nacidos de la bruma #6, Wax & Wayne #3, Cosmere #7",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20112,7 +20308,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "Nacidos de la bruma #7, Wax & Wayne #4, Cosmere #12",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20130,7 +20325,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "Nacidos de la bruma #1, Cosmere #2",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20148,7 +20342,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "Nacidos de la bruma #3, Cosmere #4",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20166,7 +20359,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "Nacidos de la bruma #5, Wax & Wayne #2, Cosmere #6",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20201,7 +20393,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Brandon Sanderson",
     "series": "Nacidos de la bruma #4, Wax & Wayne #1, Cosmere #5",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20219,8 +20410,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lois McMaster Bujold",
     "series": "Las aventuras de Miles Vorkosigan #5",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/cetaganda_lois_mcmaster_bujold.jpg",
@@ -20237,7 +20428,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "James Ellroy",
     "series": "Cuarteto de Los Ángeles #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_dalia_negra_james_ellroy.jpg",
@@ -20271,7 +20462,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_asesinato_de_roger_ackroyd_agatha_christie.jpg",
@@ -20288,7 +20479,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/asesinato_en_el_orient_express_agatha_christie.jpg",
@@ -20322,7 +20514,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/navidades_tr_gicas_agatha_christie.jpg",
@@ -20339,8 +20531,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lois McMaster Bujold",
     "series": "Las aventuras de Miles Vorkosigan #3",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción Militar Histórica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_aprendiz_de_guerrero_lois_mcmaster_bujold.jpg",
@@ -20357,8 +20550,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lois McMaster Bujold",
     "series": "Las aventuras de Miles Vorkosigan #4",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_juego_de_los_vor_lois_mcmaster_bujold.jpg",
@@ -20375,8 +20568,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lois McMaster Bujold",
     "series": "Las aventuras de Miles Vorkosigan #6",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/ethan_de_athos_lois_mcmaster_bujold.jpg",
@@ -20410,7 +20603,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_casa_torcida_agatha_christie.jpg",
@@ -20427,7 +20620,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/y_no_qued__ninguno_agatha_christie.jpg",
@@ -20444,7 +20637,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_misterioso_caso_de_styles_agatha_christie.jpg",
@@ -20461,8 +20654,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lois McMaster Bujold",
     "series": "Las aventuras de Miles Vorkosigan #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/fragmentos_de_honor_lois_mcmaster_bujold.jpg",
@@ -20479,8 +20672,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lois McMaster Bujold",
     "series": "Las aventuras de Miles Vorkosigan #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/barrayar_lois_mcmaster_bujold.jpg",
@@ -20497,8 +20690,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "La Torre Oscura #5",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/lobos_del_calla_stephen_king.jpg",
@@ -20515,8 +20708,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "La Torre Oscura #6",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/canci_n_de_susannah_stephen_king.jpg",
@@ -20533,8 +20726,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "La Torre Oscura #7",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/la_torre_oscura_stephen_king.jpg",
@@ -20551,7 +20744,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Colección Sherlock Holmes #4",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/sherlock_holmes_-_el_valle_del_terror_arthur_conan.jpg",
@@ -20568,7 +20763,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Temporada #2",
     "genres": [
-      "Novela negra y suspense"
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/muy_de_sherlock_holmes_arthur_conan_doyle.jpg",
@@ -20585,7 +20781,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Temporada #1",
     "genres": [
-      "Novela negra y suspense"
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/muy_de_sherlock_holmes_arthur_conan_doyle.jpg",
@@ -20602,7 +20799,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "La Torre Oscura #1",
     "genres": [
-      "Novela negra y suspense"
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/el_pistolero_stephen_king.jpg",
@@ -20619,7 +20816,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "La Torre Oscura #2",
     "genres": [
-      "Novela negra y suspense"
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/la_llegada_de_los_tres_stephen_king.jpg",
@@ -20636,8 +20833,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "La Torre Oscura #3",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/las_tierras_bald_as_stephen_king.jpg",
@@ -20654,8 +20851,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "La Torre Oscura #4",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/mago_y_cristal_stephen_king.jpg",
@@ -20672,7 +20869,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/cartas_sobre_la_mesa_agatha_christie.jpg",
@@ -20689,7 +20887,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Temporada #3",
     "genres": [
-      "Novela negra y suspense"
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/muy_de_sherlock_holmes_arthur_conan_doyle.jpg",
@@ -20706,8 +20905,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Stephen King",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/22_11_63_stephen_king.jpg",
@@ -20724,7 +20923,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_misterio_de_la_gu_a_de_ferrocarriles_agatha_chr.jpg",
@@ -20742,7 +20941,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_isla_de_la_mujer_dormida_arturo_p_rez-reverte.jpg",
@@ -20759,7 +20960,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ann Leckie",
     "series": "Imperial Radch #2",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20777,8 +20977,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur C. Clarke, Gentry Lee",
     "series": "Serie Rama #4",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/rama_revelada_arthur_c__clarke__gentry_lee.jpg",
@@ -20795,7 +20995,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ann Leckie",
     "series": "Imperial Radch #3",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20813,8 +21012,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur C. Clarke, Gentry Lee",
     "series": "Serie Rama #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/rama_ii_arthur_c__clarke__gentry_lee.jpg",
@@ -20831,7 +21030,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Martha Wells",
     "series": "Los diarios de Matabot #3",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20849,8 +21047,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur C. Clarke, Gentry Lee",
     "series": "Serie Rama #3",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/el_jard_n_de_rama_arthur_c__clarke__gentry_lee.jpg",
@@ -20867,7 +21065,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Martha Wells",
     "series": "Los diarios de Matabot #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -20885,8 +21082,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Martha Wells",
     "series": "Los diarios de Matabot #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/condici_n_artificial_martha_wells.jpg",
@@ -20903,8 +21100,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur C. Clarke",
     "series": "Serie Rama #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/cita_con_rama_arthur_c__clarke.jpg",
@@ -20921,7 +21118,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/el_albatros_negro_mar_a_oru_a.jpg",
@@ -20938,8 +21135,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Ann Leckie",
     "series": "Imperial Radch #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/justicia_auxiliar_ann_leckie.jpg",
@@ -20974,7 +21171,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Federico García Lorca",
     "series": "Independiente",
     "genres": [
-      "Teatro y poesía"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_casa_de_bernarda_alba_federico_garc_a_lorca.jpg",
@@ -21008,8 +21205,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dan Simmons",
     "series": "Los cantos de Hyperion #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/la_ca_da_de_hyperion_dan_simmons.jpg",
@@ -21026,8 +21223,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dan Simmons",
     "series": "Los cantos de Hyperion #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/hyperion_dan_simmons.jpg",
@@ -21044,8 +21241,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dan Simmons",
     "series": "Los cantos de Hyperion #4",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/el_ascenso_de_endymion_dan_simmons.jpg",
@@ -21062,8 +21259,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dan Simmons",
     "series": "Los cantos de Hyperion #3",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/endymion_dan_simmons.jpg",
@@ -21080,7 +21277,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_marca_del_meridiano_lorenzo_silva.jpg",
@@ -21098,7 +21295,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Ilion #3",
     "genres": [
       "Fantasía",
-      "Novela histórica"
+      "Novela histórica",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/olympo_i_-_ii_dan_simmons.jpg",
@@ -21115,7 +21313,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gemma Herrero Virto",
     "series": "La historia de Clarice #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_libro_de_lilith_gemma_herrero_virto.jpg",
@@ -21132,7 +21330,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dan Simmons",
     "series": "Ilion #2",
     "genres": [
-      "Fantasía"
+      "Fantasía",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/la_rebeli_n_dan_simmons.jpg",
@@ -21149,7 +21348,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Dan Simmons",
     "series": "Ilion #1",
     "genres": [
-      "Fantasía"
+      "Fantasía",
+      "Ficción Militar Histórica",
+      "Novela Negra / Policial",
+      "Aventuras Espaciales"
     ],
     "award": "",
     "cover": "covers/el_asedio_dan_simmons.jpg",
@@ -21183,7 +21385,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arantza Portabales",
     "series": "Inspectores Abad y Barroso #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_hombre_que_mat__a_ant_a_morgade_arantza_portaba.jpg",
@@ -21200,7 +21402,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arantza Portabales",
     "series": "Los crímenes  de Loeiro #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/asesinato_en_el_molino_del_cura_arantza_portabales.jpg",
@@ -21217,7 +21419,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Serie Reino #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_reino_jo_nesb_.jpg",
@@ -21236,6 +21438,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Grecia Clásica",
+      "Thriller de Espionaje",
+      "Aventuras Espaciales",
       "Mitología"
     ],
     "award": "",
@@ -21253,7 +21457,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arantza Portabales",
     "series": "Inspectores Abad y Barroso #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_vida_secreta_de__rsula_bas_arantza_portabales.jpg",
@@ -21270,7 +21474,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arantza Portabales",
     "series": "Inspectores Abad y Barroso #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/belleza_roja_arantza_portabales.jpg",
@@ -21287,7 +21491,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arantza Portabales",
     "series": "Los crímenes  de Loeiro #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/asesinato_en_la_casa_rosa_arantza_portabales.jpg",
@@ -21323,6 +21527,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Grecia Clásica",
+      "Thriller de Espionaje",
+      "Aventuras Espaciales",
       "Mitología"
     ],
     "award": "",
@@ -21340,7 +21546,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Serie Reino #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_rey_de_os_jo_nesb_.jpg",
@@ -21357,7 +21563,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristian Perfumo",
     "series": "Laura Badía, criminalista #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_coleccionista_de_flechas_cristian_perfumo.jpg",
@@ -21374,7 +21580,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristian Perfumo",
     "series": "Laura Badía, criminalista #1",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_cr_menes_del_glaciar_cristian_perfumo.jpg",
@@ -21408,8 +21615,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Connie Willis",
     "series": "Historiadores de Oxford #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/por_no_mencionar_al_perro_connie_willis.jpg",
@@ -21426,7 +21633,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Joël Dicker",
     "series": "Marcus Goldman #1",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -21444,7 +21650,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paulo Lins",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/ciudad_de_dios_paulo_lins.jpg",
@@ -21461,7 +21668,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_murci_lago_jo_nesb_.jpg",
@@ -21495,7 +21702,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Todo arde #3, Universo Reina Roja #9",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/todo_muere_juan_g_mez-jurado.jpg",
@@ -21512,7 +21720,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/cucarachas_jo_nesb_.jpg",
@@ -21529,7 +21737,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "David Foenkinos",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_biblioteca_de_los_libros_rechazados_david_foenk.jpg",
@@ -21546,7 +21754,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cristian Perfumo",
     "series": "Laura Badía, criminalista #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/los_ladrones_de_entrevientos_cristian_perfumo.jpg",
@@ -21580,8 +21788,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Connie Willis",
     "series": "Historiadores de Oxford #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "",
     "cover": "covers/el_libro_del_d_a_del_juicio_final_connie_willis.jpg",
@@ -21598,7 +21806,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Laura Gallego",
     "series": "Guardianes de la Ciudadela #1",
     "genres": [
-      "Juvenil"
+      "Juvenil",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_bestiario_de_axlin_laura_gallego.jpg",
@@ -21615,7 +21824,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Laura Gallego",
     "series": "Guardianes de la Ciudadela #3",
     "genres": [
-      "Juvenil"
+      "Juvenil",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_misi_n_de_rox_laura_gallego.jpg",
@@ -21632,7 +21842,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Marta Martín Girón",
     "series": "Inspector Yago Reyes #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/dama_blanca_marta_mart_n_gir_n.jpg",
@@ -21649,7 +21859,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Erica Ruth Neubauer",
     "series": "Jane Wunderly #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/peligro_en_el_atl_ntico_erica_ruth_neubauer.jpg",
@@ -21683,9 +21893,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Connie Willis",
     "series": "Historiadores de Oxford #4",
     "genres": [
-      "Ciencia ficción",
       "Fantasía",
-      "Novela histórica"
+      "Novela histórica",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "🏆 Premio Nebula",
     "cover": "covers/cese_de_alerta_connie_willis.jpg",
@@ -21719,7 +21929,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eduardo Sacheri",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "🏆 Premio Alfaguara",
     "cover": "covers/la_noche_de_la_usina_eduardo_sacheri.jpg",
@@ -21754,7 +21964,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Marta Martín Girón",
     "series": "Inspector Yago Reyes #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/alma_p_rpura_marta_mart_n_gir_n.jpg",
@@ -21788,7 +21998,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Marta Martín Girón",
     "series": "Inspector Yago Reyes #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/luna_roja_marta_mart_n_gir_n.jpg",
@@ -21806,7 +22016,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Historiadores de Oxford #3",
     "genres": [
       "Juvenil",
-      "Novela histórica"
+      "Novela histórica",
+      "Ciencia Ficción de Viajes en el Tiempo"
     ],
     "award": "🏆 Premio Nebula",
     "cover": "covers/el_apag_n_connie_willis.jpg",
@@ -21823,8 +22034,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Erica Ruth Neubauer",
     "series": "Jane Wunderly #1",
     "genres": [
-      "Novela negra y suspense",
-      "Romántica",
       "Novela histórica"
     ],
     "award": "",
@@ -21859,7 +22068,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Camilla Läckberg",
     "series": "saga de Mina y Vincent #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_mentalista_camilla_l_ckberg.jpg",
@@ -21894,7 +22103,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_h_sar_arturo_p_rez-reverte.jpg",
@@ -21946,7 +22157,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Japón Feudal"
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/forjada_en_la_tormenta_david_b__gil.jpg",
@@ -21963,7 +22174,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "La tapadera #2",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_intercambio_john_grisham.jpg",
@@ -21997,8 +22208,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #8",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_luna_de_odiseo_j_s__morin.jpg",
@@ -22015,8 +22226,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #7",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción Militar Histórica",
+      "Ficción de Aventuras y Exploración",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_asedio_de_mortania_j_s__morin.jpg",
@@ -22051,8 +22264,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #1",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/rescate_accidentado_j_s__morin.jpg",
@@ -22069,8 +22282,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #2",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/conciencia_de_contrabandista_j_s__morin.jpg",
@@ -22087,8 +22301,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #9",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_capital_de_la_aventura_j_s__morin.jpg",
@@ -22139,8 +22353,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #3",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Piratas y Corsarios",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/poetas_y_piratas_j_s__morin.jpg",
@@ -22157,8 +22372,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #10",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/rumbo_de_conclusi_n_j_s__morin.jpg",
@@ -22175,8 +22390,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #5",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/carrera_alien_gena_j_s__morin.jpg",
@@ -22193,7 +22409,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Patricia Bonet",
     "series": "Chicago #3",
     "genres": [
-      "Romántica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/nadia_patricia_bonet.jpg",
@@ -22227,8 +22443,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #6",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/regreso_al_pasado_j_s__morin.jpg",
@@ -22245,8 +22461,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #4",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/errar_es_azr_n_j_s__morin.jpg",
@@ -22263,7 +22479,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/n_mesis_jo_nesb_.jpg",
@@ -22280,8 +22496,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #3",
     "genres": [
-      "Novela negra y suspense",
-      "Novela histórica"
+      "Novela histórica",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/petirrojo_jo_nesb_.jpg",
@@ -22298,7 +22514,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #9",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/fantasma_jo_nesb_.jpg",
@@ -22315,7 +22531,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_mu_eco_de_nieve_jo_nesb_.jpg",
@@ -22332,7 +22548,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #10",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje",
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/polic_a_jo_nesb_.jpg",
@@ -22349,7 +22566,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_redentor_jo_nesb_.jpg",
@@ -22366,7 +22583,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #8",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/el_leopardo_jo_nesb_.jpg",
@@ -22383,8 +22600,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #12",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/poliz_n_al_cielo_j_s__morin.jpg",
@@ -22401,8 +22618,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #11",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/t___robot_j_s__morin.jpg",
@@ -22419,8 +22636,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #14",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/degradaci_n_moral_y_orbital_j_s__morin.jpg",
@@ -22454,8 +22671,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/misi_n_desaconsejable__narraci_n_en_castellano___m.jpg",
@@ -22472,8 +22689,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #15",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/buscavidas_planetarios_j_s__morin.jpg",
@@ -22490,8 +22707,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "J.S. Morin",
     "series": "Océano Negro #16",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_eternidad_o_nada_j_s__morin.jpg",
@@ -22508,7 +22725,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alia Trabucco",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/limpia_alia_trabucco.jpg",
@@ -22525,7 +22742,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Roberto Leal",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_s_tano_roberto_leal.jpg",
@@ -22542,7 +22759,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carmen Mola",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/los_hu_rfanos_carmen_mola.jpg",
@@ -22559,7 +22776,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Kathryn Stockett",
     "series": "Independiente",
     "genres": [
-      "Drama social"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/criadas_y_se_oras_kathryn_stockett.jpg",
@@ -22646,7 +22863,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "S. J. Bennett",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_nudo_windsor_s__j__bennett.jpg",
@@ -22663,7 +22880,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_estrella_del_diablo_jo_nesb_.jpg",
@@ -22680,7 +22897,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #13",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/eclipse_jo_nesb_.jpg",
@@ -22697,8 +22914,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lois McMaster Bujold",
     "series": "Las aventuras de Miles Vorkosigan #7",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/fronteras_del_infinito_lois_mcmaster_bujold.jpg",
@@ -22715,8 +22932,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lois McMaster Bujold",
     "series": "Las aventuras de Miles Vorkosigan #8",
     "genres": [
-      "Ciencia ficción",
-      "Fantasía"
+      "Fantasía",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/hermanos_de_armas_lois_mcmaster_bujold.jpg",
@@ -22733,7 +22950,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #11",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/la_sed_jo_nesb_.jpg",
@@ -22750,7 +22967,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jo Nesbø",
     "series": "Harry Hole #12",
     "genres": [
-      "Novela negra y suspense"
+      "Novela Negra / Policial"
     ],
     "award": "",
     "cover": "covers/cuchillo_jo_nesb_.jpg",
@@ -22767,7 +22984,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Charlotte Link",
     "series": "Kate Linville & Caleb Hale #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_b_squeda_charlotte_link.jpg",
@@ -22784,7 +23001,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alex Michaelides",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/la_paciente_silenciosa_alex_michaelides.jpg",
@@ -22801,7 +23018,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo del Burgo",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/malditos_arturo_del_burgo.jpg",
@@ -22818,7 +23035,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alex Michaelides",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_doncellas_alex_michaelides.jpg",
@@ -22835,7 +23052,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arturo del Burgo",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/no_mientas_arturo_del_burgo.jpg",
@@ -22852,7 +23069,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Roberto Bolaño",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela contemporánea",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/nocturno_de_chile_roberto_bola_o.jpg",
@@ -22886,7 +23104,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mark Twain",
     "series": "Independiente",
     "genres": [
-      "Infantil"
+      "Infantil",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_aventuras_de_tom_sawyer_mark_twain.jpg",
@@ -22903,7 +23122,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Carlos Ruiz Zafón",
     "series": "Independiente",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_ciudad_de_vapor_carlos_ruiz_zaf_n.jpg",
@@ -22920,7 +23140,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis M. López",
     "series": "Independiente",
     "genres": [
-      "Ciencia ficción",
       "Fantasía"
     ],
     "award": "",
@@ -22938,7 +23157,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paul Pen",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/fuegos_artificiales_paul_pen.jpg",
@@ -22955,7 +23174,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Paul Pen",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/un_matrimonio_perfecto_paul_pen.jpg",
@@ -22990,7 +23209,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Aventuras"
+      "Ficción Militar Histórica",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/la_hip_tesis_m_s_peligrosa_arturo_p_rez-reverte.jpg",
@@ -23024,7 +23245,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Edmund Crispin",
     "series": "Gervase Fen #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_jugueter_a_errante_edmund_crispin.jpg",
@@ -23041,7 +23262,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Edmund Crispin",
     "series": "Gervase Fen #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/trabajos_de_amor_ensangrentados_edmund_crispin.jpg",
@@ -23075,7 +23296,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Edmund Crispin",
     "series": "Gervase Fen #2",
     "genres": [
-      "Novela negra y suspense",
       "Novela histórica"
     ],
     "award": "",
@@ -23093,7 +23313,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Aventuras"
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/cinco_semanas_en_globo_julio_verne.jpg",
@@ -23110,7 +23331,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Miguel Zunzunegui",
     "series": "Trilogía de la Independencia #1",
     "genres": [
-      "Novela histórica"
+      "Novela histórica",
+      "Thriller de Espionaje"
     ],
     "award": "",
     "cover": "covers/el_misterio_del__guila_juan_miguel_zunzunegui.jpg",
@@ -23127,7 +23349,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Quentin Tarantino",
     "series": "Independiente",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/_rase_una_vez_en_hollywood_quentin_tarantino.jpg",
@@ -23161,9 +23383,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Memorias del Águila y del Jaguar #1",
     "genres": [
-      "Ciencia ficción",
       "Fantasía",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Thriller Histórico / Misterio Histórico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/la_ciudad_de_las_bestias_isabel_allende.jpg",
@@ -23180,7 +23403,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #2",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/los_chicos_que_cayeron_en_la_trampa_jussi_adler-ol.jpg",
@@ -23231,7 +23454,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #1",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_mujer_que_ara_aba_las_paredes_jussi_adler-olsen.jpg",
@@ -23248,8 +23471,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Memorias del Águila y del Jaguar #3",
     "genres": [
-      "Romántica",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/el_bosque_de_los_pigmeos_isabel_allende.jpg",
@@ -23266,8 +23489,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Memorias del Águila y del Jaguar #2",
     "genres": [
-      "Novela negra y suspense",
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/el_reino_del_drag_n_de_oro_isabel_allende.jpg",
@@ -23284,7 +23507,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #11",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_almas_muertas_no_cantan_jussi_adler-olsen.jpg",
@@ -23301,7 +23524,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Isabel Allende",
     "series": "Saga del Valle #5",
     "genres": [
-      "Realismo mágico"
+      "Realismo mágico",
+      "Chile"
     ],
     "award": "",
     "cover": "covers/la_hora_antes_del_alba_isabel_allende.jpg",
@@ -23335,7 +23559,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #7",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/selfies_jussi_adler-olsen.jpg",
@@ -23352,7 +23576,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #3",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_mensaje_que_lleg__en_una_botella_jussi_adler-ol.jpg",
@@ -23369,7 +23593,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #4",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/expediente_64_jussi_adler-olsen.jpg",
@@ -23386,7 +23610,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #10",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/siete_metros_cuadrados_jussi_adler-olsen.jpg",
@@ -23403,7 +23627,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #5",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_efecto_marcus_jussi_adler-olsen.jpg",
@@ -23437,7 +23661,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jussi Adler-Olsen",
     "series": "Los casos del departamento Q #6",
     "genres": [
-      "Novela negra y suspense"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/sin_l_mites_jussi_adler-olsen.jpg",
