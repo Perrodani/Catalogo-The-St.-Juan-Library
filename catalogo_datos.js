@@ -1311,7 +1311,7 @@ const DATOS_AUDIOLIBROS = [
   {
     "title": "La casa de los espíritus",
     "author": "Isabel Allende",
-    "series": "Trilogía Involuntaria #3, Saga del Valle #4",
+    "series": "Saga del Valle #3",
     "genres": [
       "Realismo mágico",
       "Chile",
@@ -17274,7 +17274,7 @@ const DATOS_AUDIOLIBROS = [
   {
     "title": "Retrato en Sepia",
     "author": "Isabel Allende",
-    "series": "Trilogía Involuntaria #2, Saga del Valle #3",
+    "series": "Saga del Valle #2",
     "genres": [
       "Novela histórica",
       "Realismo mágico",
@@ -17293,7 +17293,7 @@ const DATOS_AUDIOLIBROS = [
   {
     "title": "Hija de la Fortuna",
     "author": "Isabel Allende",
-    "series": "Trilogía Involuntaria #1, Saga del Valle #1",
+    "series": "Saga del Valle #1",
     "genres": [
       "Realismo mágico",
       "Chile"
@@ -17330,7 +17330,7 @@ const DATOS_AUDIOLIBROS = [
   {
     "title": "Mi nombre es Emilia del Valle",
     "author": "Isabel Allende",
-    "series": "Saga del Valle #2",
+    "series": "Saga del Valle #4",
     "genres": [
       "Novela histórica",
       "Realismo mágico",
