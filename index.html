@@ -330,8 +330,8 @@
       res.sort(function(a, b){
         var la = a.libro, lb = b.libro;
         if (ord === 'saga_asc') {
-          var sa = String(la.series || la.saga || '').trim();
-          var sb = String(lb.series || lb.saga || '').trim();
+          var sa = String(la.series || la.saga || '').split(',').pop().trim();
+          var sb = String(lb.series || lb.saga || '').split(',').pop().trim();
           var indA = (!sa || sa.toLowerCase() === 'independiente');
           var indB = (!sb || sb.toLowerCase() === 'independiente');
           if (indA !== indB) return indA ? 1 : -1;
