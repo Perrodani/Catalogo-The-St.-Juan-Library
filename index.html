@@ -328,15 +328,17 @@
       }
 
       res.sort(function(a, b){
+        var la = a.libro, lb = b.libro;
         if (ord === 'saga_asc') {
-          var ma = (a.series || '').match(/#(\d+(?:\.\d+)?)/);
-          var mb = (b.series || '').match(/#(\d+(?:\.\d+)?)/);
+          var sa = String(la.series || la.saga || '');
+          var sb = String(lb.series || lb.saga || '');
+          var ma = sa.match(/#(\d+(?:\.\d+)?)/);
+          var mb = sb.match(/#(\d+(?:\.\d+)?)/);
           var na = ma ? parseFloat(ma[1]) : 999999;
           var nb = mb ? parseFloat(mb[1]) : 999999;
           if (na !== nb) return na - nb;
-          return (a.title || '').localeCompare(b.title || '');
+          return (la.title || '').localeCompare(lb.title || '');
         }
-        var la = a.libro, lb = b.libro;
         if(ord==='added_desc'){
           var aa = parseFloat(la.addedAt) || 0;
           var ab = parseFloat(lb.addedAt) || 0;
@@ -346,8 +348,8 @@
         if(ord==='duration_desc') return (parseFloat(lb.duration)||0) - (parseFloat(la.duration)||0);
         if(ord==='duration_asc') return (parseFloat(la.duration)||0) - (parseFloat(lb.duration)||0);
         if(ord==='rating_desc'){
-          var ra = parseFloat(la.rating || la.rating || la.stars || 0) || 0;
-          var rb = parseFloat(lb.rating || lb.rating || lb.stars || 0) || 0;
+          var ra = parseFloat(la.rating || la.stars || 0) || 0;
+          var rb = parseFloat(lb.rating || lb.stars || 0) || 0;
           if(rb !== ra) return rb - ra;
         }
         if(ord==='award'){
