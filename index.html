@@ -489,7 +489,7 @@
       document.getElementById('searchInput').value = '';
       document.getElementById('sagaSel').value = '';
       document.getElementById('genreSelect').value = '';
-      if (document.getElementById('sortSelect').value === 'saga_asc') { document.getElementById('sortSelect').value = 'added_desc'; }
+      document.getElementById('sortSelect').value = 'saga_asc';
       if (!seleccionarEnDesplegable('authorSelect', autor)) {
         document.getElementById('authorSelect').value = '';
         document.getElementById('searchInput').value = autor;
@@ -528,7 +528,7 @@
       poblar();
       render();
       document.getElementById('searchInput').oninput = render;
-      document.getElementById('authorSelect').onchange = render;
+      document.getElementById('authorSelect').onchange = function(){ if (this.value) { document.getElementById('sortSelect').value = 'saga_asc'; } render(); };
       document.getElementById('sagaSel').onchange = function(){ if (this.value) { document.getElementById('sortSelect').value = 'saga_asc'; } render(); };
       document.getElementById('genreSelect').onchange = render;
       document.getElementById('sortSelect').onchange = render;
