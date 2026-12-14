@@ -330,8 +330,15 @@
       res.sort(function(a, b){
         var la = a.libro, lb = b.libro;
         if (ord === 'saga_asc') {
-          var sa = String(la.series || la.saga || '');
-          var sb = String(lb.series || lb.saga || '');
+          var sa = String(la.series || la.saga || '').trim();
+          var sb = String(lb.series || lb.saga || '').trim();
+          var indA = (!sa || sa.toLowerCase() === 'independiente');
+          var indB = (!sb || sb.toLowerCase() === 'independiente');
+          if (indA !== indB) return indA ? 1 : -1;
+          var nomA = sa.replace(/\s*#\d+.*$/, '').trim();
+          var nomB = sb.replace(/\s*#\d+.*$/, '').trim();
+          var cmpNom = nomA.localeCompare(nomB);
+          if (cmpNom !== 0) return cmpNom;
           var ma = sa.match(/#(\d+(?:\.\d+)?)/);
           var mb = sb.match(/#(\d+(?:\.\d+)?)/);
           var na = ma ? parseFloat(ma[1]) : 999999;
@@ -482,6 +489,7 @@
       document.getElementById('searchInput').value = '';
       document.getElementById('sagaSel').value = '';
       document.getElementById('genreSelect').value = '';
+      if (document.getElementById('sortSelect').value === 'saga_asc') { document.getElementById('sortSelect').value = 'added_desc'; }
       if (!seleccionarEnDesplegable('authorSelect', autor)) {
         document.getElementById('authorSelect').value = '';
         document.getElementById('searchInput').value = autor;
@@ -507,6 +515,7 @@
       document.getElementById('searchInput').value = '';
       document.getElementById('authorSelect').value = '';
       document.getElementById('sagaSel').value = '';
+      if (document.getElementById('sortSelect').value === 'saga_asc') { document.getElementById('sortSelect').value = 'added_desc'; }
       if (!seleccionarEnDesplegable('genreSelect', genero)) {
         document.getElementById('genreSelect').value = '';
         document.getElementById('searchInput').value = genero;
