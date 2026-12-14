@@ -481,15 +481,12 @@
 
     function irASaga(rawSeries) {
       cerrar();
-      document.getElementById('searchInput').value = '';
       document.getElementById('authorSelect').value = '';
       document.getElementById('genreSelect').value = '';
-      // Quitar el numero "#1", "#2", etc. para buscar el nombre limpio de la saga en el desplegable
+      document.getElementById('sagaSel').value = '';
+      // Quitar el numero "#1", "#5", etc. para buscar la saga completa en el buscador
       var sagaLimpia = rawSeries.replace(/\s*#\d+.*$/, '').trim();
-      if (!seleccionarEnDesplegable('sagaSel', sagaLimpia) && !seleccionarEnDesplegable('sagaSel', rawSeries)) {
-        document.getElementById('sagaSel').value = '';
-        document.getElementById('searchInput').value = sagaLimpia;
-      }
+      document.getElementById('searchInput').value = sagaLimpia;
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
