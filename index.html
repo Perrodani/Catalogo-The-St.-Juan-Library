@@ -172,6 +172,10 @@
     }
     .modal h2 { margin-bottom: 8px; font-size: 1.4rem; padding-right: 30px; }
     .modal-sub { color: var(--accent); margin-bottom: 16px; font-size: 0.95rem; }
+    .modal-link { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; transition: color 0.15s; }
+    .modal-link:hover { color: #ffffff; }
+    .modal-tag { cursor: pointer; transition: background 0.15s, color 0.15s; }
+    .modal-tag:hover { background: var(--accent); color: #0f172a; }
     .modal-summary { font-size: 0.95rem; line-height: 1.6; color: #cbd5e1; margin-bottom: 16px; }
     .modal-tags { display: flex; flex-wrap: wrap; gap: 6px; }
     .modal-tag {
@@ -392,8 +396,41 @@
       if(!l) return;
       document.getElementById('modalTitle').textContent = l.title || 'Sin título';
       var d = l.duration ? ' · ⏱ ' + fmtDur(l.duration) : '';
-      var s = (!l.series || l.series.trim().toLowerCase()==='independiente') ? 'Novela autoconclusiva' : 'Saga: ' + l.series;
-      document.getElementById('modalSub').textContent = (l.author||'Autor desconocido') + ' | ' + s + d;
+      var msub = document.getElementById('modalSub');
+      msub.innerHTML = '';
+
+      // Autor clicable
+      var autorNombre = (l.author || 'Autor desconocido').trim();
+      if (l.author && autorNombre.toLowerCase() !== 'autor desconocido') {
+        var spAutor = document.createElement('span');
+        spAutor.className = 'modal-link';
+        spAutor.title = 'Ver todos los audiolibros de ' + autorNombre;
+        spAutor.textContent = autorNombre;
+        spAutor.onclick = function() { irAAutor(autorNombre); };
+        msub.appendChild(spAutor);
+      } else {
+        msub.appendChild(document.createTextNode(autorNombre));
+      }
+
+      msub.appendChild(document.createTextNode(' | '));
+
+      // Saga clicable
+      var rawSeries = (l.series || '').trim();
+      if (!rawSeries || rawSeries.toLowerCase() === 'independiente') {
+        msub.appendChild(document.createTextNode('Novela autoconclusiva'));
+      } else {
+        msub.appendChild(document.createTextNode('Saga: '));
+        var spSaga = document.createElement('span');
+        spSaga.className = 'modal-link';
+        spSaga.title = 'Ver toda la saga';
+        spSaga.textContent = rawSeries;
+        spSaga.onclick = function() { irASaga(rawSeries); };
+        msub.appendChild(spSaga);
+      }
+
+      if (d) {
+        msub.appendChild(document.createTextNode(d));
+      }
       
       var maw = document.getElementById('modalAward');
       var pr = (l.award||l.awards||'').trim();
@@ -409,12 +446,66 @@
       mtags.innerHTML = '';
       var gl = l.genres||[]; if(typeof gl==='string') gl=[gl];
       for(var g=0; g<gl.length; g++){
-        var sp = document.createElement('span'); sp.className = 'modal-tag'; sp.textContent = gl[g]; mtags.appendChild(sp);
+        var sp = document.createElement('span'); sp.className = 'modal-tag'; sp.title = 'Filtrar por ' + gl[g]; sp.textContent = gl[g]; (function(gen){ sp.onclick = function(){ irAGenero(gen); }; })(gl[g]); mtags.appendChild(sp);
       }
       document.getElementById('modalOverlay').style.display = 'flex';
     }
 
     function cerrar(){ document.getElementById('modalOverlay').style.display = 'none'; }
+
+    function seleccionarEnDesplegable(selectId, valorBuscado) {
+      var sel = document.getElementById(selectId);
+      if (!sel) return false;
+      var objetivo = valorBuscado.trim().toLowerCase();
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value.trim().toLowerCase() === objetivo || sel.options[i].text.trim().toLowerCase() === objetivo) {
+          sel.selectedIndex = i;
+          return true;
+        }
+      }
+      return false;
+    }
+
+    function irAAutor(autor) {
+      cerrar();
+      document.getElementById('searchInput').value = '';
+      document.getElementById('sagaSel').value = '';
+      document.getElementById('genreSelect').value = '';
+      if (!seleccionarEnDesplegable('authorSelect', autor)) {
+        document.getElementById('authorSelect').value = '';
+        document.getElementById('searchInput').value = autor;
+      }
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function irASaga(rawSeries) {
+      cerrar();
+      document.getElementById('searchInput').value = '';
+      document.getElementById('authorSelect').value = '';
+      document.getElementById('genreSelect').value = '';
+      // Quitar el numero "#1", "#2", etc. para buscar el nombre limpio de la saga en el desplegable
+      var sagaLimpia = rawSeries.replace(/\s*#\d+.*$/, '').trim();
+      if (!seleccionarEnDesplegable('sagaSel', sagaLimpia) && !seleccionarEnDesplegable('sagaSel', rawSeries)) {
+        document.getElementById('sagaSel').value = '';
+        document.getElementById('searchInput').value = sagaLimpia;
+      }
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function irAGenero(genero) {
+      cerrar();
+      document.getElementById('searchInput').value = '';
+      document.getElementById('authorSelect').value = '';
+      document.getElementById('sagaSel').value = '';
+      if (!seleccionarEnDesplegable('genreSelect', genero)) {
+        document.getElementById('genreSelect').value = '';
+        document.getElementById('searchInput').value = genero;
+      }
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
 
     document.addEventListener('DOMContentLoaded', function(){
       poblar();
