@@ -5,8 +5,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Capa y Espada"
+      "Capa y Espada",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_hombre_de_la_mascara_de_hierro_alejandro_dumas.jpg",
@@ -202,8 +202,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Juvenil",
-      "Thriller Romántico",
       "Thriller de Espionaje",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "🏆 Bestseller",
@@ -2439,8 +2439,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Capa y Espada"
+      "Capa y Espada",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/los_3_mosqueteros_alejandro_dumas.jpg",
@@ -2458,8 +2458,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Capa y Espada"
+      "Capa y Espada",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/veinte_a_os_desp_es_alejandro_dumas.jpg",
@@ -2477,8 +2477,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
       "Capa y Espada",
+      "Clásicos imprescindibles",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -2497,8 +2497,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Capa y Espada"
+      "Capa y Espada",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_conde_de_montecristo_alejandro_dumas.jpg",
@@ -5084,8 +5084,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
       "Novela histórica",
+      "Clásicos imprescindibles",
       "Novela Negra / Policial",
       "Romance",
       "Los favoritos de Juan"
@@ -8375,8 +8375,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "James Patterson, J. D. Barker",
     "series": "Independiente",
     "genres": [
-      "Ciencia Ficción",
-      "Novela Negra / Policial"
+      "Novela Negra / Policial",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/los_cr_menes_de_la_carretera_james_patterson__j__d.jpg",
@@ -9991,8 +9991,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Capa y Espada"
+      "Capa y Espada",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_conde_de_montecristo_alejandro_dumas.jpg",
@@ -10371,8 +10371,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Clásicos imprescindibles",
-      "Ciencia Ficción",
-      "Viajes en el tiempo"
+      "Viajes en el tiempo",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_guerra_de_los_mundos_h__g__wells.jpg",
@@ -10427,8 +10427,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Clásicos imprescindibles",
-      "Ciencia Ficción",
-      "Viajes en el tiempo"
+      "Viajes en el tiempo",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_m_quina_del_tiempo_h__g__wells.jpg",
@@ -14438,8 +14438,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica",
-      "Novela histórica contemporánea"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/la_brisa_de_oriente_pilar_s_nchez_vicente.jpg",
@@ -15870,11 +15869,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #7",
     "genres": [
       "Novela histórica",
+      "Capa y Espada",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -15894,11 +15893,11 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela histórica",
       "Ficción de Piratas y Corsarios",
+      "Capa y Espada",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
@@ -15918,11 +15917,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #5",
     "genres": [
       "Novela histórica",
+      "Capa y Espada",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -15941,11 +15940,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #3",
     "genres": [
       "Novela histórica",
+      "Capa y Espada",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -15964,11 +15963,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #2",
     "genres": [
       "Novela histórica",
+      "Capa y Espada",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -15987,11 +15986,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #8",
     "genres": [
       "Novela histórica",
+      "Capa y Espada",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16010,11 +16009,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #1",
     "genres": [
       "Novela histórica",
+      "Capa y Espada",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16051,11 +16050,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #4",
     "genres": [
       "Novela histórica",
+      "Capa y Espada",
       "Ficción Militar Histórica",
       "Novela histórica contemporánea",
       "Thriller Histórico / Misterio Histórico",
       "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -19060,8 +19059,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Ciencia Ficción",
-      "Novela Negra / Policial"
+      "Novela Negra / Policial",
+      "Ciencia Ficción"
     ],
     "award": "🏆 Premio Hugo",
     "cover": "covers/fluyan_mis_l_grimas__dijo_el_polic_a_philip_k__dic.jpg",
@@ -21370,8 +21369,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los diarios de Matabot #3",
     "genres": [
       "Fantasía",
-      "Ciencia Ficción",
-      "Aventuras Espaciales"
+      "Aventuras Espaciales",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/protocolo_rebelde_martha_wells.jpg",
@@ -21407,8 +21406,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los diarios de Matabot #1",
     "genres": [
       "Fantasía",
-      "Ciencia Ficción",
-      "Aventuras Espaciales"
+      "Aventuras Espaciales",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/sistemas_cr_ticos_martha_wells.jpg",
@@ -21426,8 +21425,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los diarios de Matabot #2",
     "genres": [
       "Fantasía",
-      "Ciencia Ficción",
-      "Aventuras Espaciales"
+      "Aventuras Espaciales",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/condici_n_artificial_martha_wells.jpg",
