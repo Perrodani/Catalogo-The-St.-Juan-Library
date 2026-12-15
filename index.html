@@ -584,16 +584,18 @@
           mapaNotas[(b.title || b.titulo || '').trim()] = b.mi_nota;
         }
       });
-      document.querySelectorAll('.card, .book-card, [onclick*="abrir"]').forEach(function(card) {
+      document.querySelectorAll('[onclick^="abrir("]').forEach(function(card) {
         if (card.querySelector('.badge-mi-nota')) return;
-        var tituloEl = card.querySelector('h3, h4, .title, .book-title, strong');
-        if (!tituloEl) return;
-        var t = tituloEl.textContent.trim();
-        if (mapaNotas[t] !== undefined) {
-          var badge = document.createElement('span');
+        var m = (card.getAttribute('onclick') || '').match(/abrir\((\d+)\)/);
+        if (!m) return;
+        var b = DATOS_AUDIOLIBROS[parseInt(m[1], 10)];
+        if (b && b.mi_nota !== undefined && b.mi_nota !== null) {
+          var badge = document.createElement('div');
           badge.className = 'badge-mi-nota';
-          badge.textContent = 'Mi nota: ★ ' + Number(mapaNotas[t]).toFixed(1);
-          tituloEl.appendChild(badge);
+          badge.style.marginTop = '5px';
+          badge.textContent = 'Mi nota: ★ ' + Number(b.mi_nota).toFixed(1);
+          var infoBox = card.lastElementChild || card;
+          infoBox.appendChild(badge);
         }
       });
     };
