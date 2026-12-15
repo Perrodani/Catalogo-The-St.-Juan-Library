@@ -5,9 +5,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
+      "ClÃ¡sicos imprescindibles",
       "Capa y Espada",
-      "ClÃ¡sicos imprescindibles"
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_hombre_de_la_mascara_de_hierro_alejandro_dumas.jpg",
@@ -25,8 +25,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/las_edades_de_lul__almudena_grandes.jpg",
@@ -44,11 +44,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Episodios de una Guerra Interminable #5",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Clásicos imprescindibles",
       "Novela histÃ³rica contemporÃ¡nea",
       "ClÃ¡sicos imprescindibles",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Novela histórica contemporánea",
+      "Clásicos imprescindibles",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_madre_de_frankenstein_-_agon_a_y_muerte_de_auro.jpg",
@@ -82,8 +83,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #3",
     "genres": [
-      "Fantasía",
-      "Grecia Clásica"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/saidan_j__j__ben_tez.jpg",
@@ -100,8 +100,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #5",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/cesarea_j__j__ben_tez.jpg",
@@ -118,8 +117,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #10",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_d_a_del_rel_mpago_j__j__ben_tez.jpg",
@@ -155,8 +153,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/grandes_esperanzas_charles_dickens.jpg",
@@ -174,8 +172,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/nicholas_nickleby_charles_dickens.jpg",
@@ -192,8 +190,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Thriller Romántico",
       "Thriller RomÃ¡ntico",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "",
@@ -212,9 +210,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Juvenil",
-      "Thriller Romántico",
-      "Thriller de Espionaje",
       "Thriller RomÃ¡ntico",
+      "Thriller de Espionaje",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "🏆 Bestseller",
@@ -252,8 +250,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/nuestra_se_ora_de_paris_victor_hugo.jpg",
@@ -288,9 +286,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #1",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
-      "Mitología",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -364,9 +361,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Histórica de Japón Feudal / Samuráis",
-      "Mitología",
       "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is",
+      "Ficción Histórica de Japón Feudal / Samuráis",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -385,8 +381,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -421,8 +417,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Posteguillo",
     "series": "Julia Domna #2",
     "genres": [
-      "Novela histórica",
-      "Roma Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/y_julia_ret__a_los_dioses_santiago_posteguillo.jpg",
@@ -441,9 +436,9 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/_ltimos_d_as_en_berl_n_paloma_s_nchez-garnica.jpg",
@@ -461,10 +456,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -484,10 +479,10 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
       "FicciÃ³n Militar HistÃ³rica",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_primera_guerra_mundial_contada_para_esc_pticos_.jpg",
@@ -560,8 +555,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/anna_karenina_le_n_tolst_i.jpg",
@@ -631,8 +626,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Realismo mágico",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/cien_a_os_de_soledad_gabriel_garcia_marquez.jpg",
@@ -685,8 +680,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Realismo mágico",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/cr_nica_de_una_muerte_anunciada_gabriel_garcia_mar.jpg",
@@ -704,7 +699,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/cuentos_ray_bradbury.jpg",
@@ -722,8 +718,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -742,8 +738,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/cuentos_completos_franz_kafka.jpg",
@@ -761,7 +757,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/cuentos_completos_i_philip_k__dick.jpg",
@@ -779,8 +776,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/cuentos_extraordinarios_edgar_allan_poe.jpg",
@@ -849,8 +846,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Realismo mágico",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_amor_en_los_tiempos_del_c_lera_gabriel_garcia_m.jpg",
@@ -868,8 +865,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/don_quijote_de_la_mancha_miguel_de_cervantes.jpg",
@@ -905,8 +902,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Cercas",
     "series": "Terra Alta #3",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -960,12 +957,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_diamante_de_moonfleet_arturo_p_rez-reverte.jpg",
@@ -1016,8 +1013,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #1",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -1053,8 +1050,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Thrillers en la península ibérica #2",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -1073,8 +1070,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_pr_ncipe_y_el_mendigo_mark_twain.jpg",
@@ -1110,8 +1107,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_proceso_franz_kafka.jpg",
@@ -1164,8 +1161,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/episodios_nacionales__9_de_marzo_y_2_de_mayo_benit.jpg",
@@ -1200,8 +1197,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_tiempo_entre_costuras_mar_a_due_as.jpg",
@@ -1236,8 +1233,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/hamlet_william_shakespeare.jpg",
@@ -1272,9 +1269,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Mitología",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "🏆 Premio Nobel",
     "cover": "covers/fortunata_y_jacinta_benito_p_rez_gald_s.jpg",
@@ -1292,9 +1288,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "La Divina Comedia #1",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "Mitología",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/infierno_dante_alighieri.jpg",
@@ -1329,10 +1324,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
       "FicciÃ³n Militar HistÃ³rica",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/historia_de_la_segunda_guerra_mundial_basil_liddel.jpg",
@@ -1403,8 +1398,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jesús Maeso de la Torre",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_caja_china_jes_s_maeso_de_la_torre.jpg",
@@ -1440,8 +1434,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_cruzada_del_oc_ano_jos__javier_esparza.jpg",
@@ -1478,8 +1472,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_enfermera_de_auschwitz_anna_stuart.jpg",
@@ -1513,8 +1507,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Gabriel Rolon",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_felicidad_gabriel_rolon.jpg",
@@ -1531,12 +1524,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Robert Louis Stevenson",
     "series": "Independiente",
     "genres": [
-      "Ficción de Piratas y Corsarios",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Piratas y Corsarios",
       "ClÃ¡sicos imprescindibles",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Piratas y Corsarios",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_isla_del_tesoro_robert_louis_stevenson.jpg",
@@ -1570,8 +1563,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alfonso Goizueta",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "🏆 Premio Planeta",
     "cover": "covers/la_sangre_del_padre_alfonso_goizueta.jpg",
@@ -1606,8 +1598,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/las_999_mujeres_de_auschwitz_heather_dune_macadam.jpg",
@@ -1626,9 +1618,9 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_sonata_del_silencio_paloma_s_nchez-garnica.jpg",
@@ -1646,10 +1638,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_aventuras_de_huckleberry_finn_mark_twain.jpg",
@@ -1667,10 +1659,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Infantil",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_aventuras_de_tom_sawyer_mark_twain.jpg",
@@ -1688,10 +1680,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Segunda Guerra Mundial #3",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
       "FicciÃ³n Militar HistÃ³rica",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_voz_de_los_valientes_rafael_tarradas_bult_.jpg",
@@ -1726,9 +1718,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/las_tres_heridas_paloma_s_nchez-garnica.jpg",
@@ -1780,8 +1772,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción Naval",
-      "FicciÃ³n Naval"
+      "FicciÃ³n Naval",
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/mediohombre__lber_v_zquez.jpg",
@@ -1833,10 +1825,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción Naval",
-      "Clásicos imprescindibles",
       "FicciÃ³n Naval",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Ficción Naval",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/moby_dick_herman_melville.jpg",
@@ -1906,8 +1898,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/otelo_william_shakespeare.jpg",
@@ -1959,9 +1951,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "La Divina Comedia #2",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "Mitología",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/purgatorio_dante_alighieri.jpg",
@@ -1996,9 +1987,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Mitología",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/rebeldes_pedro_santamar_a.jpg",
@@ -2016,9 +2006,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "Mitología",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/romeo_y_julieta_william_shakespeare.jpg",
@@ -2070,9 +2059,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Roma #1",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/roma_victoriosa_javier_negrete.jpg",
@@ -2091,8 +2078,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "FicciÃ³n Militar HistÃ³rica"
+      "FicciÃ³n Militar HistÃ³rica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/tercios_jos__javier_esparza.jpg",
@@ -2110,8 +2097,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "The Sandman #1",
     "genres": [
       "Novela contemporánea",
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/el_sue_o_de_los_justos_neil_gaiman.jpg",
@@ -2129,8 +2115,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "The Sandman #2",
     "genres": [
       "Novela histórica",
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/segundo_acto_neil_gaiman.jpg",
@@ -2148,8 +2133,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "The Sandman #3",
     "genres": [
       "Novela contemporánea",
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/tercer_acto_neil_gaiman.jpg",
@@ -2167,8 +2151,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Realismo mágico",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "🏆 Premio Nobel",
     "cover": "covers/todos_los_cuentos_gabriel_garcia_marquez.jpg",
@@ -2220,10 +2204,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -2243,10 +2227,10 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
       "FicciÃ³n Militar HistÃ³rica",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_segunda_guerra_mundial_contada_para_esc_pticos_.jpg",
@@ -2263,8 +2247,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Santiago Posteguillo",
     "series": "Julia Domna #1",
     "genres": [
-      "Novela histórica",
-      "Roma Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/yo__julia_santiago_posteguillo.jpg",
@@ -2301,8 +2284,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Grecia Clásica",
       "Grecia ClÃ¡sica",
+      "Grecia Clásica",
       "Novela Negra / Policial"
     ],
     "award": "🏆 Premio Planeta",
@@ -2338,8 +2321,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Grecia Clásica",
       "Grecia ClÃ¡sica",
+      "Grecia Clásica",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -2393,12 +2376,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Grecia Clásica",
-      "Clásicos imprescindibles",
-      "Mitología",
       "Grecia ClÃ¡sica",
       "ClÃ¡sicos imprescindibles",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Grecia Clásica",
+      "Clásicos imprescindibles",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/la_odisea_y_la_il_iacute_ada_homero.jpg",
@@ -2501,8 +2484,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/matar_a_un_ruise_or_harper_lee.jpg",
@@ -2520,10 +2503,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -2542,9 +2525,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
+      "ClÃ¡sicos imprescindibles",
       "Capa y Espada",
-      "ClÃ¡sicos imprescindibles"
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/los_3_mosqueteros_alejandro_dumas.jpg",
@@ -2562,9 +2545,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
+      "ClÃ¡sicos imprescindibles",
       "Capa y Espada",
-      "ClÃ¡sicos imprescindibles"
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/veinte_a_os_desp_es_alejandro_dumas.jpg",
@@ -2582,9 +2565,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Capa y Espada",
       "ClÃ¡sicos imprescindibles",
+      "Capa y Espada",
+      "Clásicos imprescindibles",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -2603,9 +2586,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
+      "ClÃ¡sicos imprescindibles",
       "Capa y Espada",
-      "ClÃ¡sicos imprescindibles"
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_conde_de_montecristo_alejandro_dumas.jpg",
@@ -2623,8 +2606,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_coraz_n_helado_almudena_grandes.jpg",
@@ -2641,8 +2624,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #2",
     "genres": [
-      "Fantasía",
-      "Grecia Clásica"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/masada_j__j__ben_tez.jpg",
@@ -2693,8 +2675,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #7",
     "genres": [
-      "Novela histórica",
-      "Grecia Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/nahum_j__j__ben_tez.jpg",
@@ -2711,8 +2692,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #8",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/jord_n_j__j__ben_tez.jpg",
@@ -2729,8 +2709,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #9",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/can__j__j__ben_tez.jpg",
@@ -2747,8 +2726,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #11",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_diario_de_eliseo_j__j__ben_tez.jpg",
@@ -2837,8 +2815,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/cuento_de_navidad_charles_dickens.jpg",
@@ -2856,8 +2834,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/los_papeles_p_stumos_del_club_pickwick_charles_dic.jpg",
@@ -2874,8 +2852,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Thriller Romántico",
       "Thriller RomÃ¡ntico",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "",
@@ -2894,8 +2872,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Romántico",
       "Thriller RomÃ¡ntico",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "",
@@ -2914,8 +2892,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Romántico",
       "Thriller RomÃ¡ntico",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "",
@@ -2934,8 +2912,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Romper el Círculo #1",
     "genres": [
       "Novela contemporánea",
-      "Thriller Romántico",
       "Thriller RomÃ¡ntico",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "",
@@ -2954,8 +2932,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Romántico",
       "Thriller RomÃ¡ntico",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "",
@@ -3198,10 +3176,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Cementerio de los libros olvidados #3",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -3220,10 +3198,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Cementerio de los libros olvidados #4",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -3242,10 +3220,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Cementerio de los libros olvidados #2",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -3264,10 +3242,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Cementerio de los libros olvidados #1",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -3308,7 +3286,6 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela histórica",
       "Fantasía",
-      "Mitología",
       "FantasÃ­a"
     ],
     "award": "",
@@ -3346,8 +3323,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Episodios de una Guerra Interminable #1",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/in_s_y_la_alegr_a_almudena_grandes.jpg",
@@ -3365,8 +3342,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Episodios de una Guerra Interminable #2",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_lector_de_julio_verne_almudena_grandes.jpg",
@@ -3384,8 +3361,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Episodios de una Guerra Interminable #3",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/las_tres_bodas_de_manolita_almudena_grandes.jpg",
@@ -3403,10 +3380,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Episodios de una Guerra Interminable #4",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/los_pacientes_del_doctor_garc_a_almudena_grandes.jpg",
@@ -3579,8 +3556,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Romance"
     ],
     "award": "",
@@ -3600,9 +3577,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/roma_traicionada_javier_negrete.jpg",
@@ -3621,10 +3597,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Roma Clásica",
-      "Mitología",
-      "Grecia Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/roma_invicta_javier_negrete.jpg",
@@ -3643,9 +3617,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Ficción de Aventuras y Exploración",
-      "Grecia Clásica",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_gran_aventura_de_los_griegos_javier_negrete.jpg",
@@ -3662,11 +3635,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/de_la_tierra_a_la_luna_julio_verne.jpg",
@@ -3683,11 +3657,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/dos_a_os_de_vacaciones_julio_verne.jpg",
@@ -3705,11 +3680,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Infantil",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_vuelta_al_mundo_en_80_d_as_julio_verne.jpg",
@@ -3726,11 +3702,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/viaje_al_centro_de_la_tierra_julio_verne.jpg",
@@ -3747,11 +3724,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/miguel_strogoff_julio_verne.jpg",
@@ -3768,13 +3746,14 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Ficción Naval",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n Naval",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ficción Naval",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/veinte_mil_leguas_de_viaje_submarino_julio_verne.jpg",
@@ -3792,10 +3771,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "La trilogía de la niebla #1",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -3814,10 +3793,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "La trilogía de la niebla #3",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -3836,10 +3815,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "La trilogía de la niebla #2",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4048,8 +4027,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océanos del tiempo #1",
     "genres": [
       "Novela histórica",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/buscando_al_lobo_de_las_highlands_noah_evans.jpg",
@@ -4067,8 +4046,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océanos del tiempo #3",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/oc_anos_del_tiempo_noah_evans.jpg",
@@ -4086,8 +4065,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océanos del tiempo #2",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_canto_del_cuerno_noah_evans.jpg",
@@ -4105,8 +4084,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #4",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4125,8 +4104,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #3",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4145,8 +4124,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #2",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4165,8 +4144,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #5",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4185,8 +4164,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #6",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4205,8 +4184,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #8",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4225,8 +4204,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #7",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4245,8 +4224,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #9",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4265,8 +4244,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #11",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4285,8 +4264,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #10",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4305,8 +4284,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #13",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -4326,8 +4305,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #14",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4346,8 +4325,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #15",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4366,8 +4345,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #16",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "🏆 Bestseller",
@@ -4386,8 +4365,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #17",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4406,8 +4385,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #18",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4426,8 +4405,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #19",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4446,8 +4425,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #20",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4466,8 +4445,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #1",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4631,10 +4610,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aubrey Maturin #12",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
-      "Ficción de Piratas y Corsarios",
       "FicciÃ³n Naval",
       "FicciÃ³n de Piratas y Corsarios",
+      "Ficción Naval",
+      "Ficción de Piratas y Corsarios",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -4723,8 +4702,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Santamaría",
     "series": "Independiente",
     "genres": [
-      "Roma Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/al_servicio_del_imperio_pedro_santamar_a.jpg",
@@ -4898,8 +4877,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_escuela_de_las_novias_nazis_aimie_k__runyan.jpg",
@@ -4917,8 +4896,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "🏆 Bestseller",
     "cover": "covers/la_hu_rfana_de_auschwitz_anna_stuart.jpg",
@@ -5021,8 +5000,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/los_dioses_de_la_guerra_david_donachie.jpg",
@@ -5281,9 +5260,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
-      "Novela histórica",
       "ClÃ¡sicos imprescindibles",
+      "Novela histórica",
+      "Clásicos imprescindibles",
       "Novela Negra / Policial",
       "Romance",
       "Los favoritos de Juan"
@@ -5357,8 +5336,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #3",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -5377,8 +5356,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "J. J. Benítez",
     "series": "Caballo de Troya #12",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/bel_n_j__j__ben_tez.jpg",
@@ -5430,7 +5408,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Terra Alta #1",
     "genres": [
       "Novela contemporánea",
-      "Grecia Clásica",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -5448,8 +5425,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis A. Santamaría",
     "series": "Inspectora Mónica Lago #0",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -5468,8 +5445,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía de la ciudad blanca #2",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -5817,7 +5794,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Haven Manor #4",
     "genres": [
       "Novela contemporánea",
-      "Mitología",
       "Romance"
     ],
     "award": "",
@@ -5835,9 +5811,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Santamaría",
     "series": "Independiente",
     "genres": [
-      "Roma Clásica",
-      "Grecia Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/el__guila_y_la_lambda_pedro_santamar_a.jpg",
@@ -5873,8 +5848,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/godos_pedro_santamar_a.jpg",
@@ -5926,9 +5901,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Santamaría",
     "series": "Independiente",
     "genres": [
-      "Roma Clásica",
-      "Grecia Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/okela_pedro_santamar_a.jpg",
@@ -5981,8 +5955,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/campos_de_gloria_pedro_santamar_a.jpg",
@@ -5999,9 +5973,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pedro Santamaría",
     "series": "Independiente",
     "genres": [
-      "Roma Clásica",
-      "Grecia Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/el_ateniense_pedro_santamar_a.jpg",
@@ -6214,8 +6187,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Romántico",
-      "Thriller RomÃ¡ntico"
+      "Thriller RomÃ¡ntico",
+      "Thriller Romántico"
     ],
     "award": "",
     "cover": "covers/la_c_rcel_alicia_g__garc_a.jpg",
@@ -6234,8 +6207,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Romance",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/el_maestro_de_az_car_mayte_uceda.jpg",
@@ -6409,8 +6382,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Romance",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/los_amores_paralelos_mayte_uceda.jpg",
@@ -6429,8 +6402,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Romance",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Romance"
     ],
     "award": "",
     "cover": "covers/un_amor_para_rebeca_mayte_uceda.jpg",
@@ -6518,8 +6491,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Independiente",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_v_spera_de_casi_todo_-_premio_nadal_2016_v_ctor.jpg",
@@ -6555,9 +6528,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/las_l_grimas_de_julio_c_sar_jes_s_maeso_de_la_torr.jpg",
@@ -6698,8 +6670,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/do_a_perfecta_benito_p_rez_gald_s.jpg",
@@ -6734,9 +6706,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "La Divina Comedia #3",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "Mitología",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/para_so_dante_alighieri.jpg",
@@ -6755,10 +6726,10 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
       "FicciÃ³n Militar HistÃ³rica",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/retaguardia_roja__violencia_y_revolucion_en_la_gue.jpg",
@@ -7171,10 +7142,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los pilares de la Tierra #4",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7228,10 +7199,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los pilares de la Tierra #3",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7303,10 +7274,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los pilares de la Tierra #2",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7325,10 +7296,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los pilares de la Tierra #0",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7364,10 +7335,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los pilares de la Tierra #1",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -7421,8 +7392,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/cuando_la_tormenta_pase_manel_loureiro.jpg",
@@ -7687,8 +7658,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Piratas #1",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Piratas y Corsarios",
-      "FicciÃ³n de Piratas y Corsarios"
+      "FicciÃ³n de Piratas y Corsarios",
+      "Ficción de Piratas y Corsarios"
     ],
     "award": "",
     "cover": "covers/piratas_alberto_v_zquez_figueroa.jpg",
@@ -8094,9 +8065,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Piratas #2",
     "genres": [
-      "Ficción de Piratas y Corsarios",
-      "Mitología",
-      "FicciÃ³n de Piratas y Corsarios"
+      "FicciÃ³n de Piratas y Corsarios",
+      "Ficción de Piratas y Corsarios"
     ],
     "award": "",
     "cover": "covers/negreros_alberto_v_zquez_figueroa.jpg",
@@ -8149,9 +8119,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Piratas #3",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Piratas y Corsarios",
-      "Mitología",
-      "FicciÃ³n de Piratas y Corsarios"
+      "FicciÃ³n de Piratas y Corsarios",
+      "Ficción de Piratas y Corsarios"
     ],
     "award": "",
     "cover": "covers/le_n_bocanegra_alberto_v_zquez_figueroa.jpg",
@@ -8326,8 +8295,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Inspector Bartolomé Monfort #2",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -8364,7 +8333,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Chicago #2",
     "genres": [
       "Novela contemporánea",
-      "Grecia Clásica",
       "Romance"
     ],
     "award": "",
@@ -8438,8 +8406,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lorenzo Silva",
     "series": "Bevilacqua y Chamorro #2",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "🏆 Premio Nadal",
@@ -8627,8 +8595,9 @@ const DATOS_AUDIOLIBROS = [
     "author": "James Patterson, J. D. Barker",
     "series": "Independiente",
     "genres": [
+      "Ciencia FicciÃ³n",
       "Novela Negra / Policial",
-      "Ciencia FicciÃ³n"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/los_cr_menes_de_la_carretera_james_patterson__j__d.jpg",
@@ -8905,9 +8874,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Julio César #2",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -8926,8 +8894,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Julio César #3",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -8945,8 +8913,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jesús Maeso de la Torre",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Grecia Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/comanche_jes_s_maeso_de_la_torre.jpg",
@@ -8982,8 +8949,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Julio César #1",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -9037,8 +9004,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Michael Wood",
     "series": "Independiente",
     "genres": [
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/tal_vez_ma_ana_michael_wood.jpg",
@@ -9179,8 +9146,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jesús Maeso de la Torre",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Grecia Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_auriga_de_hispania_jes_s_maeso_de_la_torre.jpg",
@@ -9317,8 +9283,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/cumbres_borrascosas_emily_bront_.jpg",
@@ -9523,8 +9489,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pol Gise",
     "series": "Independiente",
     "genres": [
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/pandora__el_destino_de_la_humanidad_pol_gise.jpg",
@@ -9559,8 +9524,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Independiente",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_hijo_del_padre_v_ctor_del__rbol.jpg",
@@ -9631,8 +9596,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Trilogía del sicario sin nombre #2",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_tiempo_de_las_fieras_v_ctor_del__rbol.jpg",
@@ -9667,8 +9632,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Trilogía del sicario sin nombre #1",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/nadie_en_esta_tierra_v_ctor_del__rbol.jpg",
@@ -9703,8 +9668,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pol Gise",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/h_rcules__el_h_roe_que_no_quiso_serlo_pol_gise.jpg",
@@ -9722,8 +9686,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Romance",
       "Los favoritos de Juan"
     ],
@@ -9742,8 +9706,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Trilogía del sicario sin nombre #3",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/las_buenas_intenciones_v_ctor_del__rbol.jpg",
@@ -9761,8 +9725,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_retrato_de_dorian_gray_oscar_wilde.jpg",
@@ -9797,8 +9761,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -9816,8 +9780,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jane Austen",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Novela Negra / Policial",
       "Romance",
       "Los favoritos de Juan"
@@ -9838,8 +9802,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/oliver_twist_charles_dickens.jpg",
@@ -9857,11 +9821,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Infantil",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_vuelta_al_mundo_en_80_d_as_julio_verne.jpg",
@@ -9912,8 +9877,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Víctor del Árbol",
     "series": "Independiente",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_tristeza_del_samur_i_v_ctor_del__rbol.jpg",
@@ -9931,8 +9896,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/la_regenta_leopoldo_alas_clar_n.jpg",
@@ -9950,8 +9915,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_manantial_ayn_rand.jpg",
@@ -10003,9 +9968,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Mitología",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/las_ilusiones_perdidas_honore_de_balzac.jpg",
@@ -10040,8 +10004,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Piratas y Corsarios",
       "FicciÃ³n de Piratas y Corsarios",
+      "Ficción de Piratas y Corsarios",
       "Capa y Espada"
     ],
     "award": "",
@@ -10059,8 +10023,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pere Cervantes",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/la_esp_a_de_cristal_pere_cervantes.jpg",
@@ -10111,8 +10074,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Flavio Arriano",
     "series": "Independiente",
     "genres": [
-      "Grecia Clásica",
-      "Grecia ClÃ¡sica"
+      "Grecia ClÃ¡sica",
+      "Grecia Clásica"
     ],
     "award": "",
     "cover": "covers/la_an_basis_de_alejandro_magno_flavio_arriano.jpg",
@@ -10181,9 +10144,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/rebeli_n_en_la_granja_george_orwell.jpg",
@@ -10201,8 +10165,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/don_quijote_de_la_mancha_miguel_de_cervantes.jpg",
@@ -10220,8 +10184,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/anna_kar_nina_le_n_tolst_i.jpg",
@@ -10239,8 +10203,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/guerra_y_paz_le_n_tolst_i.jpg",
@@ -10258,8 +10222,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/los_hermanos_karam_zov_fiodor_dostoiewski.jpg",
@@ -10277,9 +10241,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
+      "ClÃ¡sicos imprescindibles",
       "Capa y Espada",
-      "ClÃ¡sicos imprescindibles"
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_conde_de_montecristo_alejandro_dumas.jpg",
@@ -10314,11 +10278,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "Mitología",
-      "Grecia Clásica",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Ficción de Aventuras y Exploración",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/las_locas_aventuras_de_la_mitolog_a_griega_andoni_.jpg",
@@ -10336,8 +10299,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Colección Sherlock Holmes #3",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -10356,8 +10319,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Colección Sherlock Holmes #2",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -10376,8 +10339,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Colección Sherlock Holmes #1",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -10396,8 +10359,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_idiota_fiodor_dostoiewski.jpg",
@@ -10451,8 +10414,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/matar_a_un_ruise_or_harper_lee.jpg",
@@ -10541,8 +10504,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_libro_de_la_selva_rudyard_kipling.jpg",
@@ -10595,7 +10558,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/cr_nicas_marcianas_ray_bradbury.jpg",
@@ -10648,7 +10612,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/fahrenheit_451_ray_bradbury.jpg",
@@ -10666,10 +10631,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
       "Viajes en el tiempo",
-      "Ciencia FicciÃ³n"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_guerra_de_los_mundos_h__g__wells.jpg",
@@ -10686,9 +10652,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Mary Shelley",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/frankenstein_mary_shelley.jpg",
@@ -10706,9 +10673,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "Mitología",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/dr_cula_bram_stoker.jpg",
@@ -10726,10 +10692,11 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
       "Viajes en el tiempo",
-      "Ciencia FicciÃ³n"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_m_quina_del_tiempo_h__g__wells.jpg",
@@ -10801,8 +10768,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/madame_bovary_gustave_flaubert.jpg",
@@ -10855,9 +10822,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/un_mundo_feliz_aldous_huxley.jpg",
@@ -10911,8 +10879,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/jane_eyre_charlotte_bront_.jpg",
@@ -10948,8 +10916,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Mitología",
-      "Grecia Clásica",
       "Aventuras Espaciales"
     ],
     "award": "",
@@ -10986,8 +10952,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trajano #3",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -11006,8 +10972,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trajano #1",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -11026,8 +10992,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trajano #2",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -11064,8 +11030,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano #2",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/yaiza_alberto_v_zquez_figueroa.jpg",
@@ -11083,8 +11049,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano #1",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/oc_ano_i_alberto_v_zquez_figueroa.jpg",
@@ -11120,8 +11086,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano #3",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/maradentro_alberto_v_zquez_figueroa.jpg",
@@ -11158,9 +11124,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Política y ciencias sociales",
-      "Mitología",
-      "Grecia Clásica",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/breve_historia_de_la_mitolog_a_griega_fernando_l_p.jpg",
@@ -11280,12 +11245,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_piel_del_tambor_arturo_p_rez-reverte.jpg",
@@ -11337,10 +11302,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía del Siglo #2",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -11359,10 +11324,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía del Siglo #3",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -11449,12 +11414,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_italiano_arturo_p_rez-reverte.jpg",
@@ -11472,12 +11437,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_problema_final_arturo_p_rez-reverte.jpg",
@@ -11495,12 +11460,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/revoluci_n_arturo_p_rez-reverte.jpg",
@@ -11535,8 +11500,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Africanus #2",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -11589,8 +11554,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Mitología",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/mitologia_n_rdica_neil_gaiman.jpg",
@@ -11609,8 +11574,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Fantasía",
-      "Mitología",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/the__american_gods_neil_gaiman.jpg",
@@ -11627,8 +11592,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Neil Gaiman",
     "series": "Independiente",
     "genres": [
-      "Fantasía",
-      "Mitología"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/neverwhere_neil_gaiman.jpg",
@@ -11886,7 +11850,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "La Materia Oscura #2",
     "genres": [
       "Juvenil",
-      "Mitología",
       "Viajes en el tiempo"
     ],
     "award": "",
@@ -11905,10 +11868,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Segunda Guerra Mundial #1",
     "genres": [
       "Novela contemporánea",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
       "FicciÃ³n Militar HistÃ³rica",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_heredero_rafael_tarradas_bult_.jpg",
@@ -11943,10 +11906,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Segunda Guerra Mundial #4",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
       "FicciÃ³n Militar HistÃ³rica",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_hijo_del_reich_rafael_tarradas_bult_.jpg",
@@ -11964,9 +11927,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Africanus #1",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -12003,10 +11965,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Segunda Guerra Mundial #2",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
       "FicciÃ³n Militar HistÃ³rica",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_valle_de_los_arc_ngeles_rafael_tarradas_bult_.jpg",
@@ -12024,7 +11986,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "La Materia Oscura #1",
     "genres": [
       "Juvenil",
-      "Mitología",
       "Viajes en el tiempo"
     ],
     "award": "",
@@ -12060,8 +12021,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Elena Ferrante",
     "series": "Dos amigas #3",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/las_deudas_del_cuerpo_elena_ferrante.jpg",
@@ -12079,9 +12039,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/victoria_paloma_s_nchez-garnica.jpg",
@@ -12152,9 +12112,9 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_sospecha_de_sofia_paloma_s_nchez-garnica.jpg",
@@ -12258,7 +12218,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Ana Arén #3",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -12294,8 +12253,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #5",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -12457,8 +12416,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_tatuador_de_auschwitz_heather_morris.jpg",
@@ -12476,8 +12435,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Mitología",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/h_roes_jorge_marcos_baradit_morales.jpg",
@@ -12512,8 +12471,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_ruise_or_kristin_hannah.jpg",
@@ -12531,8 +12490,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/las_mujeres_de_la_guerra_kristin_hannah.jpg",
@@ -12550,8 +12509,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_ladrona_de_libros_markus_zusak.jpg",
@@ -12569,8 +12528,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_baile_de_las_luci_rnagas_kristin_hannah.jpg",
@@ -12588,7 +12547,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/a_un_lado_de_la_carretera_paul_pen.jpg",
@@ -12607,10 +12567,10 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "Roma Clásica",
       "ClÃ¡sicos imprescindibles",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_noche_en_que_frankenstein_ley__el_quijote_santi.jpg",
@@ -12628,8 +12588,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Africanus #3",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
       "Roma ClÃ¡sica",
+      "Roma Clásica",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -12648,8 +12608,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_nombre_de_la_rosa_umberto_eco.jpg",
@@ -12736,8 +12696,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/la_luz_que_no_puedes_ver_anthony_doerr.jpg",
@@ -12806,8 +12766,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "crónicas históricas #2",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Roma Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/la_sangre_de_los_libros_santiago_posteguillo.jpg",
@@ -12825,8 +12784,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "crónicas históricas #3",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Roma Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_s_ptimo_c_rculo_del_infierno_santiago_posteguil.jpg",
@@ -13071,8 +13029,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "Jake Brigance #3",
     "genres": [
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/tiempo_de_perd_n_john_grisham.jpg",
@@ -13089,8 +13047,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "Jake Brigance #1",
     "genres": [
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/tiempo_de_matar_john_grisham.jpg",
@@ -13125,8 +13083,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_informe_pel_cano_john_grisham.jpg",
@@ -13144,8 +13102,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_cliente_john_grisham.jpg",
@@ -13179,8 +13137,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "La tapadera #1",
     "genres": [
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/la_tapadera_john_grisham.jpg",
@@ -13266,10 +13224,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/dispara__yo_ya_estoy_muerto_julia_navarro.jpg",
@@ -13304,10 +13262,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/dime_qui_n_soy_julia_navarro.jpg",
@@ -13324,8 +13282,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Francisco Narla",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Roma Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/donde_a_llan_las_colinas_francisco_narla.jpg",
@@ -13343,8 +13300,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_fuego_invisible_javier_sierra.jpg",
@@ -13553,9 +13510,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/apocalipsis_z_-_el_principio_del_fin_manel_loureir.jpg",
@@ -13657,8 +13615,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Loreth Anne White",
     "series": "Independiente",
     "genres": [
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_secreto_del_paciente_loreth_anne_white.jpg",
@@ -13727,8 +13685,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_ladrona_de_huesos_manel_loureiro.jpg",
@@ -13746,8 +13704,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_puerta_manel_loureiro.jpg",
@@ -13988,8 +13946,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/las_hijas_del_capit_n_mar_a_due_as.jpg",
@@ -14041,8 +13999,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/sira_mar_a_due_as.jpg",
@@ -14059,8 +14017,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Luis Villalón",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/el_cielo_sobre_alejandro_luis_villal_n.jpg",
@@ -14164,11 +14121,10 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Historia",
       "Novela histórica",
-      "Roma Clásica",
-      "Ficción de Aventuras y Exploración",
-      "Grecia Clásica",
       "Roma ClÃ¡sica",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Roma Clásica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_conquista_romana_de_hispania_javier_negrete.jpg",
@@ -14203,10 +14159,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Madeline Miller",
     "series": "Independiente",
     "genres": [
-      "Grecia Clásica",
-      "Fantasía Histórica",
       "Grecia ClÃ¡sica",
-      "FantasÃ­a HistÃ³rica"
+      "FantasÃ­a HistÃ³rica",
+      "Grecia Clásica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/la_canci_n_de_aquiles_madeline_miller.jpg",
@@ -14310,8 +14266,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/por_si_un_d_a_volvemos_mar_a_due_as.jpg",
@@ -14452,7 +14408,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Mitología",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -14504,12 +14459,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Homero",
     "series": "Independiente",
     "genres": [
-      "Grecia Clásica",
-      "Clásicos imprescindibles",
-      "Mitología",
       "Grecia ClÃ¡sica",
       "ClÃ¡sicos imprescindibles",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Grecia Clásica",
+      "Clásicos imprescindibles",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/la_iliada_homero.jpg",
@@ -14544,12 +14499,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Grecia Clásica",
-      "Clásicos imprescindibles",
-      "Mitología",
       "Grecia ClÃ¡sica",
       "ClÃ¡sicos imprescindibles",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Grecia Clásica",
+      "Clásicos imprescindibles",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/la_odisea_homero.jpg",
@@ -14567,8 +14522,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_templanza_mar_a_due_as.jpg",
@@ -14586,8 +14541,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/misi_n_olvido_mar_a_due_as.jpg",
@@ -14639,9 +14594,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Saga de los Graco y Escipión #1",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/el_primer_senador_de_roma_juan_torres_zalba.jpg",
@@ -14659,8 +14613,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Mitología",
-      "Grecia Clásica",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -14697,8 +14649,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Saga de los Graco y Escipión #2",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/numantia_juan_torres_zalba.jpg",
@@ -14716,8 +14668,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Saga de los Graco y Escipión #3",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/enemigos_de_roma_juan_torres_zalba.jpg",
@@ -14734,11 +14686,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Madeline Miller",
     "series": "Independiente",
     "genres": [
-      "Grecia Clásica",
-      "Fantasía Histórica",
-      "Mitología",
       "Grecia ClÃ¡sica",
-      "FantasÃ­a HistÃ³rica"
+      "FantasÃ­a HistÃ³rica",
+      "Grecia Clásica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/circe_madeline_miller.jpg",
@@ -14756,8 +14707,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción Histórica de Japón Feudal / Samuráis",
-      "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is"
+      "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is",
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/47_ronin_tamenaga_shunsui.jpg",
@@ -14792,8 +14743,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción Histórica de Japón Feudal / Samuráis",
-      "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is"
+      "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is",
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/el_samur_i_barbudo_koda_rohan.jpg",
@@ -14828,8 +14779,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción Histórica de Japón Feudal / Samuráis",
-      "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is"
+      "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is",
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/hagakure__el_libro_del_samur_i_yamamoto_tsunemoto.jpg",
@@ -14848,7 +14799,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Novela histórica contemporánea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histÃ³rica"
     ],
     "award": "",
     "cover": "covers/la_brisa_de_oriente_pilar_s_nchez_vicente.jpg",
@@ -14883,8 +14835,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_leyes_de_la_naturaleza_humana_robert_greene.jpg",
@@ -14902,8 +14854,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/las_modistas_de_auschwitz_lucy_adlington.jpg",
@@ -14922,9 +14874,9 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/mi_recuerdo_es_m_s_fuerte_que_tu_olvido_paloma_s_n.jpg",
@@ -14942,8 +14894,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Histórica de Japón Feudal / Samuráis",
-      "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is"
+      "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is",
+      "Ficción Histórica de Japón Feudal / Samuráis"
     ],
     "award": "",
     "cover": "covers/ronin_francisco_narla.jpg",
@@ -14978,8 +14930,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_maestro_del_prado_javier_sierra.jpg",
@@ -14997,8 +14949,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_cena_secreta_javier_sierra.jpg",
@@ -15017,8 +14969,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_pir_mide_inmortal_javier_sierra.jpg",
@@ -15054,9 +15006,9 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_alma_de_las_piedras_paloma_s_nchez-garnica.jpg",
@@ -15074,8 +15026,7 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Historia",
-      "Novela histórica",
-      "Roma Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_pene_perdido_de_napole_n_ad_absurdum.jpg",
@@ -15246,8 +15197,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_plan_maestro_javier_sierra.jpg",
@@ -15298,8 +15249,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Javier Sierra",
     "series": "Independiente",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el__ngel_perdido_javier_sierra.jpg",
@@ -15454,8 +15405,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/un_oc_ano_para_llegar_a_ti_sandra_barneda.jpg",
@@ -15472,9 +15423,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alfonso Goizueta",
     "series": "Independiente",
     "genres": [
-      "Mitología",
-      "Grecia Clásica",
-      "MitologÃ­a"
+      "MitologÃ­a",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/el_sue_o_de_troya_alfonso_goizueta.jpg",
@@ -15526,8 +15476,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Realismo mágico",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/el_coronel_no_tiene_quien_le_escriba_gabriel_garci.jpg",
@@ -15648,8 +15598,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción Militar Histórica",
-      "FicciÃ³n Militar HistÃ³rica"
+      "FicciÃ³n Militar HistÃ³rica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/manual_del_guerrero_de_la_luz_paulo_coelho.jpg",
@@ -15667,8 +15617,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/tuareg_alberto_v_zquez_figueroa.jpg",
@@ -15702,8 +15652,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alberto Vázquez Figueroa",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Grecia Clásica"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/vivos_y_muertos_alberto_v_zquez_figueroa.jpg",
@@ -15908,8 +15857,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lisa Jewell",
     "series": "Independiente",
     "genres": [
-      "Thriller Romántico",
-      "Thriller RomÃ¡ntico"
+      "Thriller RomÃ¡ntico",
+      "Thriller Romántico"
     ],
     "award": "",
     "cover": "covers/a_n_siguen_aqu__lisa_jewell.jpg",
@@ -15926,8 +15875,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Jennifer L. Armentrout",
     "series": "Independiente",
     "genres": [
-      "Juvenil",
-      "Mitología"
+      "Juvenil"
     ],
     "award": "",
     "cover": "covers/la_noche_m_s_brillante_jennifer_l__armentrout.jpg",
@@ -15979,8 +15927,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el__ltimo_tuareg_alberto_v_zquez_figueroa.jpg",
@@ -15998,8 +15946,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Poppy War #3",
     "genres": [
       "Novela histórica",
-      "Fantasía Histórica",
-      "FantasÃ­a HistÃ³rica"
+      "FantasÃ­a HistÃ³rica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/el_dios_en_llamas_r__f__kuang.jpg",
@@ -16033,8 +15981,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Cecy Robson",
     "series": "Independiente",
     "genres": [
-      "Fantasía",
-      "Roma Clásica"
+      "Fantasía"
     ],
     "award": "",
     "cover": "covers/guardasangre_cecy_robson.jpg",
@@ -16052,10 +15999,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía del Siglo #1",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16074,8 +16021,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Poppy War #2",
     "genres": [
       "Fantasía",
-      "Fantasía Histórica",
-      "FantasÃ­a HistÃ³rica"
+      "FantasÃ­a HistÃ³rica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/la_rep_blica_del_drag_n_r__f__kuang.jpg",
@@ -16216,8 +16163,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_bibliotecaria_de_auschwitz_antonio_iturbe.jpg",
@@ -16252,10 +16199,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Histórica de Japón Feudal / Samuráis",
-      "Ficción Militar Histórica",
       "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is",
       "FicciÃ³n Militar HistÃ³rica",
+      "Ficción Histórica de Japón Feudal / Samuráis",
+      "Ficción Militar Histórica",
       "Los favoritos de Juan"
     ],
     "award": "🏆 Premio Fernando Lara",
@@ -16274,8 +16221,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Roma ClÃ¡sica"
+      "Roma ClÃ¡sica",
+      "Roma Clásica"
     ],
     "award": "",
     "cover": "covers/leones_de_an_bal_javier_pellicer.jpg",
@@ -16311,15 +16258,15 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #7",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16338,17 +16285,17 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #6",
     "genres": [
       "Novela histórica",
-      "Ficción de Piratas y Corsarios",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Piratas y Corsarios",
-      "Capa y Espada",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Piratas y Corsarios",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Thriller de Espionaje",
       "Los favoritos de Juan"
     ],
@@ -16368,15 +16315,15 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #5",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16395,15 +16342,15 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #3",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16422,15 +16369,15 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #2",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16449,15 +16396,15 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #8",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16476,15 +16423,15 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #1",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16521,15 +16468,15 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Alatriste #4",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
-      "Capa y Espada",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Capa y Espada",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -16548,8 +16495,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Poppy War #1",
     "genres": [
       "Fantasía",
-      "Fantasía Histórica",
-      "FantasÃ­a HistÃ³rica"
+      "FantasÃ­a HistÃ³rica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/la_guerra_de_la_amapola_r__f__kuang.jpg",
@@ -16617,9 +16564,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Romper el Círculo #2",
     "genres": [
-      "Thriller Romántico",
-      "Mitología",
       "Thriller RomÃ¡ntico",
+      "Thriller Romántico",
       "Viajes en el tiempo",
       "Romance"
     ],
@@ -16639,8 +16585,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Fantasía Histórica",
-      "FantasÃ­a HistÃ³rica"
+      "FantasÃ­a HistÃ³rica",
+      "Fantasía Histórica"
     ],
     "award": "",
     "cover": "covers/babel_r__f__kuang.jpg",
@@ -16657,8 +16603,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colleen Hoover",
     "series": "Independiente",
     "genres": [
-      "Thriller Romántico",
       "Thriller RomÃ¡ntico",
+      "Thriller Romántico",
       "Romance"
     ],
     "award": "",
@@ -16711,10 +16657,10 @@ const DATOS_AUDIOLIBROS = [
     "author": "Emilio Salgari",
     "series": "Independiente",
     "genres": [
-      "Ficción de Piratas y Corsarios",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Piratas y Corsarios",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Piratas y Corsarios",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/sandokan_-_los_tigres_de_momprac_n_emilio_salgari.jpg",
@@ -16732,10 +16678,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción de Piratas y Corsarios",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Piratas y Corsarios",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Piratas y Corsarios",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_corsario_negro_emilio_salgari.jpg",
@@ -16803,8 +16749,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Eva García Sáenz de Urturi",
     "series": "Trilogía de la ciudad blanca #4",
     "genres": [
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -16842,10 +16788,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_sangre_de_los_inocentes_julia_navarro.jpg",
@@ -16863,10 +16809,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_ni_o_que_perdi__la_guerra_julia_navarro.jpg",
@@ -16884,10 +16830,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_hermandad_de_la_s_bana_santa_julia_navarro.jpg",
@@ -16905,10 +16851,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_biblia_de_barro_julia_navarro.jpg",
@@ -16926,10 +16872,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/t__no_matar_s__you_will_not_kill__julia_navarro.jpg",
@@ -16964,8 +16910,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Ficción Militar Histórica",
-      "FicciÃ³n Militar HistÃ³rica"
+      "FicciÃ³n Militar HistÃ³rica",
+      "Ficción Militar Histórica"
     ],
     "award": "",
     "cover": "covers/guerrero_jos___ngel_ma_as.jpg",
@@ -16999,8 +16945,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "José Ángel Mañas",
     "series": "Independiente",
     "genres": [
-      "Novela histórica",
-      "Roma Clásica"
+      "Novela histórica"
     ],
     "award": "",
     "cover": "covers/el_hispano_jos___ngel_ma_as.jpg",
@@ -17018,9 +16963,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Mitología",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_tablero_de_la_reina_luis_zueco.jpg",
@@ -17038,8 +16982,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_mercader_de_libros_luis_zueco.jpg",
@@ -17057,8 +17001,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Medieval #2",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_ciudad_luis_zueco.jpg",
@@ -17076,8 +17020,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Medieval #1",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_castillo_luis_zueco.jpg",
@@ -17095,8 +17039,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Medieval #3",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_monasterio_luis_zueco.jpg",
@@ -17114,10 +17058,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Naval",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Naval",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Naval",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/rojo_amanecer_en_lepanto_luis_zueco.jpg",
@@ -17135,12 +17079,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_club_dumas_arturo_p_rez-reverte.jpg",
@@ -17192,8 +17136,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/tierra_sin_rey_luis_zueco.jpg",
@@ -17228,8 +17172,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17248,8 +17192,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_cirujano_de_almas_luis_zueco.jpg",
@@ -17284,8 +17228,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_mapa_de_un_mundo_nuevo_luis_zueco.jpg",
@@ -17303,12 +17247,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_tabla_de_flandes_arturo_p_rez-reverte.jpg",
@@ -17326,12 +17270,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/sidi__spanish_edition__arturo_p_rez-reverte.jpg",
@@ -17349,13 +17293,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Roma Clásica",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/l_nea_de_fuego_arturo_p_rez-reverte.jpg",
@@ -17373,12 +17316,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Serie Falcó #1",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Thriller de Espionaje"
     ],
     "award": "",
@@ -17397,12 +17340,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_carta_esf_rica_arturo_p_rez-reverte.jpg",
@@ -17420,12 +17363,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Serie Falcó #2",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Thriller de Espionaje"
     ],
     "award": "",
@@ -17480,12 +17423,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Serie Falcó #3",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Thriller de Espionaje"
     ],
     "award": "",
@@ -17555,8 +17498,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Trilogía Verhoeven #1",
     "genres": [
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17574,9 +17517,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Trilogía Verhoeven #2",
     "genres": [
-      "Novela histórica contemporánea",
-      "Roma Clásica",
       "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17596,9 +17538,9 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Mitología",
       "MitologÃ­a",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Mitología"
     ],
     "award": "",
     "cover": "covers/el_destino_de_los_h_roes_chufo_llor_ns.jpg",
@@ -17616,8 +17558,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los años gloriosos #2",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17636,8 +17578,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los años gloriosos #1",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17655,8 +17597,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Los Hijos del Desastre #1",
     "genres": [
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17674,8 +17616,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Trilogía Verhoeven #4",
     "genres": [
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17693,8 +17635,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pierre Lemaitre",
     "series": "Trilogía Verhoeven #3",
     "genres": [
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17749,8 +17691,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_ni_a_salvaje_kristin_hannah.jpg",
@@ -17768,10 +17710,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aléxandros #1",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
       "Roma ClÃ¡sica",
-      "Grecia ClÃ¡sica"
+      "Grecia ClÃ¡sica",
+      "Roma Clásica",
+      "Grecia Clásica"
     ],
     "award": "",
     "cover": "covers/al_xandros_i_valerio_massimo_manfredi.jpg",
@@ -17789,10 +17731,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aléxandros #2",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
       "Roma ClÃ¡sica",
-      "Grecia ClÃ¡sica"
+      "Grecia ClÃ¡sica",
+      "Roma Clásica",
+      "Grecia Clásica"
     ],
     "award": "",
     "cover": "covers/al_xandros_ii_valerio_massimo_manfredi.jpg",
@@ -17810,10 +17752,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Aléxandros #3",
     "genres": [
       "Novela histórica",
-      "Roma Clásica",
-      "Grecia Clásica",
       "Roma ClÃ¡sica",
-      "Grecia ClÃ¡sica"
+      "Grecia ClÃ¡sica",
+      "Roma Clásica",
+      "Grecia Clásica"
     ],
     "award": "",
     "cover": "covers/al_xandros_iii_valerio_massimo_manfredi.jpg",
@@ -17907,8 +17849,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela histórica",
       "Realismo mágico",
-      "Ficción Naval",
       "FicciÃ³n Naval",
+      "Ficción Naval",
       "Chile"
     ],
     "award": "",
@@ -17978,8 +17920,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Riley #3",
     "genres": [
       "Novela histórica",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -17998,10 +17940,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Ulises Vidal #2",
     "genres": [
       "Fantasía",
-      "Thriller Histórico / Misterio Histórico",
-      "Ficción de Aventuras y Exploración",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Thriller Histórico / Misterio Histórico",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -18021,8 +17963,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Riley #2",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -18041,8 +17983,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Riley #0",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -18061,8 +18003,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras del capitán Riley #4",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -18080,8 +18022,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras de Ulises Vidal #1",
     "genres": [
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -18168,8 +18110,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Fernando Gamboa",
     "series": "Las aventuras del capitán Riley #1",
     "genres": [
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -18188,8 +18130,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Ulises Vidal #3",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial",
       "Los favoritos de Juan"
     ],
@@ -18276,8 +18218,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lisa Jewell",
     "series": "Independiente",
     "genres": [
-      "Thriller Romántico",
-      "Thriller RomÃ¡ntico"
+      "Thriller RomÃ¡ntico",
+      "Thriller Romántico"
     ],
     "award": "",
     "cover": "covers/cuando_ellie_se_fue_lisa_jewell.jpg",
@@ -18312,8 +18254,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "La historia de Bruno y Gretel #1",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/el_ni_o_con_el_pijama_de_rayas_john_boyne.jpg",
@@ -18348,8 +18290,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "La Dinastía Targaryen: La Casa del Dragón",
     "genres": [
       "Fantasía",
-      "Los favoritos de Juan",
-      "FantasÃ­a"
+      "FantasÃ­a",
+      "Los favoritos de Juan"
     ],
     "award": "",
     "cover": "covers/fuego_y_sangre_george_r__r__martin.jpg",
@@ -18503,11 +18445,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
-      "Mitología",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/un_lugar_llamado_libertad_ken_follett.jpg",
@@ -18526,9 +18467,9 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Novela contemporánea",
       "Novela histórica",
-      "Novela histórica contemporánea",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Novela histÃ³rica"
+      "Novela histÃ³rica",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_brisa_de_oriente_paloma_s_nchez-garnica.jpg",
@@ -18564,10 +18505,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Thriller de Espionaje"
     ],
     "award": "",
@@ -18585,8 +18526,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "Independiente",
     "genres": [
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/leg_tima_defensa_john_grisham.jpg",
@@ -18639,7 +18580,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía del tiempo #3",
     "genres": [
       "Fantasía",
-      "Mitología",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -18815,8 +18755,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/las_tres_preguntas_le_n_tolst_i.jpg",
@@ -18834,10 +18774,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Político y de Conspiraciones",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Novela histórica contemporánea",
+      "Thriller Político y de Conspiraciones",
       "Thriller de Espionaje"
     ],
     "award": "",
@@ -18940,8 +18880,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lisa Jewell",
     "series": "Independiente",
     "genres": [
-      "Thriller Romántico",
-      "Thriller RomÃ¡ntico"
+      "Thriller RomÃ¡ntico",
+      "Thriller Romántico"
     ],
     "award": "",
     "cover": "covers/nada_de_esto_es_verdad_lisa_jewell.jpg",
@@ -18975,8 +18915,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #7",
     "genres": [
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_perdida_lucinda_riley.jpg",
@@ -19011,8 +18951,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las Siete Hermanas #6",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_sol_lucinda_riley.jpg",
@@ -19030,9 +18970,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las Siete Hermanas #2",
     "genres": [
       "Novela histórica",
-      "Ficción de Aventuras y Exploración",
-      "Mitología",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_tormenta_lucinda_riley.jpg",
@@ -19049,9 +18988,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #4",
     "genres": [
-      "Ficción de Aventuras y Exploración",
-      "Mitología",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_perla_lucinda_riley.jpg",
@@ -19068,9 +19006,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #3",
     "genres": [
-      "Ficción de Aventuras y Exploración",
-      "Mitología",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_sombra__la_historia_de_star_lucinda_ril.jpg",
@@ -19087,8 +19024,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Lucinda Riley",
     "series": "Las Siete Hermanas #8",
     "genres": [
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/atlas__la_historia_de_pa_salt_lucinda_riley.jpg",
@@ -19140,9 +19077,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las Siete Hermanas #1",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
-      "Mitología",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_siete_hermanas_lucinda_riley.jpg",
@@ -19177,9 +19113,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las Siete Hermanas #5",
     "genres": [
       "Novela histórica",
-      "Ficción de Aventuras y Exploración",
-      "Mitología",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_hermana_luna_lucinda_riley.jpg",
@@ -19285,8 +19220,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_dama_azul_javier_sierra.jpg",
@@ -19405,11 +19340,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/la_isla_misteriosa_julio_verne.jpg",
@@ -19443,8 +19379,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Colson Whitehead",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/los_chicos_de_la_nickel_colson_whitehead.jpg",
@@ -19496,8 +19431,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/canci_n_de_navidad_charles_dickens.jpg",
@@ -19515,8 +19450,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Romance"
     ],
     "award": "",
@@ -19534,12 +19469,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Robert Louis Stevenson",
     "series": "Independiente",
     "genres": [
-      "Ficción de Piratas y Corsarios",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Piratas y Corsarios",
       "ClÃ¡sicos imprescindibles",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Piratas y Corsarios",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_isla_del_tesoro_robert_louis_stevenson.jpg",
@@ -19624,7 +19559,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip K. Dick",
     "series": "Independiente",
     "genres": [
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/_sue_an_los_androides_con_ovejas_el_ctricas__phili.jpg",
@@ -19642,7 +19578,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ciencia Ficción"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/la_carretera_cormac_mccarthy.jpg",
@@ -19660,8 +19597,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
+      "Ciencia FicciÃ³n",
       "Novela Negra / Policial",
-      "Ciencia FicciÃ³n"
+      "Ciencia Ficción"
     ],
     "award": "🏆 Premio Hugo",
     "cover": "covers/fluyan_mis_l_grimas__dijo_el_polic_a_philip_k__dic.jpg",
@@ -19747,8 +19685,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Boyne",
     "series": "Independiente",
     "genres": [
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/la_casa_del_prop_sito_especial_john_boyne.jpg",
@@ -19766,8 +19704,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "La historia de Bruno y Gretel #2",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/todas_las_piezas_rotas_john_boyne.jpg",
@@ -19784,7 +19722,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Philip K. Dick",
     "series": "Independiente",
     "genres": [
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/ubik_philip_k__dick.jpg",
@@ -19836,8 +19775,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "",
     "cover": "covers/las_furias_invisibles_del_coraz_n_john_boyne.jpg",
@@ -19855,9 +19794,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Thriller Histórico / Misterio Histórico",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/el_hombre_en_el_castillo_philip_k__dick.jpg",
@@ -19875,8 +19815,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Martín Ojo de Plata #1",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/tierra_firme_matilde_asensi.jpg",
@@ -19928,8 +19868,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Martín Ojo de Plata #3",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_conjura_de_cort_s_matilde_asensi.jpg",
@@ -19947,8 +19887,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "🏆 Premio Nobel",
     "cover": "covers/la_ciudad_y_los_perros_mario_vargas_llosa.jpg",
@@ -20000,8 +19940,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Trilogía Martín Ojo de Plata #2",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/venganza_en_sevilla_matilde_asensi.jpg",
@@ -20036,8 +19976,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/iacobus_matilde_asensi.jpg",
@@ -20123,10 +20063,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller Político y de Conspiraciones",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Histórico / Misterio Histórico",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_origen_perdido_matilde_asensi.jpg",
@@ -20161,7 +20101,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #5",
     "genres": [
-      "Roma Clásica",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20196,7 +20135,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #2",
     "genres": [
-      "Roma Clásica",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20214,7 +20152,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Maurice Leblanc",
     "series": "Arsene Lupin #1",
     "genres": [
-      "Roma Clásica",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20422,8 +20359,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #6",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20458,8 +20395,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #2",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20494,8 +20431,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #5",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20530,8 +20467,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #4",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20549,8 +20486,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #3",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20568,8 +20505,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Independiente",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20622,8 +20559,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Todo arde #2, Universo Reina Roja #8",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20661,8 +20598,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20698,8 +20635,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Guardianes de la Ciudadela #2",
     "genres": [
       "Juvenil",
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -20734,8 +20671,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #7, Todo arde #1",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -20893,8 +20830,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Romance"
     ],
     "award": "",
@@ -21032,8 +20969,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Histórica de Japón Feudal / Samuráis",
       "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is",
+      "Ficción Histórica de Japón Feudal / Samuráis",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -21376,8 +21313,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Miles Vorkosigan #5",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/cetaganda_lois_mcmaster_bujold.jpg",
@@ -21498,10 +21435,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Miles Vorkosigan #3",
     "genres": [
       "Fantasía",
-      "Ficción Militar Histórica",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n Militar HistÃ³rica",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción Militar Histórica",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_aprendiz_de_guerrero_lois_mcmaster_bujold.jpg",
@@ -21519,8 +21456,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Miles Vorkosigan #4",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/el_juego_de_los_vor_lois_mcmaster_bujold.jpg",
@@ -21538,8 +21475,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Miles Vorkosigan #6",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/ethan_de_athos_lois_mcmaster_bujold.jpg",
@@ -21607,7 +21544,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Agatha Christie",
     "series": "Independiente",
     "genres": [
-      "Mitología",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -21626,8 +21562,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Miles Vorkosigan #1",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/fragmentos_de_honor_lois_mcmaster_bujold.jpg",
@@ -21645,8 +21581,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Miles Vorkosigan #2",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/barrayar_lois_mcmaster_bujold.jpg",
@@ -21718,8 +21654,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Colección Sherlock Holmes #4",
     "genres": [
       "Novela contemporánea",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -21737,8 +21673,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Temporada #2",
     "genres": [
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -21756,8 +21692,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Temporada #1",
     "genres": [
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -21863,8 +21799,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arthur Conan Doyle",
     "series": "Temporada #3",
     "genres": [
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -21918,12 +21854,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_isla_de_la_mujer_dormida_arturo_p_rez-reverte.jpg",
@@ -22011,8 +21947,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los diarios de Matabot #3",
     "genres": [
       "Fantasía",
+      "Ciencia FicciÃ³n",
       "Aventuras Espaciales",
-      "Ciencia FicciÃ³n"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/protocolo_rebelde_martha_wells.jpg",
@@ -22048,8 +21985,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los diarios de Matabot #1",
     "genres": [
       "Fantasía",
+      "Ciencia FicciÃ³n",
       "Aventuras Espaciales",
-      "Ciencia FicciÃ³n"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/sistemas_cr_ticos_martha_wells.jpg",
@@ -22067,8 +22005,9 @@ const DATOS_AUDIOLIBROS = [
     "series": "Los diarios de Matabot #2",
     "genres": [
       "Fantasía",
+      "Ciencia FicciÃ³n",
       "Aventuras Espaciales",
-      "Ciencia FicciÃ³n"
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/condici_n_artificial_martha_wells.jpg",
@@ -22103,8 +22042,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "María Oruña",
     "series": "Independiente",
     "genres": [
-      "Ficción Naval",
-      "FicciÃ³n Naval"
+      "FicciÃ³n Naval",
+      "Ficción Naval"
     ],
     "award": "",
     "cover": "covers/el_albatros_negro_mar_a_oru_a.jpg",
@@ -22281,8 +22220,6 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Novela histórica",
-      "Mitología",
-      "Grecia Clásica",
       "Aventuras Espaciales"
     ],
     "award": "",
@@ -22318,8 +22255,6 @@ const DATOS_AUDIOLIBROS = [
     "series": "Ilion #2",
     "genres": [
       "Fantasía",
-      "Mitología",
-      "Grecia Clásica",
       "Aventuras Espaciales"
     ],
     "award": "",
@@ -22338,10 +22273,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Ilion #1",
     "genres": [
       "Fantasía",
-      "Ficción Militar Histórica",
-      "Mitología",
-      "Grecia Clásica",
       "FicciÃ³n Militar HistÃ³rica",
+      "Ficción Militar Histórica",
       "Novela Negra / Policial",
       "Aventuras Espaciales"
     ],
@@ -22429,9 +22362,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Odisea espacial #2",
     "genres": [
       "Fantasía",
-      "Clásicos imprescindibles",
-      "Mitología",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Aventuras Espaciales"
     ],
     "award": "",
@@ -22449,7 +22381,6 @@ const DATOS_AUDIOLIBROS = [
     "author": "Arantza Portabales",
     "series": "Inspectores Abad y Barroso #2",
     "genres": [
-      "Mitología",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -22502,8 +22433,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Novela histÃ³rica contemporÃ¡nea"
+      "Novela histÃ³rica contemporÃ¡nea",
+      "Novela histórica contemporánea"
     ],
     "award": "🏆 Premio Pulitzer",
     "cover": "covers/la_luz_que_no_puedes_ver_anthony_doerr.jpg",
@@ -22521,9 +22452,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Odisea espacial #1",
     "genres": [
       "Fantasía",
-      "Clásicos imprescindibles",
-      "Mitología",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Aventuras Espaciales"
     ],
     "award": "",
@@ -22646,8 +22576,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Thriller Histórico / Misterio Histórico",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/ciudad_de_dios_paulo_lins.jpg",
@@ -22699,8 +22629,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Juan Gómez-Jurado",
     "series": "Todo arde #3, Universo Reina Roja #9",
     "genres": [
-      "Thriller Político y de Conspiraciones",
       "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -22808,8 +22738,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Guardianes de la Ciudadela #1",
     "genres": [
       "Juvenil",
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -22828,8 +22758,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Guardianes de la Ciudadela #3",
     "genres": [
       "Juvenil",
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -23108,12 +23038,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/el_h_sar_arturo_p_rez-reverte.jpg",
@@ -23130,8 +23060,7 @@ const DATOS_AUDIOLIBROS = [
     "author": "Pol Gise",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea",
-      "Mitología"
+      "Novela contemporánea"
     ],
     "award": "",
     "cover": "covers/hades__el_dios_menos_malo_pol_gise.jpg",
@@ -23166,8 +23095,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Histórica de Japón Feudal / Samuráis",
       "FicciÃ³n HistÃ³rica de JapÃ³n Feudal / SamurÃ¡is",
+      "Ficción Histórica de Japón Feudal / Samuráis",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -23185,8 +23114,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "John Grisham",
     "series": "La tapadera #2",
     "genres": [
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/el_intercambio_john_grisham.jpg",
@@ -23221,8 +23150,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #8",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_luna_de_odiseo_j_s__morin.jpg",
@@ -23240,10 +23169,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #7",
     "genres": [
       "Fantasía",
-      "Ficción Militar Histórica",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n Militar HistÃ³rica",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción Militar Histórica",
+      "Ficción de Aventuras y Exploración",
       "Novela Negra / Policial"
     ],
     "award": "",
@@ -23280,8 +23209,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #1",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/rescate_accidentado_j_s__morin.jpg",
@@ -23299,8 +23228,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #2",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/conciencia_de_contrabandista_j_s__morin.jpg",
@@ -23318,8 +23247,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #9",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_capital_de_la_aventura_j_s__morin.jpg",
@@ -23371,10 +23300,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #3",
     "genres": [
       "Fantasía",
-      "Ficción de Piratas y Corsarios",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Piratas y Corsarios",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Piratas y Corsarios",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/poetas_y_piratas_j_s__morin.jpg",
@@ -23392,8 +23321,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #10",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/rumbo_de_conclusi_n_j_s__morin.jpg",
@@ -23411,9 +23340,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #5",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/carrera_alien_gena_j_s__morin.jpg",
@@ -23449,8 +23379,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Clásicos imprescindibles",
       "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -23469,8 +23399,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #6",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/regreso_al_pasado_j_s__morin.jpg",
@@ -23488,8 +23418,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #4",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/errar_es_azr_n_j_s__morin.jpg",
@@ -23627,8 +23557,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #12",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/poliz_n_al_cielo_j_s__morin.jpg",
@@ -23646,8 +23576,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #11",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/t___robot_j_s__morin.jpg",
@@ -23665,8 +23595,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #14",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/degradaci_n_moral_y_orbital_j_s__morin.jpg",
@@ -23701,8 +23631,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/misi_n_desaconsejable__narraci_n_en_castellano___m.jpg",
@@ -23720,8 +23650,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #15",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/buscavidas_planetarios_j_s__morin.jpg",
@@ -23739,8 +23669,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Océano Negro #16",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/la_eternidad_o_nada_j_s__morin.jpg",
@@ -23947,8 +23877,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Miles Vorkosigan #7",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/fronteras_del_infinito_lois_mcmaster_bujold.jpg",
@@ -23966,8 +23896,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Las aventuras de Miles Vorkosigan #8",
     "genres": [
       "Fantasía",
-      "Ficción de Aventuras y Exploración",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/hermanos_de_armas_lois_mcmaster_bujold.jpg",
@@ -24035,8 +23965,8 @@ const DATOS_AUDIOLIBROS = [
     "author": "Alex Michaelides",
     "series": "Independiente",
     "genres": [
-      "Thriller Político y de Conspiraciones",
-      "Thriller PolÃ­tico y de Conspiraciones"
+      "Thriller PolÃ­tico y de Conspiraciones",
+      "Thriller Político y de Conspiraciones"
     ],
     "award": "",
     "cover": "covers/la_paciente_silenciosa_alex_michaelides.jpg",
@@ -24140,10 +24070,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Infantil",
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
-      "FicciÃ³n de Aventuras y ExploraciÃ³n"
+      "FicciÃ³n de Aventuras y ExploraciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración"
     ],
     "award": "",
     "cover": "covers/las_aventuras_de_tom_sawyer_mark_twain.jpg",
@@ -24161,10 +24091,10 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "Novela histÃ³rica contemporÃ¡nea",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico",
       "Los favoritos de Juan"
     ],
     "award": "",
@@ -24251,12 +24181,12 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela histórica",
-      "Ficción Militar Histórica",
-      "Novela histórica contemporánea",
-      "Thriller Histórico / Misterio Histórico",
       "FicciÃ³n Militar HistÃ³rica",
       "Novela histÃ³rica contemporÃ¡nea",
-      "Thriller HistÃ³rico / Misterio HistÃ³rico"
+      "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Ficción Militar Histórica",
+      "Novela histórica contemporánea",
+      "Thriller Histórico / Misterio Histórico"
     ],
     "award": "",
     "cover": "covers/la_hip_tesis_m_s_peligrosa_arturo_p_rez-reverte.jpg",
@@ -24359,11 +24289,12 @@ const DATOS_AUDIOLIBROS = [
     "author": "Julio Verne",
     "series": "Independiente",
     "genres": [
-      "Clásicos imprescindibles",
-      "Ficción de Aventuras y Exploración",
       "ClÃ¡sicos imprescindibles",
       "FicciÃ³n de Aventuras y ExploraciÃ³n",
-      "Ciencia FicciÃ³n"
+      "Ciencia FicciÃ³n",
+      "Clásicos imprescindibles",
+      "Ficción de Aventuras y Exploración",
+      "Ciencia Ficción"
     ],
     "award": "",
     "cover": "covers/cinco_semanas_en_globo_julio_verne.jpg",
@@ -24433,8 +24364,8 @@ const DATOS_AUDIOLIBROS = [
     "genres": [
       "Fantasía",
       "Realismo mágico",
-      "Thriller Histórico / Misterio Histórico",
       "Thriller HistÃ³rico / Misterio HistÃ³rico",
+      "Thriller Histórico / Misterio Histórico",
       "Chile"
     ],
     "award": "",
@@ -24470,8 +24401,8 @@ const DATOS_AUDIOLIBROS = [
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
-      "Clásicos imprescindibles",
-      "ClÃ¡sicos imprescindibles"
+      "ClÃ¡sicos imprescindibles",
+      "Clásicos imprescindibles"
     ],
     "award": "",
     "cover": "covers/los_hermanos_karam_zov_fiodor_dostoiewski.jpg",
