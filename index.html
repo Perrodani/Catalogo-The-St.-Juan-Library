@@ -225,7 +225,7 @@
       <select id="sagaSel"><option value="">Todas las sagas</option></select>
       <select id="genreSelect"><option value="">Todos los géneros</option></select>
       <select id="sortSelect">
-        <option value="mi_nota_desc">Ordenar: Mis valoraciones (★)</option>
+        <option value="mi_nota_desc">Ordenar: Los favoritos de Juan (★)</option>
         <option value="saga_asc">Ordenar: Saga (1 → 9)</option>
         <option value="added_desc" selected>Ordenar: Añadidos recientemente</option>
         <option value="title">Ordenar: Título (A-Z)</option>
@@ -593,7 +593,7 @@
           var badge = document.createElement('div');
           badge.className = 'badge-mi-nota';
           badge.style.marginTop = '5px';
-          badge.textContent = 'Mi nota: ★ ' + Number(b.mi_nota).toFixed(1);
+          badge.textContent = 'Favorito de Juan: ★ ' + Number(b.mi_nota).toFixed(1);
           var infoBox = card.lastElementChild || card;
           infoBox.appendChild(badge);
         }
@@ -613,7 +613,7 @@
           var div = document.createElement('div');
           div.id = 'bloque-mi-valoracion-modal';
           div.className = 'caja-mi-resena';
-          div.innerHTML = '<strong>★ Mi valoración personal: ' + Number(b.mi_nota).toFixed(1) + ' / 5</strong>' +
+          div.innerHTML = '<strong>★ Los favoritos de Juan: ' + Number(b.mi_nota).toFixed(1) + ' / 5</strong>' +
             (b.mi_comentario ? '<div style="margin-top:4px; opacity:0.95;">“' + b.mi_comentario + '”</div>' : '');
           modalBody.appendChild(div);
         }
