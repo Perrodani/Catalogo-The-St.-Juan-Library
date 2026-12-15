@@ -225,6 +225,7 @@
       <select id="sagaSel"><option value="">Todas las sagas</option></select>
       <select id="genreSelect"><option value="">Todos los géneros</option></select>
       <select id="sortSelect">
+        <option value="mi_nota_desc">Ordenar: Mis valoraciones (★)</option>
         <option value="saga_asc">Ordenar: Saga (1 → 9)</option>
         <option value="added_desc" selected>Ordenar: Añadidos recientemente</option>
         <option value="title">Ordenar: Título (A-Z)</option>
@@ -354,6 +355,11 @@
         if(ord==='author') return (la.author||'').localeCompare(lb.author||'');
         if(ord==='duration_desc') return (parseFloat(lb.duration)||0) - (parseFloat(la.duration)||0);
         if(ord==='duration_asc') return (parseFloat(la.duration)||0) - (parseFloat(lb.duration)||0);
+        if (ord === 'mi_nota_desc') {
+          var mna = parseFloat(la.mi_nota || 0) || 0;
+          var mnb = parseFloat(lb.mi_nota || 0) || 0;
+          if (mnb !== mna) return mnb - mna;
+        }
         if(ord==='rating_desc'){
           var ra = parseFloat(la.rating || la.stars || 0) || 0;
           var rb = parseFloat(lb.rating || lb.stars || 0) || 0;
@@ -543,5 +549,77 @@
       };
     });
   </script>
+
+<style>
+  .badge-mi-nota {
+    display: inline-block;
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 2px 7px;
+    border-radius: 6px;
+    margin-left: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.25);
+  }
+  .caja-mi-resena {
+    margin-top: 12px;
+    padding: 10px 14px;
+    background: rgba(245, 158, 11, 0.14);
+    border-left: 4px solid #f59e0b;
+    border-radius: 8px;
+    color: #fef3c7;
+    font-size: 0.92rem;
+  }
+</style>
+<script>
+(function() {
+  if (typeof render === 'function') {
+    var _origRender = render;
+    render = function() {
+      _origRender.apply(this, arguments);
+      var mapaNotas = {};
+      (DATOS_AUDIOLIBROS || []).forEach(function(b) {
+        if (b.mi_nota !== undefined && b.mi_nota !== null) {
+          mapaNotas[(b.title || b.titulo || '').trim()] = b.mi_nota;
+        }
+      });
+      document.querySelectorAll('.card, .book-card, [onclick*="abrir"]').forEach(function(card) {
+        if (card.querySelector('.badge-mi-nota')) return;
+        var tituloEl = card.querySelector('h3, h4, .title, .book-title, strong');
+        if (!tituloEl) return;
+        var t = tituloEl.textContent.trim();
+        if (mapaNotas[t] !== undefined) {
+          var badge = document.createElement('span');
+          badge.className = 'badge-mi-nota';
+          badge.textContent = 'Mi nota: ★ ' + Number(mapaNotas[t]).toFixed(1);
+          tituloEl.appendChild(badge);
+        }
+      });
+    };
+  }
+  if (typeof abrir === 'function') {
+    var _origAbrir = abrir;
+    abrir = function(idx) {
+      _origAbrir.apply(this, arguments);
+      var b = DATOS_AUDIOLIBROS[idx];
+      var prev = document.getElementById('bloque-mi-valoracion-modal');
+      if (prev) prev.remove();
+      if (b && b.mi_nota !== undefined && b.mi_nota !== null) {
+        var modalBody = document.querySelector('#modal .modal-content, #modalBody, #modal > div');
+        if (modalBody) {
+          var div = document.createElement('div');
+          div.id = 'bloque-mi-valoracion-modal';
+          div.className = 'caja-mi-resena';
+          div.innerHTML = '<strong>★ Mi valoración personal: ' + Number(b.mi_nota).toFixed(1) + ' / 5</strong>' +
+            (b.mi_comentario ? '<div style="margin-top:4px; opacity:0.95;">“' + b.mi_comentario + '”</div>' : '');
+          modalBody.appendChild(div);
+        }
+      }
+    };
+  }
+})();
+</script>
+
 </body>
 </html>
