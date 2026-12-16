@@ -16,7 +16,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 47343,
     "rating": 4.4,
-    "addedAt": 1769966562877
+    "addedAt": 1769966562877,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Las edades de Lulú",
@@ -140,7 +142,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 23073,
     "rating": 4.0,
-    "addedAt": 1769967395685
+    "addedAt": 1769967395685,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Grandes esperanzas",
@@ -288,7 +292,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 164237,
     "rating": 5.0,
-    "addedAt": 1769968904698
+    "addedAt": 1769968904698,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Réquiem por el sueño americano",
@@ -360,7 +366,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 179763,
     "rating": 4.3,
-    "addedAt": 1769968909222
+    "addedAt": 1769968909222,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Sherlock Holmes. La Colección Completa",
@@ -452,7 +460,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 71999,
     "rating": 4.1,
-    "addedAt": 1769968913157
+    "addedAt": 1769968913157,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La primera guerra mundial contada para escépticos",
@@ -1059,7 +1069,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 74737,
     "rating": 4.3,
-    "addedAt": 1769969351433
+    "addedAt": 1769969351433,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Proceso",
@@ -1325,7 +1337,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 61584,
     "rating": 4.4,
-    "addedAt": 1769969476994
+    "addedAt": 1769969476994,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La colina del cuervo",
@@ -1486,7 +1500,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 29249,
     "rating": 4.0,
-    "addedAt": 1769969736815
+    "addedAt": 1769969736815,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La furia de los dioses",
@@ -2143,7 +2159,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 40031,
     "rating": 4.1,
-    "addedAt": 1769970223500
+    "addedAt": 1769970223500,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La segunda guerra mundial contada para escépticos",
@@ -2234,7 +2252,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 89719,
     "rating": 4.1,
-    "addedAt": 1769970227359
+    "addedAt": 1769970227359,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El asesinato de Sócrates",
@@ -2450,7 +2470,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 76155,
     "rating": 4.1,
-    "addedAt": 1769970651967
+    "addedAt": 1769970651967,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Veinte años despúes",
@@ -2489,7 +2511,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 76062,
     "rating": 4.1,
-    "addedAt": 1769970653418
+    "addedAt": 1769970653418,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El conde de Montecristo",
@@ -2508,7 +2532,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 193580,
     "rating": 4.3,
-    "addedAt": 1769970654285
+    "addedAt": 1769970654285,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El corazón helado",
@@ -2662,7 +2688,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 21790,
     "rating": 4.2,
-    "addedAt": 1769970987989
+    "addedAt": 1769970987989,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Clan",
@@ -2680,7 +2708,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 49657,
     "rating": 4.5,
-    "addedAt": 1769970988601
+    "addedAt": 1769970988601,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Infierno",
@@ -2865,7 +2895,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 110804,
     "rating": 4.1,
-    "addedAt": 1769971327305
+    "addedAt": 1769971327305,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Viajera",
@@ -2884,7 +2916,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 141656,
     "rating": 5.0,
-    "addedAt": 1769971328086
+    "addedAt": 1769971328086,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Atrapada en el Tiempo",
@@ -2903,7 +2937,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 124946,
     "rating": 5.0,
-    "addedAt": 1769971328799
+    "addedAt": 1769971328799,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Tambores de Otoño",
@@ -2922,7 +2958,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 145634,
     "rating": 4.2,
-    "addedAt": 1769971329684
+    "addedAt": 1769971329684,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La Cruz Ardiente",
@@ -2941,7 +2979,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 191460,
     "rating": 3.9,
-    "addedAt": 1769971361164
+    "addedAt": 1769971361164,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Ecos del pasado",
@@ -2960,12 +3000,14 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 165174,
     "rating": 4.0,
-    "addedAt": 1769971362354
+    "addedAt": 1769971362354,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Siete Piedras para Resistir o Caer",
     "author": "Diana Gabaldon",
-    "series": "Saga Forastera [Outlander Saga]",
+    "series": "Independiente",
     "genres": [
       "Novela histórica",
       "Romance",
@@ -2998,7 +3040,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 161954,
     "rating": 5.0,
-    "addedAt": 1769971363468
+    "addedAt": 1769971363468,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Lord John y un Asunto Privado",
@@ -3090,7 +3134,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 28996,
     "rating": 4.1,
-    "addedAt": 1769971560698
+    "addedAt": 1769971560698,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Laberinto de los Espíritus",
@@ -3110,7 +3156,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 110351,
     "rating": 4.2,
-    "addedAt": 1769971561192
+    "addedAt": 1769971561192,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Juego del Angel",
@@ -3130,7 +3178,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 67570,
     "rating": 4.1,
-    "addedAt": 1769971561789
+    "addedAt": 1769971561789,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La Sombra del Viento",
@@ -3152,7 +3202,7 @@ const DATOS_AUDIOLIBROS = [
     "rating": 4.4,
     "addedAt": 1769971562361,
     "mi_nota": 5.0,
-    "mi_comentario": "Inolvidable de principio a fin."
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Señor de los Anillos 2 : Las Dos Torres",
@@ -3170,7 +3220,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 72100,
     "rating": 4.3,
-    "addedAt": 1769971672474
+    "addedAt": 1769971672474,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Señor de los Anillos 1: La Comunidad del Anillo",
@@ -3188,7 +3240,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 81002,
     "rating": 4.3,
-    "addedAt": 1769971673281
+    "addedAt": 1769971673281,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Señor de los Anillos 3: El Retorno del Rey",
@@ -3206,7 +3260,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 88121,
     "rating": 4.3,
-    "addedAt": 1769971674053
+    "addedAt": 1769971674053,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Inés y la alegría",
@@ -4453,7 +4509,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 106076,
     "rating": 4.3,
-    "addedAt": 1770058744280
+    "addedAt": 1770058744280,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La Conquista de México Tenochtitlan",
@@ -4510,7 +4568,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 127975,
     "rating": 4.3,
-    "addedAt": 1770058745937
+    "addedAt": 1770058745937,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Caribes",
@@ -4528,7 +4588,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 25927,
     "rating": 4.0,
-    "addedAt": 1770144826327
+    "addedAt": 1770144826327,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Bajo tierra seca",
@@ -4563,7 +4625,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 25262,
     "rating": 4.0,
-    "addedAt": 1770144827411
+    "addedAt": 1770144827411,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Al servicio del Imperio",
@@ -5081,7 +5145,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 129372,
     "rating": 4.3,
-    "addedAt": 1770164848629
+    "addedAt": 1770164848629,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El oro del mar",
@@ -5099,7 +5165,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 72720,
     "rating": 4.5,
-    "addedAt": 1770164849189
+    "addedAt": 1770164849189,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Festín de cuervos (Canción de Hielo y Fuego 4)",
@@ -5117,7 +5185,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 116774,
     "rating": 4.1,
-    "addedAt": 1770164849928
+    "addedAt": 1770164849928,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Orgullo y Prejuicio",
@@ -5138,7 +5208,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 39483,
     "rating": 3.0,
-    "addedAt": 1770164850459
+    "addedAt": 1770164850459,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Danza de dragones (Canción de Hielo y Fuego 5)",
@@ -5156,7 +5228,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 166090,
     "rating": 4.4,
-    "addedAt": 1770164851357
+    "addedAt": 1770164851357,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Tormenta de espadas (Canción de Hielo y Fuego 3)",
@@ -5174,7 +5248,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 168022,
     "rating": 4.5,
-    "addedAt": 1770164852236
+    "addedAt": 1770164852236,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Juego de tronos (Canción de hielo y fuego 1) [Game of Thrones (A Song of Ice and Fire, Book 1)]",
@@ -5192,7 +5268,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 117889,
     "rating": 4.2,
-    "addedAt": 1770164852799
+    "addedAt": 1770164852799,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Los señores del tiempo",
@@ -5211,7 +5289,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 53997,
     "rating": 3.3,
-    "addedAt": 1770199773798
+    "addedAt": 1770199773798,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Belén",
@@ -5318,7 +5398,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 52102,
     "rating": 3.7,
-    "addedAt": 1770203695016
+    "addedAt": 1770203695016,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Entre viejos desconocidos",
@@ -6504,7 +6586,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 127025,
     "rating": 3.5,
-    "addedAt": 1770443607315
+    "addedAt": 1770443607315,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Doña Perfecta",
@@ -7011,7 +7095,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 49354,
     "rating": 4.0,
-    "addedAt": 1770587792669
+    "addedAt": 1770587792669,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "En el amor y en la guerra",
@@ -7029,7 +7115,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 105352,
     "rating": 4.5,
-    "addedAt": 1770587793141
+    "addedAt": 1770587793141,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Una columna de fuego",
@@ -7068,7 +7156,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 37449,
     "rating": 3.8,
-    "addedAt": 1770617391100
+    "addedAt": 1770617391100,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Los herederos de la tierra",
@@ -7086,7 +7176,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 120667,
     "rating": 5.0,
-    "addedAt": 1770617391800
+    "addedAt": 1770617391800,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La catedral del mar",
@@ -7104,7 +7196,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 76465,
     "rating": 4.0,
-    "addedAt": 1770617392612
+    "addedAt": 1770617392612,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Un mundo sin fin",
@@ -7163,7 +7257,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 37351,
     "rating": 4.2,
-    "addedAt": 1770617394546
+    "addedAt": 1770617394546,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Los pilares de la Tierra",
@@ -7220,7 +7316,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 37078,
     "rating": 3.0,
-    "addedAt": 1770656793874
+    "addedAt": 1770656793874,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Cuando la tormenta pase",
@@ -7431,7 +7529,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 24564,
     "rating": 4.0,
-    "addedAt": 1770740232749
+    "addedAt": 1770740232749,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Infinito",
@@ -7539,7 +7639,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 25642,
     "rating": 3.9,
-    "addedAt": 1770740235452
+    "addedAt": 1770740235452,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Una Casa en Amargura",
@@ -8031,7 +8133,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 63533,
     "rating": 2.0,
-    "addedAt": 1771009665150
+    "addedAt": 1771009665150,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Redención",
@@ -8191,7 +8295,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 65626,
     "rating": 3.0,
-    "addedAt": 1771018412404
+    "addedAt": 1771018412404,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Cuarto Mono",
@@ -8210,7 +8316,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 52992,
     "rating": 4.0,
-    "addedAt": 1771018412907
+    "addedAt": 1771018412907,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El susurrador",
@@ -8712,7 +8820,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 108703,
     "rating": 5.0,
-    "addedAt": 1771237265100
+    "addedAt": 1771237265100,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Los tres mundos",
@@ -8731,7 +8841,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 118130,
     "rating": 5.0,
-    "addedAt": 1771237265643
+    "addedAt": 1771237265643,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Comanche",
@@ -8785,7 +8897,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 80034,
     "rating": 5.0,
-    "addedAt": 1771237266970
+    "addedAt": 1771237266970,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Si tú regresas",
@@ -9517,7 +9631,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 54968,
     "rating": 5.0,
-    "addedAt": 1771413212719
+    "addedAt": 1771413212719,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Las Buenas Intenciones",
@@ -9588,7 +9704,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 126644,
     "rating": 4.5,
-    "addedAt": 1771417359568
+    "addedAt": 1771417359568,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Orgullo y prejuicio",
@@ -9608,7 +9726,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 52237,
     "rating": 3.0,
-    "addedAt": 1771417359914
+    "addedAt": 1771417359914,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Oliver Twist",
@@ -10050,7 +10170,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 168494,
     "rating": 4.3,
-    "addedAt": 1771586643729
+    "addedAt": 1771586643729,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El regreso de Tarzán",
@@ -10720,7 +10842,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 31921,
     "rating": 4.0,
-    "addedAt": 1771963428877
+    "addedAt": 1771963428877,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La legión perdida",
@@ -10739,7 +10863,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 122630,
     "rating": 5.0,
-    "addedAt": 1771963713051
+    "addedAt": 1771963713051,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Los asesinos del emperador",
@@ -10779,7 +10905,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 30915,
     "rating": 4.3,
-    "addedAt": 1771963875469
+    "addedAt": 1771963875469,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Montenegro",
@@ -11082,7 +11210,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 124110,
     "rating": 3.9,
-    "addedAt": 1771967974247
+    "addedAt": 1771967974247,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El umbral de la eternidad",
@@ -11102,7 +11232,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 153982,
     "rating": 4.0,
-    "addedAt": 1771967981374
+    "addedAt": 1771967981374,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El último Don",
@@ -12010,7 +12142,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 34212,
     "rating": 3.9,
-    "addedAt": 1772141243922
+    "addedAt": 1772141243922,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Dune",
@@ -14308,28 +14442,31 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 111242,
     "rating": 4.5,
-    "addedAt": 1777416943262
+    "addedAt": 1777416943262,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
-    "title": "El asesinato de Arist&oacute;teles",
+    "title": "El asesinato de Aristóteles",
     "author": "Marcos Chicot",
     "series": "Independiente",
     "genres": [
       "Novela contemporánea",
+      "Grecia Clásica",
       "Novela Negra / Policial"
     ],
     "award": "",
-    "cover": "covers/el_asesinato_de_arist_oacute_teles_marcos_chicot.jpg",
+    "cover": "covers/el_asesinato_de_arist_teles_marcos_chicot.jpg",
     "summary": "Cuando los dioses callan y los reyes mueren, la historia la escriben los que sobreviven. Un thriller lleno de conspiración, pasión y peligro. Aristóteles es el filósofo más prestigioso de Grecia y el maestro de Alejandro Magno, el conquistador invencible que ha sometido todas las ciudades griegas y la mayor parte del mundo conocido. La relación de Aristóteles con el poderoso rey hace que muchos atenienses deseen acabar con él, pero el aura de Alejandro lo protege. Sin embargo, eso está a punto de cambiar. En medio de una época que llega a su fin, el ateniense Prometeo y la espartana Penélope se ven arrastrados por los peligros que se ciernen sobre Aristóteles. Mientras luchan por sobrevivir, la sombra de un antiguo secreto alterará sus destinos en un mundo que comienza a desmoronarse.",
     "narrators": [
       "Audio estándar"
     ],
     "duration": 64393,
-    "rating": 4.3,
+    "rating": 0,
     "addedAt": 1777416943957
   },
   {
-    "title": "El Asesinato de Pit&aacute;goras",
+    "title": "El Asesinato de Pitágoras",
     "author": "Marcos Chicot",
     "series": "Independiente",
     "genres": [
@@ -14337,13 +14474,13 @@ const DATOS_AUDIOLIBROS = [
       "Novela Negra / Policial"
     ],
     "award": "🏆 Premio Planeta",
-    "cover": "covers/el_asesinato_de_pit_aacute_goras_marcos_chicot.jpg",
+    "cover": "covers/el_asesinato_de_pit_goras_marcos_chicot.jpg",
     "summary": "EL EBOOK EN ESPAÑOL MÁS VENDIDO DE TODOS LOS TIEMPOS.  Del autor de El asesinato de Sócrates, Finalista del Premio Planeta 2016*  NOTA A LA ÚLTIMA EDICIÓN:  Debido al rigor histórico de la novela, la ciudad de Crotona -donde Pitágoras desarrolló hace 2.500 años su extraordinaria labor- invitó a Marcos Chicot y le hizo entrega de la distinción Alabanza Solemne por \"haber dado nueva vida a la figura de Pitágoras.\"  Unos meses más tarde, El asesinato de Pitágora fue galardonado en Italia con el prestigioso Premio per la Cultura Mediterranea a la mejor novela publicada ese año.  Sinopsis: El anciano filósofo Pitágoras es uno de los personajes con más poder político de su época. Está a punto de nombrar un sucesor entre sus grandes maestros cuando en su comunidad se inicia una serie de asesinatos. Cada muerte tiene lugar de un modo más desconcertante e imprevisible, reflejando tras ellas una mente oscura y poderosa que parece superar a la del mismísimo Pitágoras.  La enigmática Ariadna y el investigador egipcio Akenón tratarán de identificar al asesino a la vez que resuelven sus propios sentimientos. Un reto en el que los fantasmas del pasado se unen a las oscuras amenazas del presente. Un desafío del que resulta casi imposible salir con vida.  En esta audio novela, en la que gran parte de los hechos y los personajes son reales, el oyente se adentrará en un misterio aparentemente irresoluble. A través de sus capítulos descubrirá secretos inéditos y encontrará a los personajes más inquietantes que haya conocido jamás: el sibarita Glauco, el monstruoso Bóreas, el vengativo Cilón y, sobre todo, el misterioso desconocido que está utilizando sus capacidades prodigiosas para sembrar la muerte.",
     "narrators": [
       "Audio estándar"
     ],
     "duration": 83953,
-    "rating": 4.0,
+    "rating": 0,
     "addedAt": 1777416944731
   },
   {
@@ -14362,7 +14499,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 109989,
     "rating": 4.3,
-    "addedAt": 1777416945241
+    "addedAt": 1777416945241,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Enemigos de Roma",
@@ -15631,7 +15770,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 90017,
     "rating": 4.1,
-    "addedAt": 1780205502347
+    "addedAt": 1780205502347,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El imperio de los condenados",
@@ -15685,7 +15826,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 136287,
     "rating": 4.0,
-    "addedAt": 1780205504000
+    "addedAt": 1780205504000,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La república del dragón",
@@ -15703,7 +15846,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 89909,
     "rating": 4.5,
-    "addedAt": 1780336368649
+    "addedAt": 1780336368649,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Los últimos días de nuestros padres",
@@ -15942,7 +16087,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 30859,
     "rating": 4.0,
-    "addedAt": 1781518226826
+    "addedAt": 1781518226826,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Corsarios de Levante",
@@ -15967,7 +16114,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 31169,
     "rating": 4.5,
-    "addedAt": 1781518227440
+    "addedAt": 1781518227440,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El caballero del jubón amarillo",
@@ -15990,7 +16139,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 31645,
     "rating": 4.3,
-    "addedAt": 1781518228331
+    "addedAt": 1781518228331,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El sol de Breda",
@@ -16013,7 +16164,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 20954,
     "rating": 4.0,
-    "addedAt": 1781518228725
+    "addedAt": 1781518228725,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Limpieza de sangre",
@@ -16036,7 +16189,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 26018,
     "rating": 3.8,
-    "addedAt": 1781518229136
+    "addedAt": 1781518229136,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Misión en París",
@@ -16059,7 +16214,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 30118,
     "rating": 0,
-    "addedAt": 1781518229499
+    "addedAt": 1781518229499,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El capitán Alatriste",
@@ -16082,7 +16239,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 20136,
     "rating": 3.5,
-    "addedAt": 1781518229844
+    "addedAt": 1781518229844,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El amo",
@@ -16123,7 +16282,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 24169,
     "rating": 4.2,
-    "addedAt": 1781551215740
+    "addedAt": 1781551215740,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La guerra de la amapola",
@@ -16141,7 +16302,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 69811,
     "rating": 2.0,
-    "addedAt": 1781628490682
+    "addedAt": 1781628490682,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El juego de Ender",
@@ -16389,7 +16552,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 34098,
     "rating": 3.6,
-    "addedAt": 1781800865460
+    "addedAt": 1781800865460,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Pasaje a Tahití",
@@ -17291,7 +17456,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 40577,
     "rating": 4.0,
-    "addedAt": 1782034406637
+    "addedAt": 1782034406637,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Aléxandros II",
@@ -17310,7 +17477,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 43326,
     "rating": 5.0,
-    "addedAt": 1782034406885
+    "addedAt": 1782034406885,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Aléxandros III",
@@ -17329,7 +17498,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 52323,
     "rating": 5.0,
-    "addedAt": 1782034407417
+    "addedAt": 1782034407417,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Retrato en Sepia",
@@ -17515,7 +17686,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 69090,
     "rating": 4.2,
-    "addedAt": 1782150301158
+    "addedAt": 1782150301158,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Tinieblas",
@@ -17591,7 +17764,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 56254,
     "rating": 3.0,
-    "addedAt": 1782150302472
+    "addedAt": 1782150302472,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Maïmaï, el caracol de Tarô",
@@ -17697,7 +17872,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 79837,
     "rating": 4.5,
-    "addedAt": 1782150799903
+    "addedAt": 1782150799903,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Fuki-No-Tó, la granja de Atsuko",
@@ -19006,7 +19183,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 29306,
     "rating": 4.0,
-    "addedAt": 1782708627323
+    "addedAt": 1782708627323,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "No es país para viejos",
@@ -19807,7 +19986,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 63462,
     "rating": 4.0,
-    "addedAt": 1783053491647
+    "addedAt": 1783053491647,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Peligro (The Risk)",
@@ -19963,7 +20144,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 53955,
     "rating": 3.5,
-    "addedAt": 1783053891223
+    "addedAt": 1783053891223,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Reina roja",
@@ -21566,7 +21749,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 94672,
     "rating": 4.0,
-    "addedAt": 1783841488177
+    "addedAt": 1783841488177,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La casa de Bernarda Alba",
@@ -21780,7 +21965,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 24603,
     "rating": 5.0,
-    "addedAt": 1783935416156
+    "addedAt": 1783935416156,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El hombre que mató a Antía Morgade",
@@ -22042,7 +22229,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 72771,
     "rating": 3.9,
-    "addedAt": 1784092287466
+    "addedAt": 1784092287466,
+    "mi_nota": 4.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Ciudad de Dios",
@@ -22722,20 +22911,20 @@ const DATOS_AUDIOLIBROS = [
     "addedAt": 1788241755104
   },
   {
-    "title": "Hasta Donde Termina El Mar - Alaitz Leceaga",
-    "author": "Autor desconocido",
+    "title": "Hasta donde termina el mar",
+    "author": "Alaitz Leceaga",
     "series": "Independiente",
     "genres": [
-      "Novela contemporánea"
+      "Novela negra y suspense"
     ],
     "award": "",
-    "cover": "covers/hasta_donde_termina_el_mar_-_alaitz_leceaga_autor_.jpg",
-    "summary": "Orelgbl para Libros de Arsenio Lupín\r\n\r\n1901. En el idílico pueblo vasco de Ea, Dylan y Ulises Morgan contemplan en el horizonte cómo se hunde el Annabelle, el vapor de su abuelo, tras la terrible tempestad de la noche anterior. Después, el cuerpo de una joven aparece flotando en la orilla. Extrañamente, es idéntica a otra muchacha desaparecida muchos años atrás, Cora Amara, la hija menor de la dueña de la funeraria del pueblo. Cora no es la única joven a la que nunca más se volvió a ver: varias mujeres de los pequeños pueblos de alrededor llevan años perdidas. Nunca han encontrado los cuerpos, pero la marea arrastra a la costa una corona de lirios blancos cada vez que sucede. Hasta donde termina el mar es una apasionante intriga sobre secretos familiares, venganza y el poder redentor del amor, ambientada en los dramáticos paisajes de la costa de Vizcaya, tierra de leyendas en la que aún se oye hablar de sirenas. Demasiadas jóvenes desaparecidas. Demasiadas leyendas tras la tormenta. La pasión de una escritora imprescindible.",
+    "cover": "covers/hasta_donde_termina_el_mar_alaitz_leceaga.jpg",
+    "summary": "1901. En el idílico pueblo vasco de Ea, Dylan y Ulises Morgan contemplan en el horizonte cómo se hunde el Annabelle, el vapor de su abuelo, tras la terrible tempestad de la noche anterior. Después, el cuerpo de una joven aparece flotando en la orilla. Extrañamente, es idéntica a otra muchacha desaparecida muchos años atrás, Cora Amara, la hija menor de la dueña de la funeraria del pueblo. Cora no es la única joven a la que nunca más se volvió a ver: varias mujeres de los pequeños pueblos de alrededor llevan años perdidas. Nunca han encontrado los cuerpos, pero la marea arrastra a la costa una corona de lirios blancos cada vez que sucede. Hasta donde termina el mar es una apasionante intriga sobre secretos familiares, venganza y el poder redentor del amor, ambientada en los dramáticos paisajes de la costa de Vizcaya, tierra de leyendas en la que aún se oye hablar de sirenas. Demasiadas jóvenes desaparecidas. Demasiadas leyendas tras la tormenta. La pasión de una escritora imprescindible.",
     "narrators": [
       "Anahí de la Fuente Ghirardello"
     ],
     "duration": 55270,
-    "rating": 0,
+    "rating": 4.0,
     "addedAt": 1788241755556
   },
   {
