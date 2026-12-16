@@ -11638,7 +11638,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 103354,
     "rating": 5.0,
-    "addedAt": 1771976504311
+    "addedAt": 1771976504311,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El catalejo lacado",
@@ -15829,7 +15831,7 @@ const DATOS_AUDIOLIBROS = [
     "rating": 3.7,
     "addedAt": 1781036844867,
     "mi_nota": 5.0,
-    "mi_comentario": "excelente,"
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Leones de Aníbal",
@@ -20421,7 +20423,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 74852,
     "rating": 4.5,
-    "addedAt": 1783313813032
+    "addedAt": 1783313813032,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Tigres de verdad",
@@ -22517,7 +22521,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 41138,
     "rating": 4.0,
-    "addedAt": 1786961157703
+    "addedAt": 1786961157703,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El intercambio",
