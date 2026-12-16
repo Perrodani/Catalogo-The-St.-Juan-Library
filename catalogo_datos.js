@@ -10710,7 +10710,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 142069,
     "rating": 5.0,
-    "addedAt": 1771963713473
+    "addedAt": 1771963713473,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Circo Máximo",
@@ -15825,7 +15827,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 96282,
     "rating": 3.7,
-    "addedAt": 1781036844867
+    "addedAt": 1781036844867,
+    "mi_nota": 5.0,
+    "mi_comentario": "excelente,"
   },
   {
     "title": "Leones de Aníbal",
@@ -24024,5 +24028,41 @@ const DATOS_AUDIOLIBROS = [
     "duration": 73643,
     "rating": 0,
     "addedAt": 1796935890684
+  },
+  {
+    "title": "Libelo de Sangre",
+    "author": "Sandra Aza",
+    "series": "Libelo de sangre #1",
+    "genres": [
+      "Novela histórica",
+      "Novela negra / Thriller histórico",
+      "Suspense"
+    ],
+    "award": "",
+    "cover": "covers/libelo_de_sangre_sandra_aza.jpg",
+    "summary": "En pleno invierno madrileño, un crimen brutal sacude la ciudad: una joven aparece violada y enterrada junto a un niño al que le han extirpado el corazón. Los rumores y la sospecha de un «libelo de sangre» (una acusación falsa histórica contra los judíos por supuestos sacrificios rituales) recaen sobre el escribano Sebastián Castro y su esposa, Margarita Carvajal, a quienes persigue la Inquisición. Su hijo Alonso, de trece años, logra escapar y sobrevive en las calles junto a dos pícaros vagabundos con el objetivo de demostrar la inocencia de sus padres y rescatarlos.",
+    "narrators": [
+      "Audio estándar"
+    ],
+    "duration": 101070,
+    "rating": 3.5,
+    "addedAt": 1797404935690
+  },
+  {
+    "title": "El Club de las Indomables",
+    "author": "Kathryn Stockett",
+    "series": "Independiente",
+    "genres": [
+      "Novela contemporánea"
+    ],
+    "award": "",
+    "cover": "covers/el_club_de_las_indomables_kathryn_stockett.jpg",
+    "summary": "Sin sinopsis disponible.",
+    "narrators": [
+      "Audio estándar"
+    ],
+    "duration": 102925,
+    "rating": 4.5,
+    "addedAt": 1797405880115
   }
 ];
