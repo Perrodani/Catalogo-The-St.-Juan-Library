@@ -3948,7 +3948,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 69855,
     "rating": 4.6,
-    "addedAt": 1769972540176
+    "addedAt": 1769972540176,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La Fragata Surprise",
@@ -3967,7 +3969,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 76152,
     "rating": 4.4,
-    "addedAt": 1769972560368
+    "addedAt": 1769972560368,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Capitán de navío",
@@ -3986,7 +3990,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 96213,
     "rating": 4.3,
-    "addedAt": 1769972578581
+    "addedAt": 1769972578581,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Isla Desolación",
@@ -4005,7 +4011,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 66176,
     "rating": 4.6,
-    "addedAt": 1769972579438
+    "addedAt": 1769972579438,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Episodios de una Guerra",
@@ -4024,7 +4032,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 64419,
     "rating": 4.4,
-    "addedAt": 1769972674046
+    "addedAt": 1769972674046,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Misión en Jonia",
@@ -4043,7 +4053,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 73085,
     "rating": 4.3,
-    "addedAt": 1769972674957
+    "addedAt": 1769972674957,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Ayudante del Cirujano",
@@ -4062,7 +4074,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 71245,
     "rating": 4.4,
-    "addedAt": 1769972691597
+    "addedAt": 1769972691597,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Puerto de la Traición",
@@ -4081,7 +4095,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 62494,
     "rating": 4.4,
-    "addedAt": 1769972692422
+    "addedAt": 1769972692422,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Reverso de la Medalla",
@@ -4100,7 +4116,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 51403,
     "rating": 4.4,
-    "addedAt": 1769972693055
+    "addedAt": 1769972693055,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La costa más lejana del mundo",
@@ -4119,7 +4137,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 68201,
     "rating": 4.5,
-    "addedAt": 1769972693809
+    "addedAt": 1769972693809,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Trece Salvas de Honor",
@@ -4139,7 +4159,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 61548,
     "rating": 4.4,
-    "addedAt": 1769972694529
+    "addedAt": 1769972694529,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La Goleta Nutmeg",
@@ -4158,7 +4180,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 63931,
     "rating": 4.4,
-    "addedAt": 1769972695281
+    "addedAt": 1769972695281,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Clarissa Oakes, Polizón a Bordo",
@@ -4177,7 +4201,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 52293,
     "rating": 4.4,
-    "addedAt": 1769972695966
+    "addedAt": 1769972695966,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Un Mar Oscuro Como el Oporto",
@@ -4196,7 +4222,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 56253,
     "rating": 4.4,
-    "addedAt": 1769972696656
+    "addedAt": 1769972696656,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El Comodoro",
@@ -4215,7 +4243,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 64679,
     "rating": 4.4,
-    "addedAt": 1769972697370
+    "addedAt": 1769972697370,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Almirante en Tierra",
@@ -4234,7 +4264,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 53704,
     "rating": 4.4,
-    "addedAt": 1769972697988
+    "addedAt": 1769972697988,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Los cien días",
@@ -4253,7 +4285,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 54432,
     "rating": 4.4,
-    "addedAt": 1769972698599
+    "addedAt": 1769972698599,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Azul en la Mesana",
@@ -4272,7 +4306,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 49346,
     "rating": 4.4,
-    "addedAt": 1769972699101
+    "addedAt": 1769972699101,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Capitán mar y guerra",
@@ -4291,7 +4327,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 83411,
     "rating": 4.1,
-    "addedAt": 1769972701110
+    "addedAt": 1769972701110,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La Edad Dorada",
@@ -4452,7 +4490,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 54677,
     "rating": 4.5,
-    "addedAt": 1770058745354
+    "addedAt": 1770058745354,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La luz de la tierra",
@@ -6952,7 +6992,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 92306,
     "rating": 4.0,
-    "addedAt": 1770587792295
+    "addedAt": 1770587792295,
+    "mi_nota": 4.5,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Las madres",
@@ -7007,7 +7049,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 135792,
     "rating": 3.4,
-    "addedAt": 1770590696710
+    "addedAt": 1770590696710,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "La Nena",
@@ -7080,7 +7124,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 178676,
     "rating": 4.6,
-    "addedAt": 1770617393504
+    "addedAt": 1770617393504,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Las tinieblas y el alba",
@@ -7137,7 +7183,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 168300,
     "rating": 4.2,
-    "addedAt": 1770617395265
+    "addedAt": 1770617395265,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Candela (Spanish Edition)",
@@ -11218,7 +11266,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 127947,
     "rating": 5.0,
-    "addedAt": 1771969262325
+    "addedAt": 1771969262325,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "Las cosas de la muerte",
@@ -12284,7 +12334,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 128264,
     "rating": 5.0,
-    "addedAt": 1772141383548
+    "addedAt": 1772141383548,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El nombre de la rosa",
@@ -23143,7 +23195,9 @@ const DATOS_AUDIOLIBROS = [
     ],
     "duration": 72482,
     "rating": 4.3,
-    "addedAt": 1789799673811
+    "addedAt": 1789799673811,
+    "mi_nota": 5.0,
+    "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
     "title": "El ruido de las cosas al caer",
@@ -24055,17 +24109,17 @@ const DATOS_AUDIOLIBROS = [
     "addedAt": 1797404935690
   },
   {
-    "title": "El Club de las Indomables",
-    "author": "Kathryn Stockett",
+    "title": "El club de las indomables",
+    "author": "Kathryn Stockett, Claudia Conde Fisas - translator",
     "series": "Independiente",
     "genres": [
       "Novela contemporánea"
     ],
     "award": "",
-    "cover": "covers/el_club_de_las_indomables_kathryn_stockett.jpg",
-    "summary": "Sin sinopsis disponible.",
+    "cover": "covers/el_club_de_las_indomables_kathryn_stockett__claudi.jpg",
+    "summary": "El esperado regreso de Kathryn Stockett, autora de la aclamada Criadas y señoras. 15.000.000 de lectores «Inteligente, divertida y con personajes inolvidables. Una lectura imprescindible». Bonnie Garmus, autora de Lecciones de química  Mississippi, 1933. Meg, de once años, vive en un orfanato desde que su madre desapareció una Nochebuena sin dejar rastro. Con el paso del tiempo, la esperanza de que regrese a buscarla se desvanece y la vida en el orfanato se vuelve cada vez más dura. Entre carencias y silencios, Meg aprende a sobrevivir mientras se aferra a un único sueño: que una familia la escoja y le dé un hogar. Birdie, una joven fuerte y rebelde, llega a Oxford en plena Gran Depresión para pedir ayuda a su hermana, ahora casada con un influyente banquero de la alta sociedad. Su objetivo es salvar la finca familiar y escapar de la ruina que amenaza con devorarlo todo. El destino entrelaza entonces los pasos de Birdie con los de Charlie, la madre de Meg, una mujer dispuesta a luchar contra cualquier obstáculo para recuperar a su hija. Unidas por la fuerza de quienes ya no tienen nada que perder, las tres liderarán un grupo de mujeres que, juntas, encontrarán el coraje para rebelarse contra el lugar que la sociedad les impone y cambiar para siempre su destino. «Inteligente, divertida y con personajes inolvidables. Una lectura imprescindible». Bonnie Garmus, autora de Lecciones de química   «Una novela capaz de envolverte y hacerte sentir parte de la historia, minuto a minuto».  The Guardian   «Una historia deslumbrante que se lee de forma compulsiva».  Kirkus Reviews",
     "narrators": [
-      "Audio estándar"
+      "Teresa Marcos, Claudia Vargas"
     ],
     "duration": 102925,
     "rating": 4.5,
