@@ -19991,57 +19991,6 @@ const DATOS_AUDIOLIBROS = [
     "mi_comentario": "Obra maestra imperecedera; lectura imprescindible."
   },
   {
-    "title": "Peligro (The Risk)",
-    "author": "S.T. Abby",
-    "series": "Mindf*ck Series #1",
-    "genres": [
-      "Literatura de los sentidos"
-    ],
-    "award": "",
-    "cover": "covers/peligro__the_risk__s_t__abby.jpg",
-    "summary": "La primera entrega de la saga más viral, más adictiva y más peligrosajamás vista. Millones de lectoras en todo el mundo no pueden dejar dehablar de ella. Descubre por qué Mindf*ck lo cambió todo.Me lo arrebataron todo. No me dejaron nada. No tenía nada que perder... hasta que llego él.No quería enamorarme, no me lo esperaba, pero ya no puedo renunciar a él. Logan Bennett hace del mundo un lugar más seguro. Es un héroe.Pero mientras él salva vidas, yo las quito.Hace diez años, me lo arrebataron todo. Me dieron por muerta. Deberían haberse asegurado de que lo estaba. Ahora yo se lo estoy quitando todo a ellos. Uno por uno. Llevo mucho tiempo preparándome. He sido paciente. Y ahora soy una pesadilla sin rostro. La venganza es un plato que se sirve frío. Nunca me ven venir, hasta que les pinto las paredes de rojo... sangre.Nadie sospecha de una chica muerta. Y Logan no sospecha de la mujer que está en su cama. Está buscando un monstruo, no a una chica enamorada.No quería enamorarme, y ahora todo lo que he construido está en peligro.",
-    "narrators": [
-      "Marc Lobato, Sharon López"
-    ],
-    "duration": 13791,
-    "rating": 4.2,
-    "addedAt": 1783053491992
-  },
-  {
-    "title": "Perdóneme, Padre...",
-    "author": "Noelia Medina",
-    "series": "Dark Romance #1",
-    "genres": [
-      "Literatura de los sentidos"
-    ],
-    "award": "",
-    "cover": "covers/perd_neme__padre____noelia_medina.jpg",
-    "summary": "El padre Adrián hace mucho tiempo que consideró su culpa redimida. Sus malos hábitos, sus adicciones y sus para nada aconsejables compañías lo llevaron al abismo. Por suerte, justo antes de caer, encontró en la religión su lugar seguro. Y su tapadera perfecta. Año tras año, todo ha funcionado, todo ha estado en calma. Hasta que una joven novicia aparece con una cara angelical y una boca de pecado para estropear su estabilidad. Catrina necesita ingresar en ese convento y destapar lo que sea que ocurre allí dentro, pues de ello depende su supervivencia. Aunque su misión implique a un hombre prohibido y posiblemente peligroso ahora que está en el momento más duro de su vida: en plena desintoxicación de su mala relación con el sexo, las sustancias y la noche. ¿Lo único bueno? Que perdida en un pueblo diminuto de Portugal e interna en un convento, se mantendrá aislada de todo lo que conoce y a kilómetros de su antigua vida. Allí, despojada de sus pertenencias, solo podrá entregarse a Dios. No sabe que su Dios está más cerca de lo que cree, mide un metro ochenta, tiene los ojos verdes como un peligroso lago, una boca sucia e intenciones oscuras que nublarán la búsqueda de su luz.",
-    "narrators": [
-      "Miriam Chaves, Carlos Quintero"
-    ],
-    "duration": 32175,
-    "rating": 3.3,
-    "addedAt": 1783053492781
-  },
-  {
-    "title": "... Porque he pecado",
-    "author": "Noelia Medina",
-    "series": "Dark Romance #2",
-    "genres": [
-      "Literatura de los sentidos"
-    ],
-    "award": "",
-    "cover": "covers/____porque_he_pecado_noelia_medina.jpg",
-    "summary": "Las caretas van cayendo como fichas de dominó enlazadas ahora que Catrina y sus verdaderos motivos para estar interna en el convento han sido descubiertos. Adrián, su pasado y la relación con el presente comienza a ver la luz. Pero eso no es todo. Sus investigaciones para desvelarse mutuamente han tirado de hilos externos que comienzan a mostrar que todo el mundo a su alrededor oculta un secreto, que cada quien es el resultado de las decisiones que un día tomaron. Fuera y dentro de aquellas paredes, el peligro acecha. Catrina ya no puede elegir: sus actos lo han hecho por ella y debe fingir seguir en el mismo bando que la ha llevado al convento, pero sin estar en él en realidad. Ahora pertenece al de Adrián de la Osa, lo cual no sería un problema si no estuviera enamorándose, y él, ese hombre que dice ser cura, no se sintiera terriblemente resentido con Catrina por haberlo traicionado. Secretos, pecados, doble moralidad, amor y erotismo componen esta segunda parte del dark romance más esperado. ¿Tienes algo que confesar antes de que termine?",
-    "narrators": [
-      "Carlos Quintero, Miriam Chaves"
-    ],
-    "duration": 34116,
-    "rating": 3.5,
-    "addedAt": 1783053493479
-  },
-  {
     "title": "Rey blanco",
     "author": "Juan Gómez-Jurado",
     "series": "Universo Reina Roja #6",
@@ -20058,23 +20007,6 @@ const DATOS_AUDIOLIBROS = [
     "duration": 38806,
     "rating": 4.1,
     "addedAt": 1783053493828
-  },
-  {
-    "title": "Sidetracked",
-    "author": "S.T. Abby",
-    "series": "Mindf*ck Series #2",
-    "genres": [
-      "Literatura de los sentidos"
-    ],
-    "award": "",
-    "cover": "covers/sidetracked_s_t__abby.jpg",
-    "summary": "They always want to break me, but I'm too strong now. Untouchable. Or at least I was . . . until her. LOGAN: I've had tunnel vision for one main goal for so long, that I forgot there was a whole other world just outside. Until Lana. She's everything I never expected, and I love the fact I can never guess her every move or reaction. It's part of the reason I keep falling. But I also know she shuts me out, hides things from me she feels she can't share. One day, I hope she trusts me enough to share. It isn't until my job puts her at risk that I realize just how fierce she is, but it doesn't stop me from doing all I can to protect her. I should walk away to protect her better, but I can't. Instead, I'm forced to find other ways to keep her safe. I just hope it's enough. Though she is fierce, she's still fragile . . . Right? Contains mature themes.",
-    "narrators": [
-      "Marie Hawkins, TJ Clark"
-    ],
-    "duration": 12678,
-    "rating": 4.3,
-    "addedAt": 1783053494096
   },
   {
     "title": "Cicatriz",
@@ -24299,13 +24231,13 @@ const DATOS_AUDIOLIBROS = [
   },
   {
     "title": "El club de las indomables",
-    "author": "Kathryn Stockett, Claudia Conde Fisas - translator",
+    "author": "Kathryn Stockett",
     "series": "Independiente",
     "genres": [
       "Novela contemporánea"
     ],
     "award": "",
-    "cover": "covers/el_club_de_las_indomables_kathryn_stockett__claudi.jpg",
+    "cover": "covers/el_club_de_las_indomables_kathryn_stockett.jpg",
     "summary": "El esperado regreso de Kathryn Stockett, autora de la aclamada Criadas y señoras. 15.000.000 de lectores «Inteligente, divertida y con personajes inolvidables. Una lectura imprescindible». Bonnie Garmus, autora de Lecciones de química  Mississippi, 1933. Meg, de once años, vive en un orfanato desde que su madre desapareció una Nochebuena sin dejar rastro. Con el paso del tiempo, la esperanza de que regrese a buscarla se desvanece y la vida en el orfanato se vuelve cada vez más dura. Entre carencias y silencios, Meg aprende a sobrevivir mientras se aferra a un único sueño: que una familia la escoja y le dé un hogar. Birdie, una joven fuerte y rebelde, llega a Oxford en plena Gran Depresión para pedir ayuda a su hermana, ahora casada con un influyente banquero de la alta sociedad. Su objetivo es salvar la finca familiar y escapar de la ruina que amenaza con devorarlo todo. El destino entrelaza entonces los pasos de Birdie con los de Charlie, la madre de Meg, una mujer dispuesta a luchar contra cualquier obstáculo para recuperar a su hija. Unidas por la fuerza de quienes ya no tienen nada que perder, las tres liderarán un grupo de mujeres que, juntas, encontrarán el coraje para rebelarse contra el lugar que la sociedad les impone y cambiar para siempre su destino. «Inteligente, divertida y con personajes inolvidables. Una lectura imprescindible». Bonnie Garmus, autora de Lecciones de química   «Una novela capaz de envolverte y hacerte sentir parte de la historia, minuto a minuto».  The Guardian   «Una historia deslumbrante que se lee de forma compulsiva».  Kirkus Reviews",
     "narrators": [
       "Teresa Marcos, Claudia Vargas"
